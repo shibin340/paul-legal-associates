@@ -1,0 +1,43 @@
+{
+  "observedAtUTC": "2026-12-01T04:02:49Z",
+  "sourceMainBeforeChange": "66fbc47fcd55c4e8338564c3e4ae870450651d12",
+  "method": "Fresh public web retrieval and independent live cloud-browser readback for owned pages; direct public web retrieval for GetLaw. No account edit, contact submission or controlled-location rank test.",
+  "getlaw": {
+    "url": "https://getlaw.in/lawyer/paul-legal-associates",
+    "visibleAddress": "Om Sai Building, Swami Nityanand Road, Panvel, Navi Mumbai - 410206 (Near Garden Hotel)",
+    "addressAssessment": "Core building, road and postcode still agree; Office 301 and Plot 101/3 are omitted, so full address agreement is not established.",
+    "visiblePrimaryPhone": "+917977063567",
+    "visibleAdditionalPhone": "7977063476",
+    "additionalPhoneAssessment": "Ownership and current routing remain unconfirmed.",
+    "visibleEmail": "associatespaullegal@gmail.com",
+    "emailAssessment": "Different from the website's published info@paullegalassociates.com; whether the legacy address remains monitored is unconfirmed.",
+    "visibleExperience": "40 years",
+    "visibleHours": "Mon - Sun 9:00 am - 9:00 pm",
+    "hoursAndExperienceAssessment": "Unverified against owner records; no correction submitted.",
+    "correctionStatus": "Not submitted; no verified publisher-editor or owner session. No change from the 1 November direct readback."
+  },
+  "bdir": {
+    "propertyURL": "https://bdir.in/p/best/in/property-case-lawyers-in-navi-mumbai-mh/MTQxMDU=",
+    "financeURL": "https://bdir.in/p/best/in/financial-case-lawyers-in-navi-mumbai-mh/MTQwOTM=",
+    "directPublicReadback": "Both direct public web fetches returned 403; a live publisher correction was not verified.",
+    "indexedSearchSnapshot": "Search results crawled last month for the property page and approximately three days before this check for the finance page still display the former Moraj address. These snapshots are not direct publisher readbacks.",
+    "correctionStatus": "Owner's single 9 October correction remains submitted/pending; last direct verified correction count is 0/2 on 16 October. No resend."
+  },
+  "accountAccess": {
+    "searchConsole": "Google's Search Console entry opened the public about/sign-in page in the current browser; current property reports and URL inspections were unavailable. No sign-in attempt or new property.",
+    "analytics": "No current authorised GA4 Realtime or DebugView receipt was obtained; do not infer collection or enquiries from deployed instrumentation.",
+    "gbp": "No current authorised genuine-manager Performance or Google review readback; the 16 October 172/4.9 figure remains historical.",
+    "semrush": "Known no_api_units entitlement blocker; no report call, purchase or estimate.",
+    "bingCloudflare": "No current account-side Bing indexing or verified-crawler security evidence.",
+    "mapsRank": "No fixed-keyword, verified-location, engine/device/language/depth rank observation; not measured."
+  },
+  "website": {
+    "home": "https://paullegalassociates.com/",
+    "contact": "https://paullegalassociates.com/contact/",
+    "publicReadback": "Both live browser pages rendered main content and navigation on 1 December. Home exposed the Property, Employment, NAINA, POSH and Finance paths and a telephone CTA. Contact exposed the office address, tel:+917977063567, mailto:info@paullegalassociates.com, directions and WhatsApp form control. A separate public web retrieval returned readable initial HTML for both routes. No enquiry was submitted."
+  },
+  "releaseSafety": {
+    "openPR": "https://github.com/shibin340/paul-legal-associates/pull/62",
+    "assessment": "Unmerged PR #62 changes src/data/index.ts from 139 to 117 ARTICLES slug entries relative to current main (25 removed and 3 added in the diff), including unrelated commercial support content. A release-blocking review comment was posted; no merge or production change."
+  }
+}
