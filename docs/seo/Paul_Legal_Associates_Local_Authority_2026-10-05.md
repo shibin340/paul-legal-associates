@@ -1,5 +1,11 @@
 # Local consistency, legitimate authority and SERP evidence — 5 October 2026
 
+## Existing-citation readback — 1 December 2026 IST
+
+Fresh direct [GetLaw](https://getlaw.in/lawyer/paul-legal-associates) content still displays Om Sai Building / Swami Nityanand Road / 410206 and the firm's primary phone. Office 301 / Plot 101/3 remains omitted; the extra phone, legacy email, 40-year claim and Mon–Sun 9:00–21:00 hours remain owner-unverified. This is **not** a verified full-NAP correction or a new authority link. [Dated evidence](evidence/Local_Public_Followup_2026-12-01.json) and the validated observation history preserve the field-level result. No editor session or publisher correction submission occurred.
+
+Both Bdir direct public fetches returned 403. Recent indexed snapshots display Moraj but cannot establish a fresh publisher-side correction state. Preserve the owner's one 9 October submission as **SUBMITTED/PENDING** and the last direct **0/2 corrected** result from 16 October; do not resend or bypass access controls. No new competitor placement, backlink, membership or local rank was measured. LinkedIn remains owner-owned, and genuine GBP hours/review replies were not changed. **₹0 additional expenditure.**
+
 ## Direct GetLaw and blocked Bdir follow-up — 1 November 2026 IST
 
 The current direct [GetLaw page](https://getlaw.in/lawyer/paul-legal-associates) still publishes Om Sai Building / Swami Nityanand Road / 410206 and the firm's primary phone. It omits Office 301 / Plot 101/3 and additionally shows `7977063476`, `associatespaullegal@gmail.com`, “40 years” and Mon–Sun 9:00–21:00. The second phone, legacy email, experience and actual hours are owner-unverified; no correction was submitted. The [dated readback](evidence/Local_Public_Followup_2026-11-01.json) and appended citation record preserve this as core-address agreement, not full field-level agreement.
