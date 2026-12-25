@@ -23,7 +23,7 @@ export const getRelatedArticles = (current: ArticleSummary, count = 3): ArticleS
   const currentTerms = terms(current);
   const service = insightServiceLinks[current.slug];
   const topic = topicOf(current);
-  return ARTICLES.filter(article => article.id !== current.id && !held.has(article.slug))
+  return ARTICLES.filter(article => article.slug !== current.slug && !held.has(article.slug))
     .map(article => {
       const shared = [...terms(article)].filter(term => currentTerms.has(term)).length;
       const sameService = Boolean(service && service === insightServiceLinks[article.slug]);

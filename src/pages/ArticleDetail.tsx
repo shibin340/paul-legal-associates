@@ -212,7 +212,7 @@ const ArticleDetail: React.FC = () => {
                   <h3 className="text-2xs font-semibold tracking-[0.2em] uppercase text-gold mb-4">Related Insights</h3>
                   <div className="flex flex-col gap-4">
                     {related.map(r => (
-                      <Link key={r.id} to={`/insights/${r.slug}/`} className="group block no-underline pb-4 border-b border-navy/8 last:border-0 last:pb-0">
+                      <Link key={r.slug} to={`/insights/${r.slug}/`} className="group block no-underline pb-4 border-b border-navy/8 last:border-0 last:pb-0">
                         <div className="text-2xs text-gold mb-1.5">{r.category}</div>
                         <div className="text-[0.85rem] text-navy font-medium leading-snug group-hover:text-navy-light transition-colors">
                           {r.title}

@@ -3,6 +3,7 @@ const fs = require('fs');
 const path = require('path');
 const { JSDOM, VirtualConsole } = require('jsdom');
 const { loadSource } = require('./load-source');
+const { verifyArticleInventory } = require('./verify-article-inventory');
 
 const build = path.resolve(__dirname, '../build');
 const origin = 'https://paullegalassociates.com';
@@ -50,6 +51,8 @@ const serviceSlugs = serviceTopics.flatMap(topic => topic.members);
 const decisionGuides = loadSource(path.resolve(__dirname, '../src/serviceDecisionGuideData.ts')).remainingDecisionGuides;
 const articleContentPaths = require('../src/data/articleContentPaths.json');
 const articleSummaries = require('../src/data/articleIndex.json');
+const { serviceReading } = loadSource(path.resolve(__dirname, '../src/serviceReading.ts'));
+verifyArticleInventory(articleSummaries, require('../docs/seo/evidence/Insights_Inventory_2026-10-05.json'), require('../src/seo-awaiting-review.json'));
 const { getRelatedArticles } = loadSource(path.resolve(__dirname, '../src/data/articles.ts'));
 const heldSlugs = new Set(require('../src/seo-awaiting-review.json'));
 for (const article of articleSummaries) {
@@ -198,8 +201,11 @@ for (const route of pagePaths) {
     const topic = serviceTopics.find(group => group.members.includes(slug));
     if (slug !== topic.hub) assert(related.querySelector(`a[href="/expertise/${topic.hub}/"]`), `${route}: parent hub missing`);
     const reading = d.querySelector('nav[aria-label="Related insights"]');
-    if (reading) for (const link of reading.querySelectorAll('a')) {
-      assert(sitemap.includes(origin + link.getAttribute('href')), `${route}: related reading held from indexing`);
+    const expectedReading = (serviceReading[slug] || []).map(articleSlug => `/insights/${articleSlug}/`);
+    const actualReading = reading ? [...reading.querySelectorAll('a')].map(link => link.getAttribute('href')) : [];
+    assert.deepEqual(actualReading, expectedReading, `${route}: related reading differs from selected guide list`);
+    for (const href of actualReading) {
+      assert(sitemap.includes(origin + href), `${route}: related reading held from indexing`);
     }
   }
   if (route === '/finance-tax-regulatory-advisory/') {

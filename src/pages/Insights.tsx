@@ -136,7 +136,7 @@ const Insights: React.FC = () => {
             <>
               {/* ── Featured article (large card) ── */}
               {featured && (
-                <AnimateIn key={featured.id} className="mb-12">
+                <AnimateIn key={featured.slug} className="mb-12">
                   <Link
                     to={`/insights/${featured.slug}/`}
                     className="group grid grid-cols-1 lg:grid-cols-[1fr_1.2fr] gap-0 no-underline border border-navy/10 bg-white overflow-hidden hover:shadow-deep transition-shadow duration-300"
@@ -173,7 +173,7 @@ const Insights: React.FC = () => {
               {/* ── Remaining articles grid ── */}
               <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-7">
                 {paginatedRest.map((article, i) => (
-                  <AnimateIn key={article.id} delay={i * 0.04}>
+                  <AnimateIn key={article.slug} delay={i * 0.04}>
                     <Link
                       to={`/insights/${article.slug}/`}
                       className="group flex flex-col h-full no-underline border border-navy/10 bg-white overflow-hidden hover:border-gold/40 hover:-translate-y-1 hover:shadow-card-hover transition-all duration-300"
