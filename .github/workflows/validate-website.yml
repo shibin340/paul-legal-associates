@@ -1,0 +1,31 @@
+name: Validate website before release
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [pla/website-safety-2026-12-26]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '18'
+      - name: Validate article and local-search records
+        run: |
+          node scripts/test-article-inventory.js
+          python3 scripts/local-search-records.py check
+          python3 scripts/test-local-search-records.py
+      - name: Install locked dependencies
+        run: npm ci --no-audit --no-fund
+      - name: Verify analytics consent and event collection
+        run: npm run verify:analytics
+      - name: Build and verify rendered routes
+        run: npm run build
