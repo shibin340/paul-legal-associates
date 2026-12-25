@@ -23,7 +23,7 @@ const FAQS = [
   },
   {
     q: "Do you provide Transfer Pricing support?",
-    a: "Yes. Engagements may include transaction identification, benchmarking, documentation, Form 3CEB coordination, Form 3CEAA / Master File support and other applicable Transfer Pricing requirements."
+    a: "Yes. Engagements may include transaction identification, benchmarking, documentation, coordination of prescribed accountant reports, Master File support and other transfer-pricing requirements applicable to the relevant tax period."
   },
   {
     q: "Can you support ECB transactions?",
@@ -246,10 +246,14 @@ const FinanceTaxRegulatoryAdvisory: React.FC = () => {
               </p>
               <ul className="text-[0.82rem] text-navy/80 space-y-2 list-disc pl-5">
                 <li>Computation and review of domestic and cross-border withholding tax.</li>
-                <li>Form 24Q (Salary TDS) and Form 26Q (Non-Salary TDS) quarterly filings.</li>
-                <li>Form 27Q filings for payments made to non-residents.</li>
-                <li>TDS reconciliation with Form 26AS/AIS and resolution of demand notices.</li>
+                <li>Quarterly TDS reporting under the applicable law: Forms 138 (salary), 140 (resident non-salary payments) and 144 (non-resident non-salary payments), where applicable under the Income-tax Act, 2025.</li>
+                <li>Earlier-period statements or corrections (including Forms 24Q, 26Q and 27Q where applicable), and other transaction-specific statements as required.</li>
+                <li>TDS reconciliation against the applicable tax-credit and annual information records, and review of demand notices.</li>
               </ul>
+              <p className="text-[0.82rem] text-navy/80 leading-relaxed mt-4" id="income-tax-period-guidance">
+                The tax period and the applicable payment or credit event determine the relevant law and reporting procedure. Check the <a href="https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/tds-compliance" target="_blank" rel="noopener noreferrer" className="text-navy underline hover:text-gold">Income Tax Department's transition guidance</a> and <a href="https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/income-tax-forms?mobile-app=1" target="_blank" rel="noopener noreferrer" className="text-navy underline hover:text-gold">information on tax forms</a> for the relevant transaction. Statutory reports requiring certification remain the responsibility of eligible professionals.
+              </p>
+              <p className="text-xs text-muted mt-3">Income-tax references updated <time dateTime="2026-12-26">26 December 2026</time>.</p>
             </div>
 
             {/* 05 */}
@@ -289,7 +293,7 @@ const FinanceTaxRegulatoryAdvisory: React.FC = () => {
               </p>
               <ul className="text-[0.82rem] text-navy/80 space-y-2 list-disc pl-5">
                 <li>Statutory Audit support under the Companies Act, 2013 and Ind AS/AS alignment.</li>
-                <li>Tax Audit preparation and coordination under Section 44AB.</li>
+                <li>Tax-audit preparation and coordination with eligible accountants under section 63 of the Income-tax Act, 2025 (or section 44AB of the Income-tax Act, 1961 for applicable earlier periods).</li>
                 <li>Quarterly financial reviews, interim audits, and ledger scrutiny.</li>
                 <li>Voucher audits, related-party transaction scrutiny, and fixed-asset verification.</li>
               </ul>
@@ -302,9 +306,9 @@ const FinanceTaxRegulatoryAdvisory: React.FC = () => {
                 Comprehensive compliance for cross-border and specified domestic related-party transactions.
               </p>
               <ul className="text-[0.82rem] text-navy/80 space-y-2 list-disc pl-5">
-                <li>Form 3CEB preparation, accountant's report, and filing support.</li>
+                <li>Transfer-pricing documentation and coordination of the applicable prescribed accountant's report and filing support.</li>
                 <li>Transfer pricing study, FAR analysis, and contemporaneous benchmarking.</li>
-                <li>Master File (Form 3CEAA Part A & B) and Country-by-Country Reporting (CbCR).</li>
+                <li>Master File and Country-by-Country Reporting (CbCR), where applicable for the relevant reporting period.</li>
                 <li>Arm's-length determination and dispute risk mitigation.</li>
               </ul>
             </div>
@@ -421,7 +425,7 @@ const FinanceTaxRegulatoryAdvisory: React.FC = () => {
                 <li>Foreign entity Indian tax assessment and tax-refund claims.</li>
                 <li>Cross-border withholding tax and DTAA treaty benefits.</li>
                 <li>Permanent Establishment (PE) reviews and business connection audits.</li>
-                <li>Foreign Tax Credit (FTC) review and Form 67 filings.</li>
+                <li>Foreign Tax Credit (FTC) review and applicable reporting for the relevant tax period.</li>
               </ul>
             </div>
 
