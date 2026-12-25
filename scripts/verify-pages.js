@@ -268,7 +268,11 @@ for (const route of pagePaths) {
     const section = heading.closest('section');
     assert(section.querySelector('ol li'), `${route}: initial next steps missing`);
     assert(section.querySelector('a[href^="https://"]'), `${route}: official resource missing`);
-    assert(section.querySelector('time[datetime="2026-10-05"]'), `${route}: meaningful update date missing`);
+    const guide = decisionGuides[guideSlug];
+    assert(guide.updatedOn !== null, `${route}: draft guide requires a verified public update date before release`);
+    const guideDate = guide.updatedOn?.iso || '2026-10-05';
+    assert(section.querySelector(`time[datetime="${guideDate}"]`), `${route}: meaningful update date missing`);
+    if (guide.updatedOn) assert.equal(pageUpdates[route], guideDate, `${route}: page update date differs from guide date`);
   }
   if (route === '/insights/') {
     assert.equal(d.querySelectorAll('nav[aria-label="Property and land guides"] a').length, 8);

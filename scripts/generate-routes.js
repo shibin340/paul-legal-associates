@@ -47,12 +47,17 @@ const awaitingArticleReview = new Set(
 // Editorial dates are explicitly maintained after substantive content/link
 // changes. A build or deployment does not advance undated pages.
 const pageUpdates = require('../src/pageUpdates.json');
+// Editorial dates follow the firm's India calendar, not the CI runner's UTC day.
+const editorialDateParts = new Intl.DateTimeFormat('en-CA', {
+  timeZone: 'Asia/Kolkata', year: 'numeric', month: '2-digit', day: '2-digit'
+}).formatToParts(new Date());
+const editorialToday = ['year', 'month', 'day'].map(type => editorialDateParts.find(part => part.type === type).value).join('-');
 for (const [route, date] of Object.entries(pageUpdates)) {
   const normalized = route === '/' ? '/' : route.slice(0, -1);
   if (!route.endsWith('/') || !pages.some(page => page.route === normalized) || awaitingArticleReview.has(normalized)) {
     throw new Error(`Meaningful update date has an invalid or held route: ${route}`);
   }
-  if (!/^\d{4}-\d{2}-\d{2}$/.test(date) || new Date(date).toISOString().slice(0, 10) !== date || date > new Date().toISOString().slice(0, 10)) {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(date) || new Date(date).toISOString().slice(0, 10) !== date || date > editorialToday) {
     throw new Error(`Invalid meaningful update date for ${route}: ${date}`);
   }
 }

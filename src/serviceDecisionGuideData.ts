@@ -7,11 +7,93 @@ export type DecisionGuide = {
   consideration: string;
   sources: GuideLink[];
   related: GuideLink[];
+  // Null marks new guidance awaiting a verified public update date.
+  updatedOn?: { iso: string; label: string } | null;
 };
 
 // Practical preparation material for existing services, not a statement that
 // any regulator, lender or court will approve a particular outcome.
 export const remainingDecisionGuides: Record<string, DecisionGuide> = {
+  'legal-compliance-audit': {
+    heading: 'Establish the scope of an employer legal-compliance review',
+    introduction: 'Employment and regulatory obligations depend on the type of establishment, work locations, workforce arrangements, applicable government and existing licences or registrations. A review can distinguish legal risks and missing records from work requiring financial, secretarial or other specialist verification.',
+    documents: [
+      'Establishment and workforce profile, locations, registrations and applicable licences or permissions.',
+      'Appointment letters, employment policies, work schedules, wage and statutory-contribution record summaries.',
+      'Contractor or manpower agreements, relevant worker records and compliance responsibilities.',
+      'Any inspection report, notice, pending inquiry or approaching deadline; initially use anonymised summaries rather than individual employee records.'
+    ],
+    steps: [
+      'Identify the applicable laws, regulations and transitional requirements against the establishment and workforce facts.',
+      'Review the documents and allocate any unresolved questions to the employer, its legal adviser or the appropriately qualified professional.',
+      'Record priorities, responsible persons and follow-up dates; assess whether any specific legal issue requires separate advice.'
+    ],
+    consideration: 'A legal review is not a statutory financial or secretarial audit, nor certification that every obligation has been fulfilled. Check current rules and notification dates before adopting a generic checklist.',
+    sources: [
+      { href: 'https://www.labour.gov.in/offerings/schemes-and-services/details/labour-codes-gzNzQzMtQWa', label: 'Ministry of Labour and Employment: Labour Codes, rules and notifications' },
+      { href: 'https://www.mca.gov.in/content/dam/mca/pdf/CompaniesAct2013.pdf', label: 'Ministry of Corporate Affairs: Companies Act, including audit and certification provisions' }
+    ],
+    related: [
+      { href: '/expertise/labour-employment-hr-workplace-compliance/', label: 'Labour and employment legal matters' },
+      { href: '/expertise/posh-compliance-internal-committee/', label: 'Workplace sexual-harassment prevention and committee arrangements' },
+      { href: '/expertise/corporate-compliance-governance-legal-retainership/', label: 'Corporate governance and recurring legal matters' },
+      { href: '/insights/labour-code-readiness-2026/', label: 'Labour Code readiness: preparation and legal issues' }
+    ],
+    updatedOn: { iso: '2026-12-26', label: '26 December 2026' }
+  },
+  'corporate-compliance-governance-legal-retainership': {
+    heading: 'Identify the governance decisions and recurring legal obligations',
+    introduction: 'Company-law and governance questions can involve directors’ authority, decision-making and resolutions, shareholder arrangements, regulatory notices, material contracts and responsibility for recurring compliance. The scope depends on the particular entity, its constitution, business activities and existing advisers.',
+    documents: [
+      'Entity details, constitutional documents and current ownership or capital structure.',
+      'Relevant minutes, resolutions, delegated-authority records and shareholder arrangements.',
+      'Existing compliance calendars, notices, licences, agreements and decisions approaching approval.',
+      'Details of the company’s responsible officers and existing professional appointments for the work in question.'
+    ],
+    steps: [
+      'Identify the entity, the proposed decision or regulatory obligation, and the legal questions to be resolved.',
+      'Review powers, documentation, approvals, timelines and any related commercial or employment issues.',
+      'Separate legal advice and documentation from reserved certification, audit or filing work and confirm the responsible qualified professional before proceeding.'
+    ],
+    consideration: 'Under the Companies Act, statutory company audit and prescribed secretarial audit are separate regulated functions. The applicable requirements, exemptions and appointments must be assessed on the facts. Retained legal advice does not replace those professional functions.',
+    sources: [
+      { href: 'https://www.mca.gov.in/content/dam/mca/pdf/CompaniesAct2013.pdf', label: 'Companies Act, 2013: governance and sections 141 and 204' },
+      { href: 'https://www.mca.gov.in/', label: 'Ministry of Corporate Affairs: company services, rules and updates' }
+    ],
+    related: [
+      { href: '/expertise/corporate-commercial-advisory/', label: 'Corporate and commercial legal information' },
+      { href: '/expertise/contract-drafting-vetting-transaction-documentation/', label: 'Contract drafting and review' },
+      { href: '/expertise/legal-compliance-audit/', label: 'Legal compliance review' },
+      { href: '/insights/starting-business-india-legal-compliance-checklist/', label: 'Business formation and legal compliance considerations' }
+    ],
+    updatedOn: { iso: '2026-12-26', label: '26 December 2026' }
+  },
+  'contract-drafting-vetting-transaction-documentation': {
+    heading: 'Identify the transaction and the risks in the agreement',
+    introduction: 'A new commercial agreement, renewal, amendment, termination or dispute requires different analysis. A review starts with the commercial objective and complete text, the parties, their authority, the proposed obligations and the relevant legal framework.',
+    documents: [
+      'Complete current draft or signed agreement, schedules and amendments, including the version being negotiated.',
+      'The proposed commercial terms, scope of services or supply, delivery and payment milestones.',
+      'Material correspondence and known concerns about warranties, indemnities, liability, intellectual property, confidentiality or performance.',
+      'Any governing-law, jurisdiction or dispute-resolution terms and approaching signing, renewal or notice date.'
+    ],
+    steps: [
+      'Identify the transaction, parties, other governing documents and the purpose of the review.',
+      'Examine the allocation of rights, obligations, payment, risk, remedies, termination and dispute treatment against the actual commercial terms.',
+      'Distinguish negotiation points from legal requirements and identify outstanding approvals or documents before signing.'
+    ],
+    consideration: 'A template alone cannot determine enforceability or suitability. Cross-border transactions and special regulated activities may require separate advice. Do not upload confidential agreements through an open form; first establish an appropriate document-sharing arrangement.',
+    sources: [
+      { href: 'https://www.indiacode.nic.in/bitstream/123456789/2187/2/A187209.pdf', label: 'India Code: the Indian Contract Act, 1872' }
+    ],
+    related: [
+      { href: '/expertise/corporate-commercial-advisory/', label: 'Corporate and commercial legal information' },
+      { href: '/expertise/corporate-compliance-governance-legal-retainership/', label: 'Corporate governance and recurring legal matters' },
+      { href: '/expertise/commercial-litigation-arbitration/', label: 'Commercial dispute and arbitration considerations' },
+      { href: '/insights/contract-drafting-agreement-review-mou-nda/', label: 'Agreement drafting and review considerations' }
+    ],
+    updatedOn: { iso: '2026-12-26', label: '26 December 2026' }
+  },
   'property-transactions-conveyancing': {
     heading: 'Plan the transfer before agreeing the signing date',
     introduction: 'A resale flat, inherited property, CIDCO leasehold plot and development transaction require different transfer documents. Conveyancing work should connect the ownership review to the agreed price, payment stages, possession and conditions for completion. Tell us whether you are buying, selling, gifting or documenting another transfer in Panvel, Navi Mumbai or elsewhere in Maharashtra.',
