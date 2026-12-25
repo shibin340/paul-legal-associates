@@ -123,7 +123,9 @@ const ServiceDecisionGuides: React.FC<{ slug: string }> = ({ slug }) => {
           {guide.related.map(item => <li key={item.href}><Link to={item.href} className={linkClass}>{item.label}</Link></li>)}
         </ul>
       </nav>
-      <p className="mt-5 text-[0.78rem] text-muted">Preparation guidance updated <time dateTime="2026-10-05">5 October 2026</time>.</p>
+      {guide.updatedOn !== null && (
+        <p className="mt-5 text-[0.78rem] text-muted">Preparation guidance updated <time dateTime={guide.updatedOn?.iso || "2026-10-05"}>{guide.updatedOn?.label || "5 October 2026"}</time>.</p>
+      )}
     </section>
   );
 };
