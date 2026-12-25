@@ -54,7 +54,7 @@ const serviceSlugs = serviceTopics.flatMap(topic => topic.members);
 const decisionGuides = loadSource(path.resolve(__dirname, '../src/serviceDecisionGuideData.ts')).remainingDecisionGuides;
 const articleContentPaths = require('../src/data/articleContentPaths.json');
 const articleSummaries = require('../src/data/articleIndex.json');
-const { serviceReading } = loadSource(path.resolve(__dirname, '../src/serviceReading.ts'));
+const { serviceReading, insightServiceLinks } = loadSource(path.resolve(__dirname, '../src/serviceReading.ts'));
 verifyArticleInventory(articleSummaries, require('../docs/seo/evidence/Insights_Inventory_2026-10-05.json'), require('../src/seo-awaiting-review.json'));
 const { getRelatedArticles } = loadSource(path.resolve(__dirname, '../src/data/articles.ts'));
 const heldSlugs = new Set(require('../src/seo-awaiting-review.json'));
@@ -297,6 +297,15 @@ for (const route of pagePaths) {
   }
   if (route.startsWith('/insights/') && route !== '/insights/') {
     assert(d.querySelector('main a[href="tel:+917977063567"]'), `${route}: article call path`);
+    const linkedService = insightServiceLinks[route.split('/')[2]];
+    if (linkedService) {
+      const serviceRoute = `/expertise/${linkedService}/`;
+      assert(!heldArticleRoutes.has(route) && sitemap.includes(origin + route), `${route}: held article used for contextual service navigation`);
+      assert(routes.has(serviceRoute) && sitemap.includes(origin + serviceRoute), `${route}: missing preferred service destination`);
+      const contextual = d.querySelectorAll('article nav[aria-label="Related legal service"] a');
+      assert.equal(contextual.length, 1, `${route}: expected one related legal service`);
+      assert.equal(contextual[0].getAttribute('href'), serviceRoute, `${route}: incorrect preferred legal service`);
+    }
   }
   if (route === '/contact/') assert(!d.querySelector('main').textContent.includes('[...]'), 'Truncated FAQ still visible');
   dom.window.close();
