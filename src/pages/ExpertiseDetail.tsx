@@ -8,6 +8,7 @@ import { getServiceMetadata } from '../serviceMetadata';
 import { getRelatedServices, getServiceTopic } from '../serviceTopics';
 import { serviceReading } from '../serviceReading';
 import ServiceDecisionGuides from './ServiceDecisionGuides';
+import preparationPageReview from '../preparationPageReview.json';
 
 const ExpertiseDetail: React.FC = () => {
   const { slug } = useParams<{ slug: string }>();
@@ -21,6 +22,10 @@ const ExpertiseDetail: React.FC = () => {
   if (!area) {
     return <Navigate to="/expertise/" replace />;
   }
+  const reviewDate = (preparationPageReview as Record<string, string | null>)[`/expertise/${area.slug}/`];
+  const preparationDate = reviewDate ? (
+    <p className="text-xs text-navy/70 mb-4">Preparation guidance updated <time dateTime={reviewDate}>{new Intl.DateTimeFormat('en-IN', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(reviewDate + 'T00:00:00Z'))}</time>.</p>
+  ) : null;
   const topic = getServiceTopic(area.slug);
   const relatedServices = getRelatedServices(area, PRACTICE_AREAS);
   const relatedArticles = (serviceReading[area.slug] || [])
@@ -134,13 +139,14 @@ const ExpertiseDetail: React.FC = () => {
                   </ul>
                   <h4 className="font-semibold text-navy mb-3">Where public records can be checked</h4>
                   <p className="text-[0.9rem] text-navy/80 leading-[1.7] mb-3">
-                    Maharashtra's official land-records, registration and project portals provide useful starting points. A portal result should be read with the other documents and the particular transaction.
+                    Maharashtra's official land-records, registration and project portals provide useful starting points. A registered document, revenue entry or negative search result is not in itself a complete title opinion. Reconcile the chain of title, possession, restrictions and relevant registration, security-interest, court and authority records, taking account of each search's scope and date.
                   </p>
                   <ul className="list-disc pl-5 space-y-2 text-[0.9rem] text-navy/80 leading-[1.7] mb-7">
                     <li><a href="https://bhulekh.mahabhumi.gov.in/" target="_blank" rel="noopener noreferrer" className="text-navy underline hover:text-gold">Maharashtra land records (Mahabhulekh)</a> for available 7/12 or property-card information.</li>
                     <li><a href="https://igrmaharashtra.gov.in/Home" target="_blank" rel="noopener noreferrer" className="text-navy underline hover:text-gold">Department of Registration and Stamps</a> for registered-document search services.</li>
                     <li><a href="https://maharera.maharashtra.gov.in/" target="_blank" rel="noopener noreferrer" className="text-navy underline hover:text-gold">MahaRERA</a> for relevant registered-project information.</li>
                   </ul>
+                  {preparationDate}
                   <nav aria-label="Related property guidance" className="bg-cream p-5 border border-navy/10">
                     <h4 className="font-semibold text-navy mb-3">Explore related matters</h4>
                     <ul className="list-disc pl-5 space-y-2 text-[0.9rem]">
@@ -169,8 +175,9 @@ const ExpertiseDetail: React.FC = () => {
                     <li>The question you need resolved: plot identity, area, access, contribution, compensation or a pending response.</li>
                   </ul>
                   <p className="text-[0.9rem] text-navy/80 leading-[1.7] mb-6">
-                    <a href="https://cidco.maharashtra.gov.in/Page?Token=D4AAA8D3366" target="_blank" rel="noopener noreferrer" className="text-navy underline hover:text-gold">CIDCO's NAINA information hub</a> lists scheme-specific documents. Match the scheme number and notice date to your property; a plan from a different scheme may not answer your question.
+                    <a href="https://cidco.maharashtra.gov.in/Page?Token=D4AAA8D3366" target="_blank" rel="noopener noreferrer" className="text-navy underline hover:text-gold">CIDCO's NAINA information hub</a> lists scheme-specific documents. Match the scheme number and notice date to your property; a plan from a different scheme may not answer your question. Keep the original-plot and proposed or sanctioned final-plot particulars together, with area, ownership records and current notice or order. A plot table alone does not establish final entitlement, possession, title or compensation.
                   </p>
+                  {preparationDate}
                   <nav aria-label="Related NAINA guidance" className="bg-cream p-5 border border-navy/10">
                     <h4 className="font-semibold text-navy mb-3">Related guidance</h4>
                     <ul className="list-disc pl-5 space-y-2 text-[0.9rem]">
@@ -231,8 +238,9 @@ const ExpertiseDetail: React.FC = () => {
                     If an active complaint is involved, first tell us that there is a live matter and any approaching date. Please do not put names, evidence or sensitive allegations in the website's enquiry form; we can discuss a suitable way to share relevant records after initial contact.
                   </p>
                   <p className="text-[0.9rem] text-navy/80 leading-[1.7] mb-6">
-                    The <a href="https://www.indiacode.nic.in/handle/123456789/2104" target="_blank" rel="noopener noreferrer" className="text-navy underline hover:text-gold">official India Code text of the 2013 Act</a> is a starting point for the statutory framework. The applicable arrangement should be checked against the organisation's facts and current rules.
+                    The <a href="https://www.indiacode.nic.in/handle/123456789/2104" target="_blank" rel="noopener noreferrer" className="text-navy underline hover:text-gold">official India Code text of the 2013 Act</a> is a starting point for the statutory framework. Check committee constitution, written appointments, eligibility and workplace locations against the Act and applicable rules. Where the law directs the matter to the Local Committee, including establishments with fewer than ten workers or a complaint against the employer, identify the correct forum. Separate policy and training work from impartial committee or inquiry functions, and check conflicts and confidentiality before discussing an active complaint.
                   </p>
+                  {preparationDate}
                   <nav aria-label="Related POSH guidance" className="bg-cream p-5 border border-navy/10">
                     <h4 className="font-semibold text-navy mb-3">Related workplace guidance</h4>
                     <ul className="list-disc pl-5 space-y-2 text-[0.9rem]">

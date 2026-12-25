@@ -220,16 +220,46 @@ export const remainingDecisionGuides: Record<string, DecisionGuide> = {
       'Compare contracts, payroll and records with the relevant obligations; distinguish missing documentation from a substantive compliance issue.',
       'Agree practical corrective work, responsibilities and a review calendar, or the response required in a live dispute.'
     ],
-    consideration: 'Do not assume one salary structure, contribution rate or headcount rule applies to every establishment. Keep sensitive employee or complaint details out of an initial public enquiry. A POSH committee or live complaint requires its own confidentiality and conflict review.',
+    consideration: 'Check the applicable government, commencement and transitional provisions, and distinguish final notifications from draft rules. Do not assume one salary structure, contribution rate or headcount rule applies to every establishment. Keep sensitive employee or complaint details out of an initial public enquiry. A POSH committee or live complaint requires its own confidentiality and conflict review.',
     sources: [
       { href: 'https://www.epfindia.gov.in/site_en/For_Employers.php', label: 'EPFO: official employer services and guidance' },
-      { href: 'https://www.esic.gov.in/', label: 'ESIC: official employer and contribution information' }
+      { href: 'https://www.esic.gov.in/', label: 'ESIC: official employer and contribution information' },
+      { href: 'https://www.labour.gov.in/static/uploads/2026/12/c04cb2d8b2c5c0cf867ffa37f23f7f43.pdf', label: 'Ministry of Labour and Employment: additional FAQs on the four Labour Codes and Central Rules' },
+      { href: 'https://labour.maharashtra.gov.in/en/notifications', label: 'Maharashtra Labour Department: notifications, including draft rules' }
     ],
     related: [
       { href: '/expertise/posh-compliance-internal-committee/', label: 'POSH policy and Internal Committee support' },
       { href: '/insights/pf-esic-factory-contract-labour-compliance/', label: 'PF, ESIC and workplace-compliance records' },
-      { href: '/partners/sonam-paul/', label: 'Adv. Sonam Paul — labour law and compliance practice' }
-    ]
+      { href: '/partners/sonam-paul/', label: 'Adv. Sonam Paul — labour law and compliance practice' },
+      { href: '/expertise/industrial-licensing-manufacturing-regulatory-law/', label: 'Industrial licensing and regulatory legal matters' }
+    ],
+    updatedOn: { iso: '2026-12-26', label: '26 December 2026' }
+  },
+  'industrial-licensing-manufacturing-regulatory-law': {
+    heading: 'Prepare for an industrial licensing or workplace-regulatory review',
+    introduction: 'For an existing or proposed manufacturing facility, warehouse or industrial unit in Maharashtra, identify the premises, activity, operational stage and exact regulatory question. Opening a facility, expanding operations, responding to an inspection and renewing a permission can involve different documents and requirements.',
+    documents: [
+      'Facility location, business entity, activity and process description; whether the site is proposed, operating or being expanded.',
+      'Land or occupation records, existing permissions, licences and applicable consent conditions, including renewal or inspection correspondence.',
+      'Workforce categories and contractor arrangements, registers or record summaries relevant to the issue.',
+      'The inspection notice or correspondence, relevant conditions, response dates and available specialist reports; keep personal and commercially sensitive records out of an initial public enquiry.'
+    ],
+    steps: [
+      'Identify the relevant legal framework, competent authority and current notifications for the specific activity and establishment.',
+      'Review the permissions, conditions, dates, contractual responsibilities and record gaps; identify which questions require technical or professional verification.',
+      'Identify legal response options and outstanding documents, allocate responsibility for corrective action, and record applicable deadlines.'
+    ],
+    consideration: 'Licensing, labour and environmental obligations depend on the facility and activity. Draft rules are not final notifications. A legal review does not constitute environmental, engineering or occupational-safety testing, inspection or certification; arrange eligible technical or other professional input where required.',
+    sources: [
+      { href: 'https://mpcb.gov.in/en/consentmgt/water-and-air-act', label: 'Maharashtra Pollution Control Board: consent information' },
+      { href: 'https://labour.maharashtra.gov.in/en/notifications', label: 'Maharashtra Labour Department: official notifications' },
+      { href: 'https://www.labour.gov.in/static/uploads/2026/12/c04cb2d8b2c5c0cf867ffa37f23f7f43.pdf', label: 'Ministry of Labour and Employment: Labour Codes and Central Rules FAQs' }
+    ],
+    related: [
+      { href: '/expertise/labour-employment-hr-workplace-compliance/', label: 'Labour and employment legal matters' },
+      { href: '/expertise/legal-compliance-audit/', label: 'Legal compliance review' }
+    ],
+    updatedOn: { iso: '2026-12-26', label: '26 December 2026' }
   },
   'taxation-gst-fiscal-litigation': {
     heading: 'Identify the tax period, notice and issue before preparing a response',

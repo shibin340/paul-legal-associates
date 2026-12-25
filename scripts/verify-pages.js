@@ -40,6 +40,9 @@ for (const [oldRoute, targetRoute] of Object.entries(legacyRedirects)) {
   assert.equal(d.querySelectorAll('script').length, 0, `${oldRoute}: redirect must work without JavaScript`);
 }
 const pageUpdates = require('../src/pageUpdates.json');
+const preparationReviewDates = require('../src/preparationPageReview.json');
+const { sections: preparationSections, verifyPreparationReviewDates } = require('./verify-preparation-review-dates');
+verifyPreparationReviewDates(preparationReviewDates, pageUpdates);
 const datedSitemap = [...fs.readFileSync(path.join(build, 'sitemap.xml'), 'utf8').matchAll(/<url><loc>(.*?)<\/loc><lastmod>(.*?)<\/lastmod><\/url>/g)];
 assert.equal(datedSitemap.length, Object.keys(pageUpdates).length, 'Missing or manufactured sitemap dates');
 for (const [, url, date] of datedSitemap) assert.equal(date, pageUpdates[new URL(url).pathname], `Unmaintained sitemap date: ${url}`);
@@ -260,6 +263,10 @@ for (const route of pagePaths) {
   }
   if (route === '/expertise/labour-employment-hr-workplace-compliance/') {
     assert(d.querySelector('nav[aria-label="Related workplace service"] a[href="/expertise/posh-compliance-internal-committee/"]'), 'Workplace service cross-link missing');
+  }
+  if (preparationSections[route]) {
+    const heading = d.getElementById(preparationSections[route]);
+    assert(heading && heading.closest('section').querySelector(`time[datetime="${preparationReviewDates[route]}"]`), `${route}: approved preparation update date missing from the existing guide`);
   }
   const guideSlug = route.startsWith('/expertise/') ? route.split('/')[2] : '';
   if (decisionGuides[guideSlug]) {
