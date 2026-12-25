@@ -23,8 +23,8 @@ jobs:
           node scripts/test-article-inventory.js
           python3 scripts/local-search-records.py check
           python3 scripts/test-local-search-records.py
-      - name: Install locked dependencies
-        run: npm ci --no-audit --no-fund
+      - name: Install dependencies (same method as production)
+        run: npm install --no-audit --no-fund
       - name: Verify analytics consent and event collection
         run: npm run verify:analytics
       - name: Build and verify rendered routes
