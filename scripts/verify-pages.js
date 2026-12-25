@@ -217,6 +217,12 @@ for (const route of pagePaths) {
     assert.equal(d.querySelectorAll('#finance-faq details').length, 10, 'Finance FAQ answers missing from initial HTML');
     assert(d.querySelector('#finance-faq').textContent.includes('Panvel office'), 'Local finance FAQ answer missing');
     assert(d.querySelector('meta[name="description"]').content.includes('Virtual CFO'), 'Finance description missing service intent');
+    const taxPeriod = d.getElementById('income-tax-period-guidance');
+    assert(taxPeriod && taxPeriod.querySelector('a[href="https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/tds-compliance"]'), 'Official TDS transition guidance missing');
+    assert(taxPeriod.parentElement.querySelector(`time[datetime="${pageUpdates[route]}"]`), 'Finance tax reference update date missing');
+    for (const phrase of ['Forms 138', '140 (resident', '144 (non-resident', 'section 63 of the Income-tax Act, 2025', 'section 44AB of the Income-tax Act, 1961']) {
+      assert(d.querySelector('main').textContent.includes(phrase), `Finance: period-aware tax reference missing: ${phrase}`);
+    }
   }
   if (route === '/expertise/property-title-verification-due-diligence/') {
     assert(d.getElementById('title-review-guide'), 'Title review guide missing');
