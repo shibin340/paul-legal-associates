@@ -12,8 +12,8 @@ export const serviceReading: Record<string, string[]> = {
   'land-acquisition-compensation-matters': ['land-acquisition-compensation-rights', 'land-acquisition-compensation-guide'],
   'navi-mumbai-airport-land-transactions': ['cidco-naina-airport-land-acquisition-services', 'due-diligence-agricultural-non-agricultural-land'],
   'corporate-commercial-advisory': ['starting-business-india-legal-compliance-checklist', 'contract-drafting-agreement-review-mou-nda'],
-  'legal-compliance-audit': ['labour-code-readiness-2026', 'pf-esic-factory-contract-labour-compliance'],
-  'corporate-compliance-governance-legal-retainership': ['starting-business-india-legal-compliance-checklist', 'contract-drafting-agreement-review-mou-nda'],
+  'legal-compliance-audit': ['labour-code-readiness-2026', 'pf-esic-factory-contract-labour-compliance', 'legal-ehs-compliance-audit-warehouse-manufacturing'],
+  'corporate-compliance-governance-legal-retainership': ['corporate-legal-retainership-general-counsel', 'starting-business-india-legal-compliance-checklist', 'contract-drafting-agreement-review-mou-nda'],
   'contract-drafting-vetting-transaction-documentation': ['contract-drafting-agreement-review-mou-nda'],
   'commercial-litigation-arbitration': ['commercial-arbitration-vs-litigation', 'commercial-arbitration-contract-disputes'],
   'labour-employment-hr-workplace-compliance': ['labour-code-readiness-2026', 'pf-esic-factory-contract-labour-compliance', 'labour-employment-law-services', 'wrongful-termination-unpaid-salary-claims'],
@@ -21,6 +21,8 @@ export const serviceReading: Record<string, string[]> = {
   'corporate-commercial-ma-startup-law': ['mergers-acquisitions-legal-essentials', 'starting-business-india-legal-compliance-checklist'],
   'arbitration-mediation-adr': ['commercial-arbitration-vs-litigation', 'commercial-arbitration-contract-disputes'],
   'taxation-gst-fiscal-litigation': ['gst-tax-litigation-advisory'],
+  'industrial-licensing-manufacturing-regulatory-law': ['legal-ehs-compliance-audit-warehouse-manufacturing'],
+  'logistics-warehousing-supply-chain-law': ['logistics-warehousing-law-navi-mumbai', 'legal-ehs-compliance-audit-warehouse-manufacturing'],
 };
 
 // One preferred service destination per selected article. This avoids a
@@ -49,5 +51,8 @@ export const insightServiceLinks: Record<string, string> = {
   'pf-esic-factory-contract-labour-compliance': 'labour-employment-hr-workplace-compliance',
   'posh-compliance-internal-committee-services': 'posh-compliance-internal-committee',
   'posh-compliance-employers-mumbai-navi-mumbai': 'posh-compliance-internal-committee',
-  'gst-tax-litigation-advisory': 'taxation-gst-fiscal-litigation'
+  'gst-tax-litigation-advisory': 'taxation-gst-fiscal-litigation',
+  'legal-ehs-compliance-audit-warehouse-manufacturing': 'industrial-licensing-manufacturing-regulatory-law',
+  'logistics-warehousing-law-navi-mumbai': 'logistics-warehousing-supply-chain-law',
+  'corporate-legal-retainership-general-counsel': 'corporate-compliance-governance-legal-retainership'
 };
