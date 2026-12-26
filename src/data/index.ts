@@ -1890,7 +1890,7 @@ export const ARTICLES: Article[] = [
       {
         "heading": "Start With Your Establishment and Applicable Rules",
         "paragraphs": [
-          "Identify the legal entity, each workplace, workforce categories and the appropriate government before changing a policy. Central and state rule-making should be checked separately; a draft rule should not be described as a final obligation. The Maharashtra Labour Department publishes Codes, rules and implementation material for local establishments.",
+          "Identify the legal entity, each workplace, workforce categories and the appropriate government before changing a policy. Central and state rule-making should be checked separately; a draft rule should not be described as a final obligation. Maharashtra published the final Wage Rules on 5 November 2026 and the final Industrial Relations and Social Security Rules on 1 December 2026. These must be distinguished from draft OSH rules and from Central rules; for each workplace, check the relevant Government, Gazette notification and period.",
           "A Panvel office, a factory and a contractor workforce can raise different applicability questions. Record which provisions and notifications support each proposed change instead of applying one generic checklist to every location."
         ]
       },
@@ -1944,6 +1944,18 @@ export const ARTICLES: Article[] = [
           {
             "label": "Maharashtra Labour Department: current Codes, rules and notices",
             "href": "https://labour.maharashtra.gov.in/en/publication/new-labour-code"
+          },
+          {
+            "label": "Maharashtra Wage Rules, 2026 — Gazette of 5 November 2026",
+            "href": "https://labour.maharashtra.gov.in/sites/default/files/2026-11/maharashtra-wage-rules-2026-final.pdf"
+          },
+          {
+            "label": "Maharashtra Industrial Relations Rules, 2026 — Gazette of 1 December 2026",
+            "href": "https://labour.maharashtra.gov.in/sites/default/files/2026-12/part-i-l-ext-no-102.pdf"
+          },
+          {
+            "label": "Social Security (Maharashtra) Rules, 2026 — Gazette of 1 December 2026",
+            "href": "https://labour.maharashtra.gov.in/sites/default/files/2026-12/mahaaraasatara-saamaajaika-saurakasaa-naiyama-2026.pdf"
           }
         ]
       }
@@ -21199,7 +21211,7 @@ export const ARTICLES: Article[] = [
         "paragraphs": [
           "The Industrial Relations Code, 2020 and the relevant Code on Wages, 2019 provisions commenced on 21 November 2025. Use the applicable Code framework for current issues; assess earlier events, accrued rights and saved actions separately.",
           "The Industrial Relations Code (Amendment) Act, 2026, effective from 21 November 2025, clarifies repeal of the Industrial Disputes Act, 1947 and the other two central enactments listed in section 104. Existing tribunals and statutory authorities continue until the corresponding Code bodies function. Savings and transition provisions require review before choosing a procedure or treating an existing claim as ended.",
-          "Identify whether the Central or State Government is the appropriate Government for the establishment. The final Central Rules, 2026 and the Maharashtra draft rules listed by the State Labour Department have different status. Central rules are not automatically the procedure for every Maharashtra workplace. Check applicable Gazette notifications, saved rules and the relevant authority before using a form or filing route."
+          "Identify whether the Central or State Government is the appropriate Government for the establishment. Maharashtra Wage Rules, 2026 were published on 5 November 2026 and Maharashtra Industrial Relations Rules, 2026 on 1 December 2026. Both specify commencement on Gazette publication. Central Rules are not automatically the procedure for every Maharashtra workplace. Check applicable final notifications, saved provisions and the competent authority before using a form or filing route."
         ]
       },
       {
@@ -21273,8 +21285,16 @@ export const ARTICLES: Article[] = [
             "href": "https://labour.maharashtra.gov.in/sites/default/files/2026-04/the-code-on-wages-2019-no-29-of-2019_0.pdf"
           },
           {
-            "label": "Maharashtra Labour Department: Codes, State draft rules and Central Rules",
+            "label": "Maharashtra Labour Department: current Codes, final State rules, draft rules and Central rules",
             "href": "https://labour.maharashtra.gov.in/en/publication/new-labour-code"
+          },
+          {
+            "label": "Maharashtra Wage Rules, 2026 — Gazette of 5 November 2026",
+            "href": "https://labour.maharashtra.gov.in/sites/default/files/2026-11/maharashtra-wage-rules-2026-final.pdf"
+          },
+          {
+            "label": "Maharashtra Industrial Relations Rules, 2026 — Gazette of 1 December 2026",
+            "href": "https://labour.maharashtra.gov.in/sites/default/files/2026-12/part-i-l-ext-no-102.pdf"
           },
           {
             "label": "Industrial Relations (Central) Rules, 2026: final Gazette rules",
@@ -21324,7 +21344,7 @@ export const ARTICLES: Article[] = [
         "heading": "Check Status, Dates and the Proper Route",
         "paragraphs": [
           "The Industrial Relations Code and relevant Code on Wages provisions commenced on 21 November 2025. The 2026 amendment to section 104 clarifies repeal of the Industrial Disputes Act and continuity of existing tribunals and authorities until Code replacements function. Earlier events, saved actions and pending proceedings need separate review.",
-          "An industrial-dispute remedy depends on statutory status and the dispute; the Code on Wages has its own claims-authority framework under section 45. Do not assume a managerial role removes every wage remedy or that every employee has the same termination remedy. Check the appropriate Government, applicable Central or Maharashtra rules, any saved procedure and the competent authority. A Maharashtra draft rule is not a final filing requirement."
+          "An industrial-dispute remedy depends on statutory status and the dispute; the Code on Wages has its own claims-authority framework under section 45. Do not assume a managerial role removes every wage remedy or that every employee has the same termination remedy. Check the appropriate Government, applicable Central or Maharashtra rules, any saved procedure and the competent authority. The Maharashtra Wage Rules were published on 5 November 2026 and Maharashtra Industrial Relations Rules on 1 December 2026; distinguish the applicable final rules from draft proposals and verify which procedure governs the relevant period."
         ]
       },
       {
@@ -21393,6 +21413,14 @@ export const ARTICLES: Article[] = [
           {
             "label": "Maharashtra Labour Department: applicable Codes and rule publications",
             "href": "https://labour.maharashtra.gov.in/en/publication/new-labour-code"
+          },
+          {
+            "label": "Maharashtra Wage Rules, 2026 — Gazette of 5 November 2026",
+            "href": "https://labour.maharashtra.gov.in/sites/default/files/2026-11/maharashtra-wage-rules-2026-final.pdf"
+          },
+          {
+            "label": "Maharashtra Industrial Relations Rules, 2026 — Gazette of 1 December 2026",
+            "href": "https://labour.maharashtra.gov.in/sites/default/files/2026-12/part-i-l-ext-no-102.pdf"
           },
           {
             "label": "Industrial Relations (Central) Rules, 2026: final Gazette rules",
@@ -21479,10 +21507,14 @@ export const ARTICLES: Article[] = [
       {
         heading: "Legal Provisions Commonly Considered",
         list: [
-          "Industrial Employment (Standing Orders) Act, 1946 or applicable labour-code provisions;",
-          "Industrial Disputes Act, 1947;",
+          "Industrial Relations Code, 2020 (including standing-order and industrial-dispute provisions) and applicable rules, including the Maharashtra Industrial Relations Rules, 2026 where relevant;",
+          "Repeal and savings under section 104 of the Industrial Relations Code as amended in 2026, including relevant earlier standing orders, proceedings and saved actions;",
           "Principles of natural justice;",
           "Service rules and evidence law."
+        ],
+        resources: [
+          { label: "Industrial Relations Code (Amendment) Act, 2026", href: "https://www.labour.gov.in/static/uploads/2026/02/91ef39e2096112f8b798e6c45c732e2f.pdf" },
+          { label: "Maharashtra Industrial Relations Rules, 2026 — Gazette of 1 December 2026", href: "https://labour.maharashtra.gov.in/sites/default/files/2026-12/part-i-l-ext-no-102.pdf" }
         ]
       },
       {
@@ -21616,7 +21648,7 @@ export const ARTICLES: Article[] = [
       "heading": "Use the Current Framework, Then Identify the Establishment",
       "paragraphs": [
         "An employer audit in Navi Mumbai, Taloja, Panvel or Raigad should start with the actual establishment, workforce and wage period. Map direct employees and contractor workers to the work they perform; reconcile attendance, payroll, contributions and contractor invoices. A registration certificate alone is not evidence that every worker is covered or every month paid.",
-        "The Labour Codes are in force; they should not be described as awaiting commencement. The OSH Code commenced on 21 November 2025. Social Security Code provisions were brought into force through notified stages. Final Social Security (Central) Rules and OSH (Central) Rules were published on 8 May 2026. Read the applicable Code, rules, schemes, notifications and saved requirements together, including the law relevant to earlier defaults. A list of the old EPF, ESI, Factories and Contract Labour Acts alone is no longer a sufficient current-law checklist."
+        "The Labour Codes are in force; they should not be described as awaiting commencement. The OSH Code commenced on 21 November 2025. Social Security Code provisions were brought into force through notified stages. Final Social Security (Central) Rules and OSH (Central) Rules were published on 8 May 2026. The Social Security (Maharashtra) Rules, 2026 were published on 1 December 2026; check their scope and the applicable Central schemes separately. Read the applicable Code, rules, schemes, notifications and saved requirements together, including the law relevant to earlier defaults. A list of the old EPF, ESI, Factories and Contract Labour Acts alone is no longer a sufficient current-law checklist."
       ]
     },
     {
@@ -21677,6 +21709,10 @@ export const ARTICLES: Article[] = [
         {
           "label": "Social Security (Central) Rules, 2026 — G.S.R. 344(E), 8 May 2026",
           "href": "https://www.labour.gov.in/static/uploads/2026/05/49aa9b62c2125499c37399b90e969d67.pdf"
+        },
+        {
+          "label": "Social Security (Maharashtra) Rules, 2026 — Gazette of 1 December 2026",
+          "href": "https://labour.maharashtra.gov.in/sites/default/files/2026-12/mahaaraasatara-saamaajaika-saurakasaa-naiyama-2026.pdf"
         },
         {
           "label": "EPFO Ministry announcement — 2026 scheme and legacy compliance (PIB Mumbai)",
@@ -24149,11 +24185,16 @@ export const ARTICLES: Article[] = [
       {
         heading: "Relevant Legal and Regulatory Framework",
         list: [
-          "Factories Act, 1948 and applicable Maharashtra factory rules;",
-          "Applicable labour codes when brought into force;",
+          "Occupational Safety, Health and Working Conditions Code, 2020 (in force from 21 November 2025), applicable rules and notifications, and relevant earlier requirements saved under section 143;",
+          "Other applicable Labour Codes, rules, statutory schemes, notifications and transitional provisions for the relevant establishment and period;",
           "Boilers Act, 2025 and technical safety requirements;",
           "Environment, pollution-control and waste-management laws;",
           "Fire, electrical and industrial licensing rules."
+        ],
+        resources: [
+          { label: "Occupational Safety, Health and Working Conditions Code, 2020", href: "https://labour.maharashtra.gov.in/sites/default/files/2025-09/osh_gazette_0.pdf" },
+          { label: "OSH (Central) Rules, 2026 — Gazette of 8 May 2026", href: "https://www.labour.gov.in/static/uploads/2026/05/ee246f790cad0b8e99c3828f34fa09a6.pdf" },
+          { label: "Maharashtra Labour Department — current rule publications and draft-rule status", href: "https://labour.maharashtra.gov.in/en/publication/new-labour-code" }
         ]
       }
     ]

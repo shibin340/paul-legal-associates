@@ -220,12 +220,12 @@ export const remainingDecisionGuides: Record<string, DecisionGuide> = {
       'Compare contracts, payroll and records with the relevant obligations; distinguish missing documentation from a substantive compliance issue.',
       'Agree practical corrective work, responsibilities and a review calendar, or the response required in a live dispute.'
     ],
-    consideration: 'Check the applicable government, commencement and transitional provisions, and distinguish final notifications from draft rules. Do not assume one salary structure, contribution rate or headcount rule applies to every establishment. Keep sensitive employee or complaint details out of an initial public enquiry. A POSH committee or live complaint requires its own confidentiality and conflict review.',
+    consideration: 'Check the applicable government, commencement and transitional provisions. Maharashtra published final Wage Rules on 5 November 2026 and final Industrial Relations and Social Security Rules on 1 December 2026; distinguish those from draft rules and apply the correct framework for the workplace and period. Do not assume one salary structure, contribution rate or headcount rule applies to every establishment. Keep sensitive employee or complaint details out of an initial public enquiry. A POSH committee or live complaint requires its own confidentiality and conflict review.',
     sources: [
       { href: 'https://www.epfindia.gov.in/site_en/For_Employers.php', label: 'EPFO: official employer services and guidance' },
       { href: 'https://www.esic.gov.in/', label: 'ESIC: official employer and contribution information' },
       { href: 'https://www.labour.gov.in/static/uploads/2026/12/c04cb2d8b2c5c0cf867ffa37f23f7f43.pdf', label: 'Ministry of Labour and Employment: additional FAQs on the four Labour Codes and Central Rules' },
-      { href: 'https://labour.maharashtra.gov.in/en/notifications', label: 'Maharashtra Labour Department: notifications, including draft rules' }
+      { href: 'https://labour.maharashtra.gov.in/en/publication/new-labour-code', label: 'Maharashtra Labour Department: final State rules, draft rules and current Codes' }
     ],
     related: [
       { href: '/expertise/posh-compliance-internal-committee/', label: 'POSH policy and Internal Committee support' },
@@ -252,7 +252,7 @@ export const remainingDecisionGuides: Record<string, DecisionGuide> = {
     consideration: 'Licensing, labour and environmental obligations depend on the facility and activity. Draft rules are not final notifications. A legal review does not constitute environmental, engineering or occupational-safety testing, inspection or certification; arrange eligible technical or other professional input where required.',
     sources: [
       { href: 'https://mpcb.gov.in/en/consentmgt/water-and-air-act', label: 'Maharashtra Pollution Control Board: consent information' },
-      { href: 'https://labour.maharashtra.gov.in/en/notifications', label: 'Maharashtra Labour Department: official notifications' },
+      { href: 'https://labour.maharashtra.gov.in/en/publication/new-labour-code', label: 'Maharashtra Labour Department: current Codes and State rule publications' },
       { href: 'https://www.labour.gov.in/static/uploads/2026/12/c04cb2d8b2c5c0cf867ffa37f23f7f43.pdf', label: 'Ministry of Labour and Employment: Labour Codes and Central Rules FAQs' }
     ],
     related: [
