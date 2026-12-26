@@ -25116,7 +25116,7 @@ export const ARTICLES: Article[] = [
         paragraphs: [
           "Almost every organisation processes personal data.",
           "Employee records, customer databases, CCTV footage, contact information, KYC documents, mobile numbers, email addresses, recruitment data and website enquiries may all form part of an organisation's information ecosystem.",
-          "India's Digital Personal Data Protection Act, 2023 establishes a dedicated statutory framework governing digital personal data, and the Digital Personal Data Protection Rules, 2025 were published by the Ministry of Electronics and Information Technology on November 14, 2025.",
+          "India's Digital Personal Data Protection Act, 2023 establishes a dedicated statutory framework governing digital personal data. The Act's commencement notification (G.S.R. 843(E)) and the Digital Personal Data Protection Rules, 2025 (G.S.R. 846(E)), both dated 13 November 2025, provide for staged commencement. The main processing, notice, consent and Data Principal rights provisions in sections 3–17, except section 6(9), are scheduled to commence eighteen months after Gazette publication. Section 6(9), which concerns Consent Managers, and Rule 4 have a one-year commencement period. As of 26 December 2026, businesses should distinguish readiness for the later obligations from requirements already in force, and verify the applicable notification, transition and any amendments.",
           "For management teams, the important question is therefore not merely “Does the IT team know about DPDP?”",
           "It is: Does the organisation know what personal data it holds, why it holds it and who can access it?"
         ]
@@ -25135,7 +25135,7 @@ export const ARTICLES: Article[] = [
         heading: "Review Notices and Consent",
         paragraphs: [
           "The DPDP framework places significant importance on lawful processing, notice and consent.",
-          "Where consent is relied upon, the Act requires it to be free, specific, informed, unconditional and unambiguous, through clear affirmative action. It also contemplates the ability of the Data Principal to withdraw consent.",
+          "When the corresponding provisions commence, section 6 sets standards for valid, affirmative consent and provides for its withdrawal. Businesses should prepare to meet those standards without assuming that all substantive DPDP duties are already in force.",
           "Accordingly, businesses should review website forms, application interfaces, customer onboarding documents and marketing databases rather than assuming that an old generic privacy clause is sufficient."
         ]
       },
@@ -25151,7 +25151,7 @@ export const ARTICLES: Article[] = [
         heading: "Prepare for Data-Principal Rights and Grievances",
         paragraphs: [
           "The statutory framework provides rights relating to access, correction, updating, erasure and grievance redressal in the circumstances prescribed by the legislation.",
-          "Businesses therefore require an internal workflow explaining who receives such requests, who verifies them, which department must respond and how the organisation documents compliance."
+          "Businesses should prepare an internal workflow explaining who receives such requests, who verifies them, which department must respond and how the organisation documents compliance, while separately checking obligations applicable today."
         ]
       },
       {
@@ -25162,6 +25162,13 @@ export const ARTICLES: Article[] = [
           "The sensible approach is therefore phased: determine applicability, map personal data, identify legal bases and notices, review vendors and contracts, establish retention practices, create breach-response procedures and allocate internal responsibility.",
           "Organisations that begin this exercise before a regulatory problem arises are likely to find implementation considerably easier.",
           "Paul Legal Associates advises businesses on legal compliance, corporate governance, contractual risk, technology-law matters and regulatory readiness, including the development of practical compliance frameworks suited to the organisation's operations."
+        ]
+      },
+      {
+        heading: "Official commencement and rules",
+        resources: [
+          { label: "Gazette of India: DPDP Act commencement notification, G.S.R. 843(E)", href: "https://egazette.gov.in/WriteReadData/2025/267647.pdf" },
+          { label: "MeitY: Digital Personal Data Protection Rules, 2025, G.S.R. 846(E), rule 1", href: "https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf" }
         ]
       }
     ]
