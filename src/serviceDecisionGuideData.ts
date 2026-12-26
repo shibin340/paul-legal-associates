@@ -327,5 +327,60 @@ export const remainingDecisionGuides: Record<string, DecisionGuide> = {
       { href: '/expertise/contract-drafting-vetting-transaction-documentation/', label: 'Transaction document and contract review' },
       { href: '/expertise/commercial-litigation-arbitration/', label: 'Commercial dispute preparation' }
     ]
+  },
+  'logistics-warehousing-supply-chain-law': {
+    heading: 'Prepare for a warehouse or logistics contract and claims review',
+    introduction: 'A warehouse lease, a third-party logistics (3PL) contract, a cold-chain arrangement and a cargo-loss claim raise different legal questions. For operations in Taloja, Panvel, Navi Mumbai or elsewhere, identify the facility, the contracting parties, the goods, the custody and movement arrangements, and the issue that requires review.',
+    documents: [
+      'Complete warehouse lease or service agreement, work orders, schedules, service levels and amendments, including any relevant subcontracting terms.',
+      'Goods receipts, delivery records, stock and inventory reconciliation, transport documents and e-way bills where relevant.',
+      'Agreed liability limits, indemnities, insurance terms, notice provisions and supporting correspondence; for an incident, preserve the contemporaneous loss, condition or temperature records.',
+      'Relevant site permissions and operating records, the parties’ responsibilities, the amount in dispute if any and the next contractual or statutory response date.'
+    ],
+    steps: [
+      'Identify the parties’ roles, applicable contract and law, who held custody at each stage, and which obligations or documents are in issue.',
+      'Review responsibility for storage, handling, delivery, loss, delay, payment, insurance and the relevant notice or claim requirements; assess the facility-specific regulatory questions separately.',
+      'Identify necessary contract amendments, documentary gaps or the available response and dispute-resolution options, with due attention to the relevant dates.'
+    ],
+    consideration: 'Liability, insurance coverage and documentary obligations depend on the agreement, the movement and the applicable law. Preserve originals and relevant electronic records in a live claim. A legal review is not a technical safety inspection, stock audit or insurer’s coverage determination; specialist verification may be required.',
+    sources: [
+      { href: 'https://www.indiacode.nic.in/bitstream/123456789/2020/1/a2007-37.pdf', label: 'India Code: Warehousing (Development and Regulation) Act, 2007' },
+      { href: 'https://upload.indiacode.nic.in/showfile?actid=AC_CEN_30_42_000010_200741_1517807327557&filename=a2007-41.pdf&type=actfile', label: 'India Code: Carriage by Road Act, 2007' },
+      { href: 'https://docs.ewaybillgst.gov.in/', label: 'Official GST e-way bill system: guidance and updates' }
+    ],
+    related: [
+      { href: '/expertise/contract-drafting-vetting-transaction-documentation/', label: 'Contract drafting and review' },
+      { href: '/expertise/industrial-licensing-manufacturing-regulatory-law/', label: 'Industrial facility regulatory review' },
+      { href: '/insights/legal-ehs-compliance-audit-warehouse-manufacturing/', label: 'Legal and EHS compliance review for warehouses' },
+      { href: '/insights/logistics-warehousing-law-navi-mumbai/', label: 'Logistics and warehousing legal considerations' }
+    ],
+    updatedOn: { iso: '2026-12-26', label: '26 December 2026' }
+  },
+  'international-trade-fema-cross-border-business': {
+    heading: 'Prepare for an India-entry or cross-border transaction review',
+    introduction: 'Setting up an Indian subsidiary, investing across borders, remitting funds and negotiating an import or export arrangement raise different legal and regulatory questions. Begin with the parties’ jurisdictions and residence, business activity, the proposed transaction or payment, its timing and the commercial objective.',
+    documents: [
+      'Entity and ownership structure, proposed Indian or overseas activity, the parties’ legal names, residence and relevant corporate authority records.',
+      'Proposed or executed agreements, term sheets, investment or payment arrangements and the intended timing, currency and flow of funds.',
+      'Relevant authorised dealer bank correspondence, existing approvals, registrations or reporting records; for trade, the invoice, goods or service description, trade and transport documentation where applicable.',
+      'Any notice, regulatory correspondence, transaction deadline and the specific legal, tax or reporting question; initially keep identity, banking and commercially sensitive records out of a public enquiry.'
+    ],
+    steps: [
+      'Identify the transaction, parties, applicable legal and regulatory framework, relevant dates and the appropriate authority.',
+      'Review contractual rights, corporate approvals and the legal questions around the structure, transfer or remittance; identify the reporting, tax or technical questions requiring separate verification.',
+      'Confirm the documents, sequencing, responsible parties and relevant professional or authorised dealer bank input before proceeding with a specific engagement.'
+    ],
+    consideration: 'The appropriate structure, approvals and reporting depend on the parties, residence, transaction type and applicable directions, rules and notifications. Legal advice does not replace the authorised dealer bank’s checks, prescribed filings or regulated audit, tax and secretarial functions. Do not assume a transaction or remittance is permitted solely because a standard form exists.',
+    sources: [
+      { href: 'https://www.rbi.org.in/scripts/FS_Notification.aspx?fn=5&fnn=2786', label: 'Reserve Bank of India: FEMA master directions and notifications' },
+      { href: 'https://content.dgft.gov.in/Website/dgftprod/61d61bc2-272e-4880-b96c-c8f685a3b244/Foreign%20Trade%20Policy%202023.pdf', label: 'DGFT: Foreign Trade Policy, 2023 — read with applicable amendments and notices' }
+    ],
+    related: [
+      { href: '/expertise/international-commercial-transactions-cross-border/', label: 'Cross-border commercial transaction review' },
+      { href: '/expertise/corporate-commercial-ma-startup-law/', label: 'Corporate formation and transaction documentation' },
+      { href: '/expertise/corporate-compliance-governance-legal-retainership/', label: 'Company governance and recurring legal obligations' },
+      { href: '/finance-tax-regulatory-advisory/', label: 'Finance, tax and regulatory legal information' }
+    ],
+    updatedOn: { iso: '2026-12-26', label: '26 December 2026' }
   }
 };
