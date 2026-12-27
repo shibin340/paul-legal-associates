@@ -32,4 +32,16 @@ function verifyArticleInventory(articles, ledger, awaitingReview) {
     'Review holds differ from the editorial ledger');
 }
 
-module.exports = { verifyArticleInventory };
+// Keep the historic SEO evidence ledger unchanged. The additions register
+// contains only approved public article identities and their indexability.
+function loadReviewedArticleInventory() {
+  const historic = require('../docs/seo/evidence/Insights_Inventory_2026-10-05.json');
+  const additions = require('../src/insightsAdditions.json');
+  assert.equal(historic.total, historic.records.length, 'Historic ledger total mismatch');
+  assert.equal(historic.held, historic.records.filter(record => !record.indexable).length, 'Historic ledger hold mismatch');
+  assert.equal(additions.total, additions.records.length, 'Additions register total mismatch');
+  assert(additions.records.every(record => record.indexable === true), 'Additions must be explicitly indexable');
+  return { total: historic.total + additions.total, held: historic.held, records: [...historic.records, ...additions.records] };
+}
+
+module.exports = { verifyArticleInventory, loadReviewedArticleInventory };
