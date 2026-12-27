@@ -12,6 +12,11 @@ const ITEMS_TO_LOAD_MORE = 6;
 
 // The newest editorial additions are also discoverable in the initial HTML.
 const NEW_INSIGHT_SLUGS = [
+  "inherited-property-sale-maharashtra-title-document-reconciliation",
+  "naina-tps-11-original-final-plot-document-reconciliation",
+  "contract-labour-vendor-exit-handover-compliance",
+  "workplace-regulatory-inspection-records-response-readiness",
+  "company-financial-close-legal-records-audit-handover",
   "vendor-data-processing-agreements-dpdp-readiness",
   "employer-separation-termination-decision-documentation",
   "warehouse-cargo-loss-damage-claims-evidence",
