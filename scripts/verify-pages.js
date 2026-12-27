@@ -26,7 +26,7 @@ function walk(dir) {
 walk(build);
 const routes = new Set(pagePaths);
 const sitemap = [...fs.readFileSync(path.join(build, 'sitemap.xml'), 'utf8').matchAll(/<loc>(.*?)<\/loc>/g)].map(m => m[1]);
-assert.equal(pagePaths.length, 252, 'Unexpected change to the reviewed content inventory');
+assert.equal(pagePaths.length, 257, 'Unexpected change to the reviewed content inventory');
 assert.deepEqual(redirectPaths.sort(), Object.keys(legacyRedirects).sort(), 'Missing legacy redirect artifact');
 for (const [oldRoute, targetRoute] of Object.entries(legacyRedirects)) {
   assert(routes.has(targetRoute), `${oldRoute}: redirect target is not an existing canonical page`);
@@ -47,7 +47,7 @@ const datedSitemap = [...fs.readFileSync(path.join(build, 'sitemap.xml'), 'utf8'
 assert.equal(datedSitemap.length, Object.keys(pageUpdates).length, 'Missing or manufactured sitemap dates');
 for (const [, url, date] of datedSitemap) assert.equal(date, pageUpdates[new URL(url).pathname], `Unmaintained sitemap date: ${url}`);
 assert.equal(sitemap.length, new Set(sitemap).size, 'Duplicate sitemap URLs');
-assert.equal(sitemap.length, 244, 'Unexpected change to the reviewed sitemap inventory');
+assert.equal(sitemap.length, 249, 'Unexpected change to the reviewed sitemap inventory');
 const serviceTopics = require('../src/serviceTopics.json');
 const heldArticleRoutes = new Set(require('../src/seo-awaiting-review.json').map(slug => `/insights/${slug}/`));
 const serviceSlugs = serviceTopics.flatMap(topic => topic.members);
@@ -65,7 +65,7 @@ for (const article of articleSummaries) {
 const employmentRelated = getRelatedArticles(articleSummaries.find(article => article.slug === 'labour-code-readiness-2026'));
 assert(employmentRelated.some(article => article.slug === 'pf-esic-factory-contract-labour-compliance'), 'Employment recommendation lost relevant workforce support');
 assert(employmentRelated.every(article => !article.slug.startsWith('property-')), 'Employment sidebar contains unrelated property recommendations');
-assert.equal(articleSummaries.length, 159, 'Unexpected article inventory');
+assert.equal(articleSummaries.length, 164, 'Unexpected article inventory');
 assert(articleSummaries.every(article => !('content' in article)), 'Article bodies leaked into shared metadata');
 assert.equal(serviceSlugs.length, 83, 'Topic map must cover all 83 practices');
 assert.equal(new Set(serviceSlugs).size, 83, 'Practice assigned to multiple topics');
@@ -296,7 +296,7 @@ for (const route of pagePaths) {
     if (guide.updatedOn) assert.equal(pageUpdates[route], guideDate, `${route}: page update date differs from guide date`);
   }
   if (route === '/insights/') {
-    const newSlugs = ["company-signing-authority-board-approvals","commercial-contract-change-orders-acceptance-payment","posh-contractor-outsourced-workforce-shared-workplace","foreign-investment-indian-subsidiary-pre-funding-checklist","gst-demand-show-cause-notice-financial-year-response"];
+    const newSlugs = ["vendor-data-processing-agreements-dpdp-readiness","employer-separation-termination-decision-documentation","warehouse-cargo-loss-damage-claims-evidence","cersai-mortgage-search-property-title-verification","intercompany-services-agreements-indian-overseas-group","company-signing-authority-board-approvals","commercial-contract-change-orders-acceptance-payment","posh-contractor-outsourced-workforce-shared-workplace","foreign-investment-indian-subsidiary-pre-funding-checklist","gst-demand-show-cause-notice-financial-year-response"];
     const latestLinks = [...d.querySelectorAll('nav[aria-label="Recently added insights"] a')].map(a => a.getAttribute('href'));
     assert.deepEqual(latestLinks, newSlugs.map(slug => `/insights/${slug}/`), 'New Insights links missing or reordered');
     for (const link of latestLinks) assert(sitemap.includes(origin + link), `New Insight not indexable: ${link}`);
