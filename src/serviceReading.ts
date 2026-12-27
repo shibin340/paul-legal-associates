@@ -2,9 +2,10 @@
 // Selection is not a claim of substantive legal approval for the whole library.
 // The eight maritime articles awaiting review are deliberately absent here.
 export const serviceReading: Record<string, string[]> = {
+  'technology-transactions-saas-ai-digital-platform-law': ['vendor-data-processing-agreements-dpdp-readiness'],
   'banking-finance-securities-debt-restructuring': ['banking-finance-insolvency-debt-recovery', 'banking-disputes-rbi-ombudsman-complaints'],
   'property-real-estate': ['due-diligence-property-transactions', 'property-title-search-legal-due-diligence'],
-  'property-title-verification-due-diligence': ['property-title-search-legal-due-diligence', 'due-diligence-property-transactions'],
+  'property-title-verification-due-diligence': ['property-title-search-legal-due-diligence', 'due-diligence-property-transactions', 'cersai-mortgage-search-property-title-verification'],
   'property-transactions-conveyancing': ['due-diligence-property-transactions', 'property-registration-services'],
   'property-registration-services-mumbai-navi-mumbai': ['property-registration-services', 'due-diligence-property-transactions'],
   'rera-maharera-legal-services': ['rera-compliance-checklist-developers', 'maharera-order-non-compliance-execution-recovery'],
@@ -16,14 +17,14 @@ export const serviceReading: Record<string, string[]> = {
   'corporate-compliance-governance-legal-retainership': ['corporate-legal-retainership-general-counsel', 'starting-business-india-legal-compliance-checklist', 'contract-drafting-agreement-review-mou-nda', 'company-signing-authority-board-approvals'],
   'contract-drafting-vetting-transaction-documentation': ['contract-drafting-agreement-review-mou-nda', 'commercial-contract-change-orders-acceptance-payment'],
   'commercial-litigation-arbitration': ['commercial-arbitration-vs-litigation', 'commercial-arbitration-contract-disputes'],
-  'labour-employment-hr-workplace-compliance': ['labour-code-readiness-2026', 'pf-esic-factory-contract-labour-compliance', 'labour-employment-law-services', 'wrongful-termination-unpaid-salary-claims'],
+  'labour-employment-hr-workplace-compliance': ['labour-code-readiness-2026', 'pf-esic-factory-contract-labour-compliance', 'labour-employment-law-services', 'wrongful-termination-unpaid-salary-claims', 'employer-separation-termination-decision-documentation'],
   'posh-compliance-internal-committee': ['posh-compliance-employers-mumbai-navi-mumbai', 'posh-compliance-internal-committee-services', 'posh-contractor-outsourced-workforce-shared-workplace'],
   'corporate-commercial-ma-startup-law': ['mergers-acquisitions-legal-essentials', 'starting-business-india-legal-compliance-checklist'],
   'arbitration-mediation-adr': ['commercial-arbitration-vs-litigation', 'commercial-arbitration-contract-disputes'],
   'taxation-gst-fiscal-litigation': ['gst-tax-litigation-advisory', 'gst-demand-show-cause-notice-financial-year-response'],
   'industrial-licensing-manufacturing-regulatory-law': ['legal-ehs-compliance-audit-warehouse-manufacturing'],
-  'logistics-warehousing-supply-chain-law': ['logistics-warehousing-law-navi-mumbai', 'legal-ehs-compliance-audit-warehouse-manufacturing'],
-  'international-trade-fema-cross-border-business': ['foreign-investment-indian-subsidiary-pre-funding-checklist'],
+  'logistics-warehousing-supply-chain-law': ['logistics-warehousing-law-navi-mumbai', 'legal-ehs-compliance-audit-warehouse-manufacturing', 'warehouse-cargo-loss-damage-claims-evidence'],
+  'international-trade-fema-cross-border-business': ['foreign-investment-indian-subsidiary-pre-funding-checklist', 'intercompany-services-agreements-indian-overseas-group'],
 };
 
 // One preferred service destination per selected article. This avoids a
@@ -60,5 +61,10 @@ export const insightServiceLinks: Record<string, string> = {
   'commercial-contract-change-orders-acceptance-payment': 'contract-drafting-vetting-transaction-documentation',
   'posh-contractor-outsourced-workforce-shared-workplace': 'posh-compliance-internal-committee',
   'foreign-investment-indian-subsidiary-pre-funding-checklist': 'international-trade-fema-cross-border-business',
-  'gst-demand-show-cause-notice-financial-year-response': 'taxation-gst-fiscal-litigation'
+  'gst-demand-show-cause-notice-financial-year-response': 'taxation-gst-fiscal-litigation',
+  'vendor-data-processing-agreements-dpdp-readiness': 'technology-transactions-saas-ai-digital-platform-law',
+  'employer-separation-termination-decision-documentation': 'labour-employment-hr-workplace-compliance',
+  'warehouse-cargo-loss-damage-claims-evidence': 'logistics-warehousing-supply-chain-law',
+  'cersai-mortgage-search-property-title-verification': 'property-title-verification-due-diligence',
+  'intercompany-services-agreements-indian-overseas-group': 'international-trade-fema-cross-border-business'
 };
