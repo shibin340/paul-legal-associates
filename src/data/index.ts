@@ -26349,6 +26349,356 @@ export const ARTICLES: Article[] = [
     "authorRole": "Editorial information",
     "date": "December 27, 2026",
     "readTime": "3 min read"
+  },
+  {
+    "id": "a166",
+    "slug": "inherited-property-sale-maharashtra-title-document-reconciliation",
+    "title": "Selling Inherited Property in Maharashtra: Reconciling Title and Succession Documents",
+    "category": "Property Law",
+    "excerpt": "A practical checklist for identifying who can transfer an inherited flat, plot or land, reconciling the title chain and planning the sale documentation before accepting a commitment.",
+    "coverIcon": "🔑",
+    "tags": [
+      "Inherited Property",
+      "Title Due Diligence",
+      "Succession",
+      "Mutation",
+      "Conveyancing"
+    ],
+    "content": [
+      {
+        "heading": "Identify the transferor's actual interest before agreeing to sell",
+        "paragraphs": [
+          "The death of a recorded owner can leave several different documents showing different names. A prospective seller may have a death certificate, a will, a society transfer, a mutation entry or a court order, while the last registered purchase remains in the deceased owner's name. Each document serves a different purpose. The first task is to determine how the interest devolved and which persons, in which capacity, have authority to execute the proposed transfer.",
+          "Prepare a family and ownership chronology showing the acquisition, the death of each relevant owner, subsequent succession events, and any partition, release, settlement, gift, court order or transfer. Identify the applicable succession law and whether there is a will, competing claim, minor's interest, unresolved estate administration or a representative acting under authority. Do not assume that every person named in a record can sell the entire property."
+        ]
+      },
+      {
+        "heading": "Distinguish estate documents from the title chain",
+        "paragraphs": [
+          "The Repealing and Amending Act, 2025 omitted section 213 of the Indian Succession Act, 1925. The former statutory restriction should not be applied mechanically to a current transaction. Probate and letters of administration remain available where appropriate; existing orders, disputed wills, applicable law and the circumstances of an estate may require separate analysis. The amendment does not validate every will or establish the seller's authority by itself.",
+          "A succession certificate under Part X of the Indian Succession Act concerns debts and securities; it should not be treated as a conveyance of immovable property. An heirship document, nomination or society membership entry likewise needs to be understood in its particular context. The necessary evidence is different for a sale by heirs, an executor, an administrator, a beneficiary or a person holding a separately transferred share."
+        ]
+      },
+      {
+        "heading": "Reconcile the records property by property",
+        "list": [
+          "Last registered acquisition instrument and prior title chain; verify Index II and the relevant registered documents rather than relying on a single extract.",
+          "Death certificates, family details, applicable succession documents, original testamentary documents and any probate, letters of administration, or court orders where relevant.",
+          "Registered release, partition, settlement or other instruments affecting a share; reconcile the stated shares and the chronology.",
+          "For a flat, compare the society or lessor records, share certificate where applicable, property description, dues and authority-required records. For land, compare survey or Gat identifiers, 7/12, 8A, mutation and property card as applicable.",
+          "Check existing mortgages, litigation, acquisition or planning issues, restrictions on transfer and possession; identify any title gap before finalising the sale."
+        ]
+      },
+      {
+        "heading": "Do not equate a mutation with proof of ownership",
+        "paragraphs": [
+          "Maharashtra's e-Hakk facilities provide a route for certain 7/12 mutation applications, including heir entries. A revenue entry is useful evidence of the recorded position, but the Supreme Court has repeatedly distinguished mutation from creation or extinguishment of title. Reconcile the substantive ownership basis with the administrative record.",
+          "Once the parties and their capacity are established, review the sale deed, consideration arrangements, applicable registration and stamp requirements and subsequent record changes. Section 54 of the Transfer of Property Act differentiates an agreement to sell from the transfer itself. This overview is a document-preparation guide, not an opinion that any particular estate or property is marketable."
+        ]
+      },
+      {
+        "heading": "Official legal and record resources",
+        "resources": [
+          {
+            "label": "India Code – Repealing and Amending Act, 2025",
+            "href": "https://www.indiacode.nic.in/bitstream/123456789/22046/1/A2025-37.pdf"
+          },
+          {
+            "label": "India Code – Indian Succession Act, 1925 (read with subsequent amendments)",
+            "href": "https://upload.indiacode.nic.in/view-casepdf?id=AC_CEN_3_20_00058_192539_1523349789879&type=act"
+          },
+          {
+            "label": "Supreme Court – Jitendra Singh order on mutation and title, 6 September 2021",
+            "href": "https://api.sci.gov.in/supremecourt/2021/17825/17825_2021_43_17_29827_Order_06-Sep-2021.pdf"
+          },
+          {
+            "label": "Mahabhumi – e-Hakk FAQ",
+            "href": "https://ehakk.mahabhumi.gov.in/pdeferfar/assets/docs/PDE_FAQ.pdf"
+          },
+          {
+            "label": "India Code – Transfer of Property Act, 1882, section 54",
+            "href": "https://www.indiacode.nic.in/bitstream/123456789/14037/1/transfer_of_property_act8_%281%29.pdf"
+          }
+        ]
+      }
+    ],
+    "author": "Paul Legal Associates",
+    "authorRole": "Editorial information",
+    "date": "December 28, 2026",
+    "readTime": "3 min read"
+  },
+  {
+    "id": "a167",
+    "slug": "naina-tps-11-original-final-plot-document-reconciliation",
+    "title": "NAINA Town Planning Scheme No. 11: Reconciling Plot Records Before a Transaction",
+    "category": "Land Acquisition",
+    "excerpt": "An issue-specific guide to reading the published Preliminary NAINA TPS No. 11 documents alongside title instruments, government modifications and site records before buying, selling or developing land.",
+    "coverIcon": "📐",
+    "tags": [
+      "NAINA TPS 11",
+      "CIDCO",
+      "Town Planning Scheme",
+      "Original Plot",
+      "Final Plot",
+      "Panvel"
+    ],
+    "content": [
+      {
+        "heading": "Start with the specific scheme and the specific property",
+        "paragraphs": [
+          "CIDCO has published a Preliminary NAINA Town Planning Scheme No. 11 document package. The scheme material identifies parts of villages in Panvel taluka, including Derawali, Palaspe, Kudave, Nandgaon, Vadavali, Turnale (also rendered Turmale in documents) and Shirdhon. A village name alone does not demonstrate that an individual survey number or the whole landholding is included in the scheme.",
+          "This guide concerns the records for Scheme No. 11, not a general percentage of land return or a promise of development rights. The preliminary scheme materials include a description of the arbitrator's work, scheme plans, redistribution details and government modifications. Identify the applicable sanctioned document, effective stage and later modifications from the official records. Do not treat an earlier draft, a proposed plan or a map covering the wider village as the operative allotment."
+        ]
+      },
+      {
+        "heading": "Read the scheme's own document references together",
+        "paragraphs": [
+          "The published preliminary scheme text refers to Table B and plans 3 and 4 for the identification and areas of reconstituted final plots. It also describes procedures for changes to land records and a certificate of tenure and title in Form 7 under the Maharashtra Town Planning Schemes Rules, 1974. These references are useful entry points for a document review; their existence does not prove that the stated steps have occurred for a particular owner or parcel.",
+          "If different plan sheets, annexures, dates or copies appear to conflict, obtain the governing notification and corresponding authenticated tables and plans rather than selecting the most favourable record. In particular, a final plot identifier within a preliminary scheme is distinct from the legal stage of a final town planning scheme. Verify whether the scheme has moved to a later stage and whether a correction or modification affects the relevant plot."
+        ]
+      },
+      {
+        "heading": "Build a plot reconciliation worksheet",
+        "list": [
+          "Original property title instrument, current and historic survey or Gat number, subdivision, village, area and ownership share.",
+          "Original plot mapping within Scheme No. 11 and any records of partial inclusion or land outside the scheme boundary.",
+          "Corresponding final plot identifier, area, ownership allocation and relevant entries, using the operative Table B and the authenticated scheme plans; note all conflicts.",
+          "Government sanction notification and relevant schedules of changes, subsequent orders, clarification letters, demarcation records, possession or handover evidence, tenure and title certificate where available.",
+          "Current land records and mutation history, applicable access, reservation, road, development control and permitted use details; identify any unresolved mortgage, third-party claim, pending proceeding or charge."
+        ]
+      },
+      {
+        "heading": "Draft transaction terms around the verified interest",
+        "paragraphs": [
+          "A purchase relating to an original holding that has undergone plot redistribution may need a different property description from a purchase of the reconstituted interest. Trace the linkage between the prior registered title, current operative scheme entries and any post-scheme transfer or authority record. The parties should identify what is actually being conveyed and how any pending records, liabilities or development conditions are to be addressed.",
+          "A preliminary scheme document, map, Form 7 or land record should be assessed in the context of the complete title chain and current scheme status. The applicable permission, legal process, stamp treatment and obligations depend on the particular interest and facts. This is a guide to the records to collect, not a confirmation of allotment, title, possession, sanctioned FSI or compensation for a specific property."
+        ]
+      },
+      {
+        "heading": "Official scheme documents",
+        "resources": [
+          {
+            "label": "CIDCO – Preliminary NAINA Town Planning Scheme No. 11 document package (including scheme text and annexures)",
+            "href": "https://cidco.maharashtra.gov.in/Upload/20261201145411334.pdf"
+          },
+          {
+            "label": "CIDCO – NAINA TPS No. 11 preliminary scheme map",
+            "href": "https://cidco.maharashtra.gov.in/Upload/20261201145419711.pdf"
+          },
+          {
+            "label": "Maharashtra – Mahabhumi land record services",
+            "href": "https://mahabhumi.gov.in/Mahabhumilink/MainDashboard/MainDashboard"
+          }
+        ]
+      }
+    ],
+    "author": "Paul Legal Associates",
+    "authorRole": "Editorial information",
+    "date": "December 28, 2026",
+    "readTime": "3 min read"
+  },
+  {
+    "id": "a168",
+    "slug": "contract-labour-vendor-exit-handover-compliance",
+    "title": "Changing a Contract Labour Vendor: A Principal Employer's Exit and Handover Checklist",
+    "category": "Legal Compliance",
+    "excerpt": "Practical documentation for factories, warehouses and other establishments transitioning between manpower contractors, including worker records, wage reconciliation and unresolved statutory issues.",
+    "coverIcon": "👥",
+    "tags": [
+      "Contract Labour",
+      "Principal Employer",
+      "Vendor Transition",
+      "Wage Compliance",
+      "Industrial Compliance"
+    ],
+    "content": [
+      {
+        "heading": "Treat vendor transition as an employment-compliance event",
+        "paragraphs": [
+          "A change in security, housekeeping, loading, maintenance or other manpower vendor often starts as a procurement decision. The employment and workplace consequences require separate review. Before the outgoing contractor's term ends, identify the work performed, deployment period, workers affected, their employer, relevant locations, existing agreement, licences or registrations where applicable, pending claims and arrangements for continued work.",
+          "Do not assume that a new contractor automatically takes over every employment obligation or that contract closure automatically terminates rights. Determine who gives any necessary notices, who handles continued deployment or separation, how open matters will be addressed and whether the proposed arrangement raises a change in employment status or continuity requiring legal review."
+        ]
+      },
+      {
+        "heading": "Reconcile wage and worker-level records before closing the account",
+        "paragraphs": [
+          "The Occupational Safety, Health and Working Conditions Code, 2020 came into force on 21 November 2025. For arrangements within the applicable contract labour provisions, section 55 allocates wage payment responsibility to the contractor and makes provision for principal-employer payment and recovery where the contractor defaults or pays less than the amount due. The applicability of the relevant provisions, rules and prescribed wage periods should be checked for the establishment and relevant dates.",
+          "Do not treat the contractor's invoice, an aggregate payroll statement or a signed vendor no-dues letter as proof that each worker has been paid. Compare verified attendance, hours, wage records and disbursement evidence. Review lawful deductions, overtime, applicable social security records and any unresolved complaints separately; where exceptions emerge, determine the required action promptly rather than awaiting the commercial settlement."
+        ]
+      },
+      {
+        "heading": "Assemble an exit and handover file",
+        "list": [
+          "Agreement, scope, work orders, applicable contractor licence and establishment records, contractual notice, transition date and responsible persons.",
+          "Worker-wise deployment and attendance reconciliation, wage periods and actual payment evidence, overtime and outstanding lawful dues, with necessary access controls for personal information.",
+          "Applicable contribution or remittance evidence and outstanding issues, reviewed with qualified payroll or social-security professionals where needed.",
+          "Pending safety incidents, employment disputes, grievances, workplace complaints and legal correspondence; preserve restricted records and ensure the applicable process continues.",
+          "Inventory of keys, identification access, equipment, training and safety requirements, and the proposed incoming contractor's onboarding and responsibility matrix."
+        ]
+      },
+      {
+        "heading": "Close commercial and employment issues on separate tracks",
+        "paragraphs": [
+          "Record the dates and scope of each handover, which obligations remain open, and the evidence required for release or recovery under the contract. Do not impose unauthorised deductions on workers, use a vendor settlement as a substitute for statutory payments or compromise a complaint merely to achieve administrative closure. Where the contractor disputes the principal employer's claim, preserve the corresponding contract and supporting calculations.",
+          "The relevant state or central rules, including the applicable wage framework, must be checked for the time period and competent government. This checklist is general preparation and does not certify compliance or determine whether particular workers should be retained, transferred or separated."
+        ]
+      },
+      {
+        "heading": "Official legal and procedural resources",
+        "resources": [
+          {
+            "label": "India Code – Occupational Safety, Health and Working Conditions Code, 2020 (sections 53–55)",
+            "href": "https://www.indiacode.nic.in/bitstream/123456789/22041/1/a2020-37.pdf"
+          },
+          {
+            "label": "Maharashtra Labour Department – Labour Codes commencement notifications",
+            "href": "https://labour.maharashtra.gov.in/sites/default/files/2025-11/implementation-of-labour-codes.pdf"
+          },
+          {
+            "label": "Maharashtra Labour Department – Maharashtra Wage Rules, 2026",
+            "href": "https://labour.maharashtra.gov.in/sites/default/files/2026-11/maharashtra-wage-rules-2026-final.pdf"
+          }
+        ]
+      }
+    ],
+    "author": "Paul Legal Associates",
+    "authorRole": "Editorial information",
+    "date": "December 28, 2026",
+    "readTime": "3 min read"
+  },
+  {
+    "id": "a169",
+    "slug": "workplace-regulatory-inspection-records-response-readiness",
+    "title": "Preparing for a Workplace Regulatory Inspection: Records, Response and Corrective Action",
+    "category": "Legal Compliance",
+    "excerpt": "A practical inspection-response framework for industrial and business establishments, distinguishing applicable record duties, cooperation with the inspecting authority and evidence of corrective action.",
+    "coverIcon": "📋",
+    "tags": [
+      "Regulatory Inspection",
+      "Labour Codes",
+      "Workplace Records",
+      "Industrial Compliance",
+      "OSH"
+    ],
+    "content": [
+      {
+        "heading": "Understand what is being inspected",
+        "paragraphs": [
+          "An inspection may concern employment records, workplace health and safety, a specific incident, a statutory return or compliance with a direction. The establishment's obligations depend on its activities, location, classification, appropriate government and the laws and rules applying during the relevant period. Identify the authority, legal provision, facts and records requested rather than automatically treating every inspection as a general audit.",
+          "Under the Occupational Safety, Health and Working Conditions Code, 2020, section 33 deals with prescribed registers, workplace notices, wage statements and returns, while section 35 gives the Inspector-cum-Facilitator powers subject to the relevant rules. Section 40 addresses reasonable facilities for inspections and inquiries. Verify the scope, applicable rules and any special powers relevant to the establishment."
+        ]
+      },
+      {
+        "heading": "Prepare operational evidence, not just a compliance folder",
+        "list": [
+          "Identify the premises or activity covered, responsible management and safety or HR personnel, relevant registration/licence documents and periods under examination.",
+          "Gather the required worker, attendance, hours, wages, leave and overtime records and applicable returns. Check that different systems reconcile rather than assuming a filed return resolves inconsistencies.",
+          "Collect safety procedures, risk assessments, maintenance and training logs, incident records and the actual corrective actions, where relevant to the inspection.",
+          "Preserve contractor records and applicable welfare or other statutory documents; identify who holds originals and who can provide reliable explanations.",
+          "Ensure accessible copies are complete, dated and version-controlled. Limit unrelated disclosure while supplying the information and facilities lawfully required."
+        ]
+      },
+      {
+        "heading": "Handle the inspection transparently",
+        "paragraphs": [
+          "Designate an appropriate contact who can coordinate relevant records and staff. Keep a factual record of requests, documents produced, acknowledgements and follow-up observations. Cooperate with lawful requirements, including any authorised examination or inquiry. Where the scope or procedure needs clarification, address it through proper channels without obstruction.",
+          "Never manufacture, backdate or conceal records. If a document is missing, inaccurate or not applicable, record the real position, determine the cause and obtain advice on the appropriate response. Preserve relevant material, especially when there is an incident, dispute or statutory direction, and avoid interfering with witness accounts or complaint processes."
+        ]
+      },
+      {
+        "heading": "Convert observations into verified closure",
+        "paragraphs": [
+          "Track each observation or notice against its legal basis, required action, responsible person, evidence and applicable response date. Distinguish an immediate hazard or prohibition from a routine document discrepancy; urgent safety issues must be addressed without delay. Obtain qualified technical or statutory assistance when needed.",
+          "Identify the applicable government and current notified rules. The Maharashtra Labour Department's notifications identify draft OSH rules as such; do not use a draft as if it were the final rule applicable to a specific site. Other notified laws and transitional arrangements may be relevant. A legal readiness review is not a substitute for required technical inspections, statutory certificates or audits."
+        ]
+      },
+      {
+        "heading": "Official legal and procedural resources",
+        "resources": [
+          {
+            "label": "India Code – Occupational Safety, Health and Working Conditions Code, 2020 (sections 33, 35 and 40)",
+            "href": "https://www.indiacode.nic.in/bitstream/123456789/22041/1/a2020-37.pdf"
+          },
+          {
+            "label": "Maharashtra Labour Department – current notifications and rule status",
+            "href": "https://labour.maharashtra.gov.in/en/notifications"
+          }
+        ]
+      }
+    ],
+    "author": "Paul Legal Associates",
+    "authorRole": "Editorial information",
+    "date": "December 28, 2026",
+    "readTime": "3 min read"
+  },
+  {
+    "id": "a170",
+    "slug": "company-financial-close-legal-records-audit-handover",
+    "title": "Company Financial Close: Legal Records to Prepare for the Board and Statutory Auditors",
+    "category": "Corporate Retainership",
+    "excerpt": "A practical governance checklist for reconciling contracts, board approvals, liabilities and legal records ahead of financial reporting and professional audit work.",
+    "coverIcon": "📊",
+    "tags": [
+      "Corporate Governance",
+      "Financial Close",
+      "Board Records",
+      "Statutory Audit",
+      "Tax Documentation"
+    ],
+    "content": [
+      {
+        "heading": "Connect the financial record to the legal record",
+        "paragraphs": [
+          "A financial close is not confined to accounting entries. Transactions may depend on agreements, resolutions, delegated authority, related-party arrangements, unresolved claims, government notices, employment obligations or subsequent events. If the finance team and company records reflect different versions of the transaction, management needs to identify and resolve the discrepancy before reporting.",
+          "Section 128 of the Companies Act, 2013 addresses company books, relevant records and financial statements, and section 134 concerns approval and signing of the statements and the Board's report. Which other requirements apply depends on company status, transactions, reporting period, applicable rules and exemptions. A legal records review can help management identify documentation gaps but cannot certify the accounts."
+        ]
+      },
+      {
+        "heading": "Build a cross-functional document register",
+        "list": [
+          "Executed customer, supplier, financing, guarantee, lease, insurance and significant service agreements, including variations and termination rights affecting the reporting period.",
+          "Board and shareholder resolutions where applicable, delegations, interest declarations and transaction approvals; reconcile these with material commitments and payment records.",
+          "Related-party arrangements, documented approval and commercial basis, invoices, service evidence and outstanding balances to be reviewed by the relevant specialists.",
+          "Litigation, arbitration, regulatory and tax notices, claims, settlements and material employment disputes; identify their factual status and preserve the correspondence and orders.",
+          "Loan and security instruments, covenant obligations, asset acquisitions or disposals and subsequent events. Identify records that are still outstanding or have unresolved inconsistencies."
+        ]
+      },
+      {
+        "heading": "Coordinate the reporting and tax period correctly",
+        "paragraphs": [
+          "The Income Tax Department distinguishes assessment-year reporting under the Income-tax Act, 1961 from tax-year reporting under the Income-tax Act, 2025. For example, the department's current guidance explains that a tax audit report for financial year 2025–26 relates to assessment year 2026–27 under the earlier Act, even if the filing occurs after 1 April 2026. The applicable tax period and current forms must be confirmed with the qualified professional responsible for the filing.",
+          "For legal review, prepare a dated transaction register and copies of the primary documents, note the issues that require an accountant's determination, and avoid presenting tentative legal positions as final accounting treatments, tax computations or completed filings."
+        ]
+      },
+      {
+        "heading": "Keep professional responsibilities distinct",
+        "paragraphs": [
+          "Management is responsible for preparing and maintaining its records and coordinating the applicable approvals. Legal advice may address the terms, rights, duties, disputes and documentation supporting the transactions. Statutory financial audit under the Companies Act requires the appropriately eligible auditor under section 141; secretarial audit under section 204, where applicable, is for a company secretary in practice. Regulated tax audit, certification, accounting judgments and other reserved functions require the relevant qualified professional.",
+          "Maintain a single issues list showing the owner, supporting documents, question to be resolved and verified closure. This checklist is intended for coordination and legal-document preparation; it is not a statutory audit, assurance report, tax opinion or certification."
+        ]
+      },
+      {
+        "heading": "Official legal and procedural resources",
+        "resources": [
+          {
+            "label": "India Code – Companies Act, 2013 (sections 128, 134, 141 and 204)",
+            "href": "https://www.indiacode.nic.in/bitstream/123456789/2114/5/A2013-18.pdf"
+          },
+          {
+            "label": "Income Tax Department – Income Tax Returns FAQs (transitional reporting)",
+            "href": "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/%20income%20tax%20returns-faq"
+          },
+          {
+            "label": "Income Tax Department – General Questions FAQs on tax years",
+            "href": "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/General%20Questions-faqs?mobile-app=1"
+          }
+        ]
+      }
+    ],
+    "author": "Paul Legal Associates",
+    "authorRole": "Editorial information",
+    "date": "December 28, 2026",
+    "readTime": "3 min read"
   }
 ];
 
