@@ -13,16 +13,17 @@ export const serviceReading: Record<string, string[]> = {
   'navi-mumbai-airport-land-transactions': ['cidco-naina-airport-land-acquisition-services', 'due-diligence-agricultural-non-agricultural-land'],
   'corporate-commercial-advisory': ['starting-business-india-legal-compliance-checklist', 'contract-drafting-agreement-review-mou-nda'],
   'legal-compliance-audit': ['labour-code-readiness-2026', 'pf-esic-factory-contract-labour-compliance', 'legal-ehs-compliance-audit-warehouse-manufacturing'],
-  'corporate-compliance-governance-legal-retainership': ['corporate-legal-retainership-general-counsel', 'starting-business-india-legal-compliance-checklist', 'contract-drafting-agreement-review-mou-nda'],
-  'contract-drafting-vetting-transaction-documentation': ['contract-drafting-agreement-review-mou-nda'],
+  'corporate-compliance-governance-legal-retainership': ['corporate-legal-retainership-general-counsel', 'starting-business-india-legal-compliance-checklist', 'contract-drafting-agreement-review-mou-nda', 'company-signing-authority-board-approvals'],
+  'contract-drafting-vetting-transaction-documentation': ['contract-drafting-agreement-review-mou-nda', 'commercial-contract-change-orders-acceptance-payment'],
   'commercial-litigation-arbitration': ['commercial-arbitration-vs-litigation', 'commercial-arbitration-contract-disputes'],
   'labour-employment-hr-workplace-compliance': ['labour-code-readiness-2026', 'pf-esic-factory-contract-labour-compliance', 'labour-employment-law-services', 'wrongful-termination-unpaid-salary-claims'],
-  'posh-compliance-internal-committee': ['posh-compliance-employers-mumbai-navi-mumbai', 'posh-compliance-internal-committee-services'],
+  'posh-compliance-internal-committee': ['posh-compliance-employers-mumbai-navi-mumbai', 'posh-compliance-internal-committee-services', 'posh-contractor-outsourced-workforce-shared-workplace'],
   'corporate-commercial-ma-startup-law': ['mergers-acquisitions-legal-essentials', 'starting-business-india-legal-compliance-checklist'],
   'arbitration-mediation-adr': ['commercial-arbitration-vs-litigation', 'commercial-arbitration-contract-disputes'],
-  'taxation-gst-fiscal-litigation': ['gst-tax-litigation-advisory'],
+  'taxation-gst-fiscal-litigation': ['gst-tax-litigation-advisory', 'gst-demand-show-cause-notice-financial-year-response'],
   'industrial-licensing-manufacturing-regulatory-law': ['legal-ehs-compliance-audit-warehouse-manufacturing'],
   'logistics-warehousing-supply-chain-law': ['logistics-warehousing-law-navi-mumbai', 'legal-ehs-compliance-audit-warehouse-manufacturing'],
+  'international-trade-fema-cross-border-business': ['foreign-investment-indian-subsidiary-pre-funding-checklist'],
 };
 
 // One preferred service destination per selected article. This avoids a
@@ -54,5 +55,10 @@ export const insightServiceLinks: Record<string, string> = {
   'gst-tax-litigation-advisory': 'taxation-gst-fiscal-litigation',
   'legal-ehs-compliance-audit-warehouse-manufacturing': 'industrial-licensing-manufacturing-regulatory-law',
   'logistics-warehousing-law-navi-mumbai': 'logistics-warehousing-supply-chain-law',
-  'corporate-legal-retainership-general-counsel': 'corporate-compliance-governance-legal-retainership'
+  'corporate-legal-retainership-general-counsel': 'corporate-compliance-governance-legal-retainership',
+  'company-signing-authority-board-approvals': 'corporate-compliance-governance-legal-retainership',
+  'commercial-contract-change-orders-acceptance-payment': 'contract-drafting-vetting-transaction-documentation',
+  'posh-contractor-outsourced-workforce-shared-workplace': 'posh-compliance-internal-committee',
+  'foreign-investment-indian-subsidiary-pre-funding-checklist': 'international-trade-fema-cross-border-business',
+  'gst-demand-show-cause-notice-financial-year-response': 'taxation-gst-fiscal-litigation'
 };
