@@ -12,6 +12,11 @@ const ITEMS_TO_LOAD_MORE = 6;
 
 // The newest editorial additions are also discoverable in the initial HTML.
 const NEW_INSIGHT_SLUGS = [
+  "vendor-data-processing-agreements-dpdp-readiness",
+  "employer-separation-termination-decision-documentation",
+  "warehouse-cargo-loss-damage-claims-evidence",
+  "cersai-mortgage-search-property-title-verification",
+  "intercompany-services-agreements-indian-overseas-group",
   "company-signing-authority-board-approvals",
   "commercial-contract-change-orders-acceptance-payment",
   "posh-contractor-outsourced-workforce-shared-workplace",
