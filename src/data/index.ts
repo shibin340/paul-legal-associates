@@ -26008,6 +26008,347 @@ export const ARTICLES: Article[] = [
     "authorRole": "Editorial information",
     "date": "December 27, 2026",
     "readTime": "3 min read"
+  },
+  {
+    "id": "a161",
+    "slug": "vendor-data-processing-agreements-dpdp-readiness",
+    "title": "Vendor Data Processing Agreements: Preparing Contracts for India's DPDP Framework",
+    "category": "Technology and IP Law",
+    "excerpt": "A contract-readiness guide for businesses using payroll processors, cloud providers, software vendors and outsourced service providers that handle personal data.",
+    "coverIcon": "🔒",
+    "tags": [
+      "Digital Personal Data Protection",
+      "Data Processor",
+      "Vendor Agreements",
+      "Privacy",
+      "SaaS"
+    ],
+    "content": [
+      {
+        "heading": "Identify what each vendor actually does with personal data",
+        "paragraphs": [
+          "An organisation outsourcing payroll, customer support, cloud storage or recruitment may share personal data with several vendors. Start with a list of the systems, the information supplied, who can access it, and why each vendor needs it. An agreement that calls every recipient a processor does not establish that role by itself. Examine whether the recipient determines its own purposes for any processing, including analytics or product improvement.",
+          "The Digital Personal Data Protection Act, 2023 (DPDP Act) distinguishes a Data Fiduciary from a Data Processor. Under section 8, once operative, the Data Fiduciary remains responsible for compliance concerning processing done on its behalf. Section 8(2) requires a valid contract for the processor arrangements described there. Outsourcing does not transfer the fiduciary's statutory responsibilities."
+        ]
+      },
+      {
+        "heading": "Separate advance preparation from duties already in force",
+        "paragraphs": [
+          "The November 2025 commencement notification phases in the Act. Section 8 belongs to the provisions scheduled to commence eighteen months after the Gazette publication. Under rule 1 of the Digital Personal Data Protection Rules, 2025, rule 6 on security safeguards also belongs to that later phase. As at 27 December 2026 these are preparation points, not a statement that those provisions are already enforceable. Check any later notifications and other applicable privacy, cybersecurity, contractual and sector rules separately."
+        ]
+      },
+      {
+        "heading": "Make the contract operational for both sides",
+        "list": [
+          "Specify permitted purposes, data categories, documented instructions and restrictions on independent reuse.",
+          "Allocate responsibility for access permissions, encryption or other appropriate safeguards, logs, backups and security reviews; match commitments to the actual service environment.",
+          "Require a workable incident escalation procedure, designated contacts and access to relevant facts so the organisation can assess its own notification duties.",
+          "Identify subcontractors, hosting locations and onward access; review changes, international-transfer restrictions and any applicable sector requirements.",
+          "Agree how the vendor will assist with requests, record retention, deletion and legally required preservation, including when the agreement ends.",
+          "Review audit evidence, remediation, service interruption, confidentiality, indemnities, liability caps and transition assistance together, rather than treating a privacy annex as separate from the commercial agreement."
+        ]
+      },
+      {
+        "heading": "Documents to collect before reviewing agreements",
+        "paragraphs": [
+          "Bring the main service agreement, order forms, privacy notices, existing data-processing addenda, security schedule, system and data-flow map, subprocessor list, incident procedure and the business owner's requirements. Compare contract promises with available security evidence. Where technical testing or specialised security certifications are needed, obtain those from appropriately qualified professionals.",
+          "This is a general readiness guide, not advice on a particular vendor or assurance of compliance. Review each relationship and the relevant commencement stage before changing or signing contracts."
+        ]
+      },
+      {
+        "heading": "Official legal sources",
+        "resources": [
+          {
+            "label": "MeitY – Digital Personal Data Protection Act, 2023 (section 8)",
+            "href": "https://www.meity.gov.in/static/uploads/2024/02/Digital-Personal-Data-Protection-Act-2023.pdf"
+          },
+          {
+            "label": "MeitY – November 2025 commencement notification",
+            "href": "https://www.meity.gov.in/static/uploads/2025/11/c56ceae6c383460ca69577428d36828b.pdf"
+          },
+          {
+            "label": "MeitY – Digital Personal Data Protection Rules, 2025 (rules 1 and 6)",
+            "href": "https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf"
+          }
+        ]
+      }
+    ],
+    "author": "Paul Legal Associates",
+    "authorRole": "Editorial information",
+    "date": "December 27, 2026",
+    "readTime": "3 min read"
+  },
+  {
+    "id": "a162",
+    "slug": "employer-separation-termination-decision-documentation",
+    "title": "Employee Separation and Termination: A Documentation Checklist for Employers",
+    "category": "Legal Compliance",
+    "excerpt": "How employers in Maharashtra can organise employment records, decision procedures and settlement components before implementing a resignation, dismissal or restructuring decision.",
+    "coverIcon": "👥",
+    "tags": [
+      "Employment Law",
+      "HR Compliance",
+      "Industrial Relations Code",
+      "Termination",
+      "Maharashtra"
+    ],
+    "content": [
+      {
+        "heading": "Start with the real reason for separation",
+        "paragraphs": [
+          "A resignation, expiry of a fixed-term engagement, alleged misconduct, performance-related decision and reduction in workforce are different situations. The label on a draft letter should not replace the facts. Identify the proposed decision, employment status, actual job duties, applicable establishment and jurisdiction, the contract, and the date the separation is intended to take effect.",
+          "Check whether the person falls within the relevant definition of worker under the Industrial Relations Code, 2020 and whether the proposed action constitutes retrenchment. Contractual notice provisions alone may not resolve statutory requirements. The Code and the applicable rules, standing orders, settlements and service conditions may require different processes, depending on the circumstances."
+        ]
+      },
+      {
+        "heading": "Check the current framework before making the decision",
+        "paragraphs": [
+          "The Central Government brought the Industrial Relations Code into force on 21 November 2025. Maharashtra has published Industrial Relations Rules, 2026. For example, section 70 of the Code sets preconditions for retrenchment of qualifying workers with the prescribed continuous service, including notice or wages instead of notice, compensation and notice to the appropriate authority. Other provisions can apply to particular industrial establishments. Do not assume that the same requirements apply to every employee or every kind of separation.",
+          "Where misconduct is alleged, examine the applicable disciplinary procedure and evidence before reaching a conclusion. Ensure the employee has the opportunity required by the relevant procedure. Avoid drafting retrospective reasons to justify a decision already made."
+        ]
+      },
+      {
+        "heading": "Build a contemporaneous decision file",
+        "list": [
+          "Appointment letter and amendments, classification, role description, applicable standing orders, HR policies and performance records.",
+          "Separation request or proposed decision, dated supporting records, prior warnings or explanations where relevant and the internal approval process.",
+          "For a disciplinary case, the applicable procedure, notices, responses, hearing records and findings, preserving confidentiality and the relevant employee's procedural rights.",
+          "For a restructuring, business rationale, affected positions, selection criteria, alternatives considered and applicable consultation, permission or notice requirements.",
+          "Calculations for wages, notice pay, leave, gratuity, statutory contributions, incentives and any other sums separately; identify each applicable payment trigger."
+        ]
+      },
+      {
+        "heading": "Keep statutory wages separate from a full and final settlement",
+        "paragraphs": [
+          "Section 17 of the Code on Wages, 2019 prescribes a short payment deadline for wages on specified forms of separation; the Code also allows the appropriate government to provide another time limit in relevant circumstances and preserves time limits under other applicable laws. Check the rule in force for the specific facts instead of adopting a single full-and-final deadline for every component.",
+          "Document lawful deductions, assets returned and the calculation basis. Do not treat clearance of an asset, signature of a release or an unresolved contractual dispute as automatic justification for withholding statutory wages. Any settlement or release needs separate scrutiny. This overview is informational; a case-specific decision requires review of the records and current law."
+        ]
+      },
+      {
+        "heading": "Official legal and procedural sources",
+        "resources": [
+          {
+            "label": "India Code – Industrial Relations Code, 2020",
+            "href": "https://www.indiacode.nic.in/bitstream/123456789/22040/1/a35_of_2020.pdf"
+          },
+          {
+            "label": "Ministry of Labour – Industrial Relations Code commencement notification",
+            "href": "https://www.labour.gov.in/static/uploads/2025/12/3db01976470a13d7b54b0e6e410d42b8.pdf"
+          },
+          {
+            "label": "India Code – Code on Wages, 2019 (section 17)",
+            "href": "https://www.indiacode.nic.in/bitstream/123456789/15793/1/A2019-29.pdf"
+          },
+          {
+            "label": "Maharashtra Labour Department – Industrial Relations Rules, 2026",
+            "href": "https://labour.maharashtra.gov.in/sites/default/files/2026-12/part-i-l-ext-no-102.pdf"
+          }
+        ]
+      }
+    ],
+    "author": "Paul Legal Associates",
+    "authorRole": "Editorial information",
+    "date": "December 27, 2026",
+    "readTime": "3 min read"
+  },
+  {
+    "id": "a163",
+    "slug": "warehouse-cargo-loss-damage-claims-evidence",
+    "title": "Cargo Loss or Damage in a Warehouse or Road Transit: Evidence and Contract Review",
+    "category": "Corporate Advisory",
+    "excerpt": "A practical guide for consignors, warehouse operators and logistics businesses on documenting damaged, missing or short-delivered goods and identifying applicable claim procedures.",
+    "coverIcon": "🚛",
+    "tags": [
+      "Logistics Law",
+      "Warehouse Contracts",
+      "Cargo Claims",
+      "Carriage by Road",
+      "Supply Chain"
+    ],
+    "content": [
+      {
+        "heading": "Reconstruct custody before allocating responsibility",
+        "paragraphs": [
+          "When a shipment is short-delivered, damaged or missing, the first question is where and when the discrepancy arose. The goods may have passed from a consignor to a transporter, a warehouse or fulfilment provider, a subcontracted carrier and a final consignee. Ownership, risk under the sale contract and responsibility for care of the goods may not pass at the same moment.",
+          "Start with the actual transport and storage agreements and the sequence of handovers. A warehouse invoice, goods receipt, delivery acknowledgment or inventory entry may evidence different parts of the chain. Identify who contracted with whom, who held the goods at each stage, what was declared about their value and condition, and who was authorised to make or accept delivery."
+        ]
+      },
+      {
+        "heading": "Preserve records while the goods and evidence are available",
+        "list": [
+          "Orders, invoices, packing lists, delivery challans, goods forwarding notes and carrier receipts, with consignment references and declared value.",
+          "Gate records, loading and unloading counts, seal numbers, warehouse location logs, stock movement reports, custody transfer records and proof of delivery.",
+          "Photographs, video, condition notes, temperature or movement records where relevant, contemporaneous discrepancy reports and inspection or survey documents.",
+          "The logistics contract, storage terms, service-level agreement, subcontractor arrangements, insurance terms and any limitation, notification or dispute-resolution provisions.",
+          "Dated correspondence, written notices and proof of receipt. Preserve relevant damaged stock or packaging where reasonable; coordinate safe handling, mitigation and evidence preservation."
+        ]
+      },
+      {
+        "heading": "Distinguish the applicable modes and claim procedures",
+        "paragraphs": [
+          "The Carriage by Road Act, 2007 regulates common carriers as defined under that Act. Sections 10 and 11 address aspects of carrier liability, while section 16 imposes a written-notice requirement for proceedings concerning qualifying loss or damage claims against common carriers. Review the date of booking, the obligation to serve notice and the actual applicability of the provision without waiting for informal claim discussions to conclude.",
+          "Warehouse obligations may arise from a custody or storage contract, other laws and, where applicable, the Warehousing (Development and Regulation) Act, 2007. Not every warehouse arrangement falls within the same registration or warehouse-receipt regime. Sea or air carriage and multi-modal contracts may raise separate statutory and contractual questions. Do not assume a universal liability limit or notice period."
+        ]
+      },
+      {
+        "heading": "Connect the loss calculation to the contract",
+        "paragraphs": [
+          "Prepare a reconciliation identifying units expected, units received, the physical damage, any salvage or mitigation, and relevant supporting invoices. Notify the appropriate contractual and insurance contacts in accordance with the actual terms; a notice given to one party may not satisfy another party's requirements. Consider whether any acceptance, discharge or claim settlement requires review before signing.",
+          "This is an evidence-organisation guide, not a conclusion on liability, insurer coverage or recoverable amounts. The relevant mode, contract, statutory scope and claim period require case-specific assessment."
+        ]
+      },
+      {
+        "heading": "Official legal sources",
+        "resources": [
+          {
+            "label": "India Code – Carriage by Road Act, 2007",
+            "href": "https://www.indiacode.nic.in/bitstream/123456789/2043/1/A2007-41.pdf"
+          },
+          {
+            "label": "India Code – Warehousing (Development and Regulation) Act, 2007",
+            "href": "https://www.indiacode.nic.in/bitstream/123456789/2020/1/a2007-37.pdf"
+          }
+        ]
+      }
+    ],
+    "author": "Paul Legal Associates",
+    "authorRole": "Editorial information",
+    "date": "December 27, 2026",
+    "readTime": "3 min read"
+  },
+  {
+    "id": "a164",
+    "slug": "cersai-mortgage-search-property-title-verification",
+    "title": "CERSAI Search and Property Title Verification: What a Mortgage Search Can and Cannot Establish",
+    "category": "Property Law",
+    "excerpt": "Understand how a Central Registry search fits alongside registered-document searches, revenue records and evidence of loan discharge before a property purchase in Maharashtra.",
+    "coverIcon": "🔍",
+    "tags": [
+      "CERSAI",
+      "Title Due Diligence",
+      "Mortgage Search",
+      "Property Purchase",
+      "Maharashtra"
+    ],
+    "content": [
+      {
+        "heading": "A security-interest search answers a particular question",
+        "paragraphs": [
+          "Before buying a flat, plot or parcel of land, a purchaser may want to know whether a lender has an existing security interest affecting the identified property. A Central Registry search can assist that enquiry. Under sections 22 and 26 of the SARFAESI Act, 2002, the Central Register records specified securitisation, reconstruction and security-interest transactions and its recorded particulars are available for inspection subject to the prescribed process.",
+          "A CERSAI search is not a certificate of ownership and should not be confused with a complete title investigation. It can assist in identifying entries matching the supplied search details, but a result depends on the information recorded, the identifiers used and the scope and timing of the search."
+        ]
+      },
+      {
+        "heading": "Reconcile the property description across records first",
+        "list": [
+          "For a flat, collect the registered agreement and subsequent transfers, the project, building, wing, flat number, address and underlying land or plot identifiers.",
+          "For land, identify the village, taluka, district, survey or Gat number, subdivision, area and historic identifiers where they changed through mutation, subdivision, consolidation or planning proceedings.",
+          "For leasehold or allotted property, compare the lessor's allotment, lease, assignment or transfer records and the actual description of the interest being purchased.",
+          "Check variations in owner names, addresses and property descriptions. Record the date and scope of every search and retain the returned records."
+        ]
+      },
+      {
+        "heading": "Deal with existing charges rather than relying on verbal assurances",
+        "paragraphs": [
+          "If a relevant security interest is found, examine the lender details, the nature and status of the entry, the underlying documents and the proposed transaction. A statement that the borrowing was repaid should be compared with written lender records, release or satisfaction evidence, the original title documents where applicable and the updated registry position. If information conflicts, resolve that discrepancy before treating the matter as cleared.",
+          "A no-match result does not exclude unrecorded claims, errors, other encumbrances or pending disputes. Nor does an entry described as satisfied resolve an unrelated defect in the seller's ownership. If a transaction involves a subsisting loan, the arrangements for payoff, consent, release and transfer should be examined in advance."
+        ]
+      },
+      {
+        "heading": "Use the search alongside the wider title enquiry",
+        "paragraphs": [
+          "A Maharashtra title review normally draws on the relevant registered instruments and Sub-Registrar search, official land or property records, mutation entries, encumbrance and litigation enquiries appropriate to the property, and applicable society, authority or development records. The extent and period of enquiry should be defined for the particular transaction rather than prescribed mechanically.",
+          "For properties in Panvel, Navi Mumbai and Raigad, compare current descriptions with earlier land records and documents where plots or rights have changed. The Mahabhumi portal provides access to official land record services, but such records do not independently establish a complete chain of title. A written title opinion must state the records examined, any limitations, discrepancies and the basis of its conclusions. This general information does not certify the title of any asset."
+        ]
+      },
+      {
+        "heading": "Official legal and record resources",
+        "resources": [
+          {
+            "label": "India Code – SARFAESI Act, 2002 (Central Registry provisions)",
+            "href": "https://www.indiacode.nic.in/indiacode/handle/123456789/2006?view_type=browse"
+          },
+          {
+            "label": "Maharashtra – Mahabhumi land records services",
+            "href": "https://mahabhumi.gov.in/Mahabhumilink/MainDashboard/MainDashboard"
+          }
+        ]
+      }
+    ],
+    "author": "Paul Legal Associates",
+    "authorRole": "Editorial information",
+    "date": "December 27, 2026",
+    "readTime": "3 min read"
+  },
+  {
+    "id": "a165",
+    "slug": "intercompany-services-agreements-indian-overseas-group",
+    "title": "Intercompany Services Agreements: Documenting Services Between Indian and Overseas Group Companies",
+    "category": "Corporate Retainership",
+    "excerpt": "A practical agreement-review checklist for Indian subsidiaries and overseas group entities covering service scope, evidence, approvals, invoicing and coordination with regulatory and tax advisers.",
+    "coverIcon": "🌏",
+    "tags": [
+      "Intercompany Agreements",
+      "Corporate Governance",
+      "Cross-border Services",
+      "FEMA",
+      "Related Parties"
+    ],
+    "content": [
+      {
+        "heading": "Distinguish actual services from a funding arrangement",
+        "paragraphs": [
+          "An Indian company may receive management support, software access, technical assistance, finance administration or other shared services from an overseas group entity. It may also supply services to its foreign parent or affiliate. A recurring payment described as a management fee should correspond to an identifiable service and an agreed commercial basis. An equity contribution, loan, reimbursement, royalty or service charge may have different legal, banking and tax treatment.",
+          "Identify the contracting entities, who receives the benefit, the business purpose, the underlying activity, where it is performed and who has authority to commit each entity. Use the actual facts rather than relying on a generic group template."
+        ]
+      },
+      {
+        "heading": "Check corporate approvals and related-party treatment",
+        "paragraphs": [
+          "Section 188 of the Companies Act, 2013 includes the provision and receipt of services among transactions that may attract related-party requirements. Its operation depends on the facts and applicable exceptions, including the ordinary-course and arm's-length considerations. Check the necessary board, shareholder or other approvals and applicable disclosure requirements before implementation; do not assume that an intra-group relationship automatically removes the need for review.",
+          "The company should retain the executed agreement, documented business rationale, internal authority records, relevant declarations and supporting commercial material. Whether additional requirements apply depends on the parties, company status and transaction characteristics."
+        ]
+      },
+      {
+        "heading": "Connect the drafting to actual operations",
+        "list": [
+          "Describe services and exclusions, deliverables, service periods, responsible teams and how receipt or performance will be evidenced.",
+          "Document the fee methodology, cost categories and allocation basis, currency, invoice frequency, approved reimbursements and the procedure for resolving disputed amounts.",
+          "Address ownership and permitted use of intellectual property, confidentiality, data access and onward outsourcing, including applicable data-protection requirements.",
+          "Specify the approval process for changes, termination, transition and retention of relevant records; review governing law and dispute clauses.",
+          "Reconcile each invoice with service outputs, allocation records and purchase approvals. Where services change materially, review the agreement before charging on a different basis."
+        ]
+      },
+      {
+        "heading": "Coordinate legal review with tax and foreign exchange professionals",
+        "paragraphs": [
+          "Foreign exchange treatment under FEMA depends on the substance and applicable rules and directions, including whether the transaction is a current-account or capital-account transaction. For a cross-border payment, confirm the relevant documents and requirements with the authorised dealer bank before remittance or receipt where applicable.",
+          "An intercompany contract is only one part of the tax and transfer-pricing record. Coordinate the applicable tax-period treatment, indirect tax, withholding, pricing evidence and reporting with appropriately qualified tax advisers. The Income-tax Act, 2025 took effect on 1 April 2026, so transitional and earlier-period questions need to be assessed under the relevant regime. No specific tax rate, exemption or approval is assumed in this guide.",
+          "Prepare the group chart, draft agreement, transaction and invoice examples, authority documents, service evidence and payment flow for review. This is an informational preparation guide and does not establish that an arrangement is tax compliant, permissible for remittance or exempt from any approval."
+        ]
+      },
+      {
+        "heading": "Official legal and regulatory resources",
+        "resources": [
+          {
+            "label": "India Code – Companies Act, 2013 (section 188)",
+            "href": "https://www.indiacode.nic.in/bitstream/123456789/2114/5/A2013-18.pdf"
+          },
+          {
+            "label": "Reserve Bank of India – Miscellaneous forex facilities",
+            "href": "https://www.rbi.org.in/CommonPerson/English/scripts/FAQs.aspx?Id=829"
+          },
+          {
+            "label": "Income Tax Department – November 2026 notification on applicable income-tax regimes",
+            "href": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-11/Notification-no-153-2026.pdf"
+          }
+        ]
+      }
+    ],
+    "author": "Paul Legal Associates",
+    "authorRole": "Editorial information",
+    "date": "December 27, 2026",
+    "readTime": "3 min read"
   }
 ];
 

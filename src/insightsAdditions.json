@@ -1,6 +1,6 @@
 {
   "publicationDate": "2026-12-27",
-  "total": 5,
+  "total": 10,
   "records": [
     {
       "slug": "company-signing-authority-board-approvals",
@@ -20,6 +20,26 @@
     },
     {
       "slug": "gst-demand-show-cause-notice-financial-year-response",
+      "indexable": true
+    },
+    {
+      "slug": "vendor-data-processing-agreements-dpdp-readiness",
+      "indexable": true
+    },
+    {
+      "slug": "employer-separation-termination-decision-documentation",
+      "indexable": true
+    },
+    {
+      "slug": "warehouse-cargo-loss-damage-claims-evidence",
+      "indexable": true
+    },
+    {
+      "slug": "cersai-mortgage-search-property-title-verification",
+      "indexable": true
+    },
+    {
+      "slug": "intercompany-services-agreements-indian-overseas-group",
       "indexable": true
     }
   ]
