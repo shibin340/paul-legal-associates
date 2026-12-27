@@ -132,7 +132,7 @@ export function createSeoGraph(route: string, input: PageInput): { '@context': s
     webPage.about = ref(id);
   } else if (input.article && !input.heldForReview) {
     const authorSlug = authors[input.article.author];
-    const author = authorSlug ? ref(personId(authorSlug)) : { '@type': 'Person', name: input.article.author };
+    const author = input.article.author === brand ? ref(firmId) : authorSlug ? ref(personId(authorSlug)) : { '@type': 'Person', name: input.article.author };
     const linkedService = insightServiceLinks[input.article.slug];
     const articleId = `${url}#article`;
     graph.push({
