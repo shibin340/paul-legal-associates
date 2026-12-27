@@ -10,6 +10,15 @@ import { Link } from "react-router-dom";
 const INITIAL_ITEMS_PER_PAGE = 6;
 const ITEMS_TO_LOAD_MORE = 6;
 
+// The newest editorial additions are also discoverable in the initial HTML.
+const NEW_INSIGHT_SLUGS = [
+  "company-signing-authority-board-approvals",
+  "commercial-contract-change-orders-acceptance-payment",
+  "posh-contractor-outsourced-workforce-shared-workplace",
+  "foreign-investment-indian-subsidiary-pre-funding-checklist",
+  "gst-demand-show-cause-notice-financial-year-response"
+];
+
 // A small, useful starting point among the existing articles. These links
 // render in HTML while the full listing still supports interactive filtering.
 const GUIDE_GROUPS = [
@@ -103,6 +112,24 @@ const Insights: React.FC = () => {
       <section className="bg-cream py-24 px-[5vw]" aria-labelledby="articles-heading">
         <div className="max-w-8xl mx-auto">
           <h2 id="articles-heading" className="sr-only">All Articles</h2>
+
+          <nav aria-label="Recently added insights" className="mb-12 border border-navy/10 bg-white p-6 sm:p-8">
+            <h3 className="font-serif text-[1.4rem] font-semibold text-navy mb-4">New in Insights</h3>
+            <ul className="list-none m-0 p-0 grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-4">
+              {NEW_INSIGHT_SLUGS.map(slug => {
+                const article = ARTICLES.find(item => item.slug === slug);
+                if (!article) return null;
+                return (
+                  <li key={slug}>
+                    <Link to={`/insights/${slug}/`} className="text-[0.95rem] leading-[1.6] text-navy no-underline hover:text-gold hover:underline underline-offset-4">
+                      {article.title} <span aria-hidden="true">→</span>
+                    </Link>
+                    <p className="text-xs text-muted mt-1">{article.date} · {article.category}</p>
+                  </li>
+                );
+              })}
+            </ul>
+          </nav>
 
           {/* Category pills */}
           <AnimateIn>

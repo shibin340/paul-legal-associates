@@ -28,6 +28,7 @@ const ArticleDetail: React.FC = () => {
   const related = getRelatedArticles(article, 3);
   const linkedService = PRACTICE_AREAS.find(area => area.slug === insightServiceLinks[article.slug]);
   const authorProfile = TEAM_MEMBERS.find(member => member.name === article.author);
+  const institutionalByline = article.author === 'Paul Legal Associates';
   const updated = (pageUpdates as Record<string, string>)[`/insights/${article.slug}/`];
 
   return (
@@ -153,11 +154,11 @@ const ArticleDetail: React.FC = () => {
                   {article.author.replace("Adv. ", "").split(" ").map(n => n[0]).join("")}
                 </div>
                 <div>
-                  <div className="text-2xs tracking-[0.15em] uppercase text-gold mb-1">Written By</div>
+                  <div className="text-2xs tracking-[0.15em] uppercase text-gold mb-1">{institutionalByline ? 'Published by' : 'Written By'}</div>
                   <div className="font-serif text-[1.1rem] font-semibold text-cream mb-1">
                     {authorProfile ? <Link to={`/partners/${authorProfile.slug}/`} className="text-cream underline decoration-gold/60 underline-offset-4 hover:text-gold">{article.author}</Link> : article.author}
                   </div>
-                  <div className="text-[0.85rem] text-cream/60">{article.authorRole}, Paul Legal Associates</div>
+                  <div className="text-[0.85rem] text-cream/60">{institutionalByline ? article.authorRole : `${article.authorRole}, Paul Legal Associates`}</div>
                 </div>
               </div>
             </AnimateIn>

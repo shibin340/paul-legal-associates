@@ -25650,6 +25650,364 @@ export const ARTICLES: Article[] = [
         ]
       }
     ]
+  },
+  {
+    "id": "a156",
+    "slug": "company-signing-authority-board-approvals",
+    "title": "Who Can Sign a Company Contract? Board Approvals and Delegated Authority in India",
+    "category": "Corporate Retainership",
+    "excerpt": "A company’s contract approval and signature are different legal questions. Understand the checks that help establish authority before an agreement is executed.",
+    "coverIcon": "📋",
+    "tags": [
+      "Board Resolutions",
+      "Signing Authority",
+      "Corporate Governance",
+      "Companies Act"
+    ],
+    "content": [
+      {
+        "heading": "A signature is not the whole approval process",
+        "paragraphs": [
+          "A supplier agreement, premises lease, intercompany arrangement or financing document may be commercially approved but still require a separate corporate decision or signatory authorisation. A signed PDF or an email from a manager is not, by itself, a complete record of the company's internal authority.",
+          "Start by identifying the actual legal entity entering the agreement. A group brand, an affiliated company and a registered company are not necessarily interchangeable. The company name, registration particulars, business address and contracting capacity should agree across the approval papers and contract."
+        ]
+      },
+      {
+        "heading": "Separate approval of the transaction from authority to execute it",
+        "paragraphs": [
+          "Section 21 of the Companies Act, 2013 permits authentication of company documents and execution of company contracts by specified personnel duly authorised by the Board, subject to other applicable provisions of the Act. Section 179 deals with the Board's powers, subject to the Act and the company's constitutional documents; certain matters may require a board decision, shareholder approval or another prescribed process.",
+          "Review the memorandum and articles, the delegation policy, relevant board or shareholder decisions, the type and value of commitment and any conditions attached to authority. For a particular transaction, confirm whether the officer is authorised to approve the commercial decision, execute the final contract, or both. The applicable approval requirements and exemptions depend on the company and transaction."
+        ]
+      },
+      {
+        "heading": "Identify related-party and conflict questions early",
+        "paragraphs": [
+          "An agreement with a group company, director-connected business or family-owned supplier may raise additional governance questions. Sections 184 and 188 concern disclosure of director interests and related-party transactions. The exact tests, applicable rules, exceptions and approvals should be checked before the transaction is undertaken; do not assume every group transaction is exempt or every transaction requires the same approval.",
+          "Record the commercial justification, relevant relationship and conflict disclosures, and whether any person must abstain or approval must be obtained separately. A legal review does not replace statutory secretarial filings or certification by an appropriately qualified professional."
+        ]
+      },
+      {
+        "heading": "Maintain an approval and execution file",
+        "list": [
+          "Current company constitutional documents and relevant delegation or signature policy.",
+          "Transaction note recording parties, purpose, commercial value, term, risk and approval required.",
+          "Relevant resolutions, authority letters or powers of attorney and any conditions, expiry or financial limit.",
+          "Agreed final contract including all annexures, execution copy, stamping or registration review where applicable, and evidence of delivery.",
+          "A responsibility record for renewals, termination notices, amendments and subsequent approvals."
+        ]
+      },
+      {
+        "heading": "What if the authority is unclear after signature?",
+        "paragraphs": [
+          "Preserve the original contract, approvals and correspondence. Check who signed, what authority existed at the time, what the counterparty was told and whether the company subsequently acted on the agreement. Do not alter or backdate approval records. The consequences of absent or disputed authority are fact-specific and require examination of the agreement, applicable law and evidence.",
+          "This article is general legal information, not a conclusion on an individual company's authority or validity of a particular agreement."
+        ]
+      },
+      {
+        "heading": "Official statutory source",
+        "resources": [
+          {
+            "label": "India Code: Companies Act, 2013 — sections 21, 179, 184 and 188",
+            "href": "https://www.indiacode.nic.in/bitstream/123456789/2114/5/A2013-18.pdf"
+          }
+        ]
+      }
+    ],
+    "author": "Paul Legal Associates",
+    "authorRole": "Editorial information",
+    "date": "December 27, 2026",
+    "readTime": "3 min read"
+  },
+  {
+    "id": "a157",
+    "slug": "commercial-contract-change-orders-acceptance-payment",
+    "title": "Change Orders, Acceptance and Payment: Managing B2B Contract Disputes Before They Escalate",
+    "category": "Corporate Retainership",
+    "excerpt": "For suppliers, manufacturers and service providers, a change in scope can affect price, delivery and responsibility. Learn how to organise variation and acceptance evidence.",
+    "coverIcon": "📝",
+    "tags": [
+      "Commercial Contracts",
+      "Change Orders",
+      "Acceptance",
+      "Payment Disputes"
+    ],
+    "content": [
+      {
+        "heading": "Why a change in scope needs its own record",
+        "paragraphs": [
+          "A business contract rarely operates exactly as originally planned. A buyer may ask for extra work, a changed specification, faster delivery or delayed installation. The supplier may proceed urgently, while procurement, accounts and operations retain different versions of what was agreed. Disputes often concern not whether work took place, but whether the additional work, price and timing were accepted.",
+          "For example, a manufacturer may request an additional inspection or packaging requirement after issuing a purchase order. Before treating that request as a payable variation, distinguish the original contractual obligation from the newly requested work."
+        ]
+      },
+      {
+        "heading": "Check the agreement's variation procedure",
+        "paragraphs": [
+          "Section 62 of the Indian Contract Act, 1872 recognises alteration, substitution and rescission by agreement. The existence and effect of an agreed alteration depend on the facts. Review the complete agreement, schedules, document hierarchy, amendment procedure, authorised representatives and whether a written change order is required.",
+          "A variation record should identify the original scope, revised deliverable, price or basis of pricing, tax treatment or separate tax review, impact on the schedule, acceptance criteria and approving representative. Confirm the effect on milestones, warranty, insurance and other linked terms. Avoid assuming that an operational instruction automatically modifies every contractual condition."
+        ]
+      },
+      {
+        "heading": "Make acceptance and invoicing traceable",
+        "paragraphs": [
+          "Identify when and how the contract calls for acceptance: delivery receipt, inspection report, testing, sign-off, time-based deemed acceptance or another specified event. Keep rejected deliveries and corrective steps separately recorded. A goods receipt may establish receipt without necessarily establishing quality acceptance or a waiver of rights.",
+          "Link each invoice to the relevant contract or purchase order version, delivery record, acceptance evidence and previous payments. If only part of a bill is disputed, identify the disputed items and the undisputed balance. Maintain an accurate chronology instead of relying on an isolated invoice or general ledger."
+        ]
+      },
+      {
+        "heading": "If the parties disagree",
+        "paragraphs": [
+          "Sections 73 and 74 of the Contract Act address compensation for breach, including where a contract names an amount or penalty. Recovery depends on the legal requirements, contractual language and evidence; a stated amount should not be assumed automatically payable in full. Preserve proof of performance, actual impact, efforts to reduce loss, correspondence and agreed payment records.",
+          "Check contractual notice, cure, retention, set-off, termination and dispute-resolution provisions. If a supplier may qualify for statutory micro or small enterprise payment remedies, assess that separate framework and eligibility before selecting a recovery route. Limitation and notice requirements may apply; they should be checked promptly for the specific claim."
+        ]
+      },
+      {
+        "heading": "A practical document checklist",
+        "list": [
+          "Each signed agreement, quotation, purchase order, specification and amendment in chronological order.",
+          "Requests for changes, approvals, revised pricing, production or service records and delivery receipts.",
+          "Acceptance, testing, rejection and remediation communications; signed completion documents where available.",
+          "Invoices, debit or credit notes, disputed deductions, payments and calculation of claimed amounts.",
+          "Notice requirements, correspondence about breaches, relevant dates and the applicable dispute clause."
+        ]
+      },
+      {
+        "heading": "Official legal source",
+        "resources": [
+          {
+            "label": "India Code: Indian Contract Act, 1872 — sections 62, 73 and 74",
+            "href": "https://www.indiacode.nic.in/bitstream/123456789/2187/2/A187209.pdf"
+          }
+        ],
+        "paragraphs": [
+          "This is general contractual information. It does not determine the enforceability of an individual clause or the amount recoverable."
+        ]
+      }
+    ],
+    "author": "Paul Legal Associates",
+    "authorRole": "Editorial information",
+    "date": "December 27, 2026",
+    "readTime": "3 min read"
+  },
+  {
+    "id": "a158",
+    "slug": "posh-contractor-outsourced-workforce-shared-workplace",
+    "title": "POSH Compliance for Contract Workers, Vendors and Shared Workplaces",
+    "category": "Legal Compliance",
+    "excerpt": "Employers with contractors, outsourced teams and multiple sites should understand how workplace coverage, complaint access and committee responsibilities interact under the POSH Act.",
+    "coverIcon": "🛡️",
+    "tags": [
+      "POSH",
+      "Contract Workers",
+      "Internal Committee",
+      "Workplace Safety"
+    ],
+    "content": [
+      {
+        "heading": "A workplace can include people outside the direct payroll",
+        "paragraphs": [
+          "A manufacturing plant, warehouse, hospital, office or co-working facility may have permanent workers, contracted personnel, temporary staff, visitors and vendor teams. The statutory framework for preventing workplace sexual harassment cannot be assessed solely by the payroll list.",
+          "Under section 2 of the Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013, the definition of an aggrieved woman in relation to a workplace extends beyond women directly employed there. The definition of employee includes several employment arrangements, including employment through a contractor. The workplace definition includes places visited during employment and employer-provided transport for such journeys. The facts and statutory definitions matter in each case."
+        ]
+      },
+      {
+        "heading": "Map responsibility at every relevant location",
+        "paragraphs": [
+          "Identify which legal entities employ, deploy or supervise people, who manages each location, and where the relevant Internal Committees (ICs) operate. Section 4 provides for constitution by written order and addresses offices or administrative units at different locations. Section 6 provides for the Local Committee route where an establishment has fewer than ten workers and therefore no IC, or where the complaint is against the employer.",
+          "A shared workplace or vendor contract can raise questions about the appropriate committee and the employer's responsibilities. Do not automatically route a complaint to a vendor solely because the complainant or respondent is on its payroll. Determine the proper statutory mechanism in light of the workplace, parties and circumstances."
+        ]
+      },
+      {
+        "heading": "Build an accessible reporting arrangement",
+        "paragraphs": [
+          "Section 19 sets out employer duties including a safe working environment, awareness, necessary inquiry facilities and assistance. Responsible teams should check that affected workers know where they can seek help, including temporary and outsourced workers. Language and practical access matter: a handbook available only on a corporate intranet may be ineffective for workers without access.",
+          "A vendor contract can establish cooperation duties such as policy communication, preserving relevant evidence, assisting with attendance and identifying responsible points of contact. It should not purport to displace the Act, fetter a committee's independent inquiry, or give management authority to decide an allegation outside the applicable statutory process."
+        ]
+      },
+      {
+        "heading": "Protect confidentiality while coordinating between organisations",
+        "paragraphs": [
+          "Section 16 restricts publication or disclosure to the public, press and media of complaint and inquiry particulars, identifying information, recommendations and action taken, subject to its statutory proviso. Do not circulate sensitive case details in vendor group chats, general HR dashboards or public reports. Any necessary sharing for statutory process, safety or legal advice should be carefully limited and documented in accordance with the applicable law and confidentiality obligations.",
+          "A joint access protocol should specify who receives information, where records are stored and how lawful requests are handled. Avoid using the complaint process to penalise a worker for raising a concern or predetermine the result."
+        ]
+      },
+      {
+        "heading": "Documents management should review",
+        "list": [
+          "Site and workforce roster by employing entity and work location, without unnecessary personal details.",
+          "Current IC constitution orders, composition, dates of nomination, reporting contacts and displays.",
+          "Contractor and vendor agreements, induction materials, workforce communication and access arrangements.",
+          "Confidential record-handling protocol and arrangements for cooperating with the appropriate committee and authorities.",
+          "Any identified staffing or location change that may alter applicability, with legal review of the correct complaint route."
+        ]
+      },
+      {
+        "heading": "Official statutory source",
+        "paragraphs": [
+          "This general guide concerns statutory coverage and preparation; it is not a finding on any complaint or a determination of the appropriate committee in a particular case."
+        ],
+        "resources": [
+          {
+            "label": "India Code: Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013 — sections 2, 4, 6, 16 and 19",
+            "href": "https://www.indiacode.nic.in/bitstream/123456789/19302/1/sexual_harrassment_of_women_at_workplace_act_2013.pdf"
+          }
+        ]
+      }
+    ],
+    "author": "Paul Legal Associates",
+    "authorRole": "Editorial information",
+    "date": "December 27, 2026",
+    "readTime": "3 min read"
+  },
+  {
+    "id": "a159",
+    "slug": "foreign-investment-indian-subsidiary-pre-funding-checklist",
+    "title": "Foreign Investment into an Indian Subsidiary: What to Check Before Funding",
+    "category": "Corporate Advisory",
+    "excerpt": "Before investing into an Indian company, identify the entity, ownership, proposed activity, entry route, funding documents and applicable FEMA reporting.",
+    "coverIcon": "🌐",
+    "tags": [
+      "FDI",
+      "FEMA",
+      "India Entry",
+      "Foreign Investment",
+      "Subsidiary"
+    ],
+    "content": [
+      {
+        "heading": "Incorporation and permission to invest are separate questions",
+        "paragraphs": [
+          "A foreign parent or overseas investor may intend to establish an Indian subsidiary, subscribe for shares, acquire existing shares, or fund an expansion. These transactions can have different corporate, foreign exchange, tax and regulatory consequences. Registration of the Indian company does not by itself answer every foreign investment question.",
+          "Before remitting funds, set out the Indian company's proposed activity, investor residence and ownership structure, investment instrument, proposed percentage, transaction value and the intended flow of funds. Clarify whether the transaction is a fresh issue, a transfer or a different funding arrangement. A shareholder loan should not be labelled equity simply for administrative convenience."
+        ]
+      },
+      {
+        "heading": "Determine the FEMA entry route and applicable conditions",
+        "paragraphs": [
+          "The Reserve Bank of India's Master Direction on Foreign Investment in India explains the framework under the Foreign Exchange Management Act, 1999 and the Foreign Exchange Management (Non-Debt Instruments) Rules, 2019. Its entry-route section distinguishes investments that do not require prior Central Government approval from those for which such approval is required.",
+          "Even where prior approval is not required, sectoral restrictions, caps, pricing, instrument conditions, beneficial ownership considerations, reporting requirements and other applicable law may remain relevant. Review the current rules, amendments and official directions for the actual investor, entity and activity. A general description of a sector is not a substitute for this assessment."
+        ]
+      },
+      {
+        "heading": "Coordinate corporate records and the authorised dealer bank",
+        "paragraphs": [
+          "Confirm the company's constitutional documents, proposed capital structure, corporate decisions and any shareholder or subscription agreement. The agreement should be consistent with the planned issue or transfer, its conditions, rights and valuation basis. Keep the applicable approvals or reasons for their non-applicability available.",
+          "Discuss the transaction documentation and expected flow with the relevant authorised dealer bank before moving the money. RBI directions point to the distinct mode-of-payment and reporting regulations. Reporting obligations must be identified for the actual transaction, rather than assuming one form applies to every investment. RBI lists FC-GPR in relation to issue of equity instruments by an Indian company to non-resident investors; a transfer can involve a different reporting route."
+        ]
+      },
+      {
+        "heading": "Plan the post-transaction evidence file",
+        "list": [
+          "Investor/ownership and Indian entity details, including relevant beneficial ownership information and documents.",
+          "Proposed activity, sector and route analysis; applicable approvals and conditions, if required.",
+          "Corporate decisions, subscription or transfer documents, valuation documentation where applicable and transaction terms.",
+          "Bank correspondence, payment and receipt evidence, allotment or transfer records and appropriate ownership records.",
+          "Applicable reporting and acknowledgement records, assigned responsible persons, dates and any outstanding follow-up."
+        ]
+      },
+      {
+        "heading": "Separate legal, tax, company secretarial and banking checks",
+        "paragraphs": [
+          "The tax treatment, transfer pricing, accounting entries, valuation certification, secretarial filings and bank verification may require distinct qualified professionals and the relevant bank. Legal review can help identify the transaction structure, rights, approval requirements and sequencing, not replace these functions. Changes in the proposed investor, activity or funding instrument can affect the required analysis.",
+          "This is a general pre-funding checklist, not confirmation that any specific investment, remittance or transaction is permitted."
+        ]
+      },
+      {
+        "heading": "Official resources",
+        "resources": [
+          {
+            "label": "Reserve Bank of India: Master Direction on Foreign Investment in India (check current consolidated text and amendments)",
+            "href": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=11200"
+          },
+          {
+            "label": "RBI: List of returns, including foreign investment reporting",
+            "href": "https://www.rbi.org.in/Scripts/BS_Listofallreturns.aspx"
+          },
+          {
+            "label": "India Code: Companies Act, 2013",
+            "href": "https://www.indiacode.nic.in/bitstream/123456789/2114/5/A2013-18.pdf"
+          }
+        ]
+      }
+    ],
+    "author": "Paul Legal Associates",
+    "authorRole": "Editorial information",
+    "date": "December 27, 2026",
+    "readTime": "3 min read"
+  },
+  {
+    "id": "a160",
+    "slug": "gst-demand-show-cause-notice-financial-year-response",
+    "title": "Received a GST Show-Cause Notice? Identify the Financial Year, Demand and Evidence",
+    "category": "Banking and Finance",
+    "excerpt": "Understand how to organise a GST demand notice, identify the period-specific statutory framework and prepare a factual response with reconciliation and supporting documents.",
+    "coverIcon": "📑",
+    "tags": [
+      "GST Notice",
+      "CGST Act",
+      "Section 74A",
+      "GST Demand",
+      "Tax Litigation"
+    ],
+    "content": [
+      {
+        "heading": "Begin with the notice, not a generic reply",
+        "paragraphs": [
+          "A notice alleging underpayment, incorrect credit or a wrongly granted refund may involve different periods, factual issues and legal provisions. A business should first retrieve the complete notice and supporting documents, record the date and manner of service, and distinguish a notice from a final order or other portal communication.",
+          "A summary in the portal should be read with the substantive notice and annexures. Identify the issuing authority, GST registration, financial year or tax period, allegations, proposed tax, interest and penalty, reply date and any hearing information. Preserve the original documents and portal acknowledgements."
+        ]
+      },
+      {
+        "heading": "The financial year changes the statutory framework",
+        "paragraphs": [
+          "The Central Goods and Services Tax Act, 2017 distinguishes demand determination for periods up to financial year 2023–24 under sections 73 and 74 from the framework under section 74A for financial year 2024–25 onward. Within the earlier regime, the distinction between the non-fraud provision and allegations of fraud, wilful misstatement or suppression is material; the later provision has its own applicable conditions.",
+          "Check the exact statutory provision invoked, period at issue, the applicable Central or State law, the relevant amendments and prescribed notices, and the facts on which the allegation is based. Do not assume the same limitation, penalty or payment treatment applies across all financial years or categories of proceedings."
+        ]
+      },
+      {
+        "heading": "Prepare a reconciliation that answers each allegation",
+        "paragraphs": [
+          "For a mismatch or input tax credit issue, assemble the records relevant to the actual allegation. A useful working table lists the notice paragraph, tax period, transaction or return entry, amount alleged, the taxpayer's reconciled figure, supporting document and factual or legal position. Reconcile disputed amounts separately from admitted amounts rather than relying on an unexplained total.",
+          "Include invoices, applicable returns and credit records, supplier and customer correspondence, relevant supply or transport documents and accounting entries. If some documents are missing, identify the gap honestly and seek the appropriate verification; do not recreate or backdate supporting materials."
+        ]
+      },
+      {
+        "heading": "Preserve the response, hearing and order records",
+        "paragraphs": [
+          "Section 75(4) of the CGST Act addresses the opportunity for hearing upon a written request or where an adverse decision is contemplated. Section 75(6) and (7) also address the reasons for the decision and limits of a demand by reference to the notice. Where applicable, the response should expressly address both the factual allegations and procedural requests, with supporting records.",
+          "The GST portal provides guidance for viewing notices and demands and replying. Check the specific procedure and notice deadline, retain the submitted response and acknowledgement, and preserve any hearing communication and eventual order. If an order has already been passed, promptly assess the applicable remedy and the relevant time limits rather than presuming a notice reply remains the correct step."
+        ]
+      },
+      {
+        "heading": "Prepare a complete response file",
+        "list": [
+          "Complete notice, summary, annexures and service information; any prior notices, replies or orders.",
+          "Tax periods, applicable registration, returns and allegation-by-allegation reconciliation.",
+          "Source invoices, ledgers, evidence of supply, credit and payment records relevant to the issue.",
+          "Written submissions, hearing requests, uploaded documents and portal acknowledgements.",
+          "Procedural dates, legal issues and accounting or tax positions to be verified with the appropriate qualified professional."
+        ]
+      },
+      {
+        "heading": "Official legal and procedural resources",
+        "paragraphs": [
+          "This is general information on preparing a notice review, not a tax calculation, certification, opinion on liability or filing instruction for a specific case."
+        ],
+        "resources": [
+          {
+            "label": "India Code: Central Goods and Services Tax Act, 2017 — sections 73, 74, 74A and 75",
+            "href": "https://www.indiacode.nic.in/indiacode/bitstream/123456789/15689/1/A2017-12.pdf"
+          },
+          {
+            "label": "GST Portal: View Notices and Demand Orders",
+            "href": "https://tutorial.gst.gov.in/userguide/taxpayersdashboard/View_Notices_and_Demand_Orders.htm"
+          }
+        ]
+      }
+    ],
+    "author": "Paul Legal Associates",
+    "authorRole": "Editorial information",
+    "date": "December 27, 2026",
+    "readTime": "3 min read"
   }
 ];
 

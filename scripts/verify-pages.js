@@ -3,7 +3,7 @@ const fs = require('fs');
 const path = require('path');
 const { JSDOM, VirtualConsole } = require('jsdom');
 const { loadSource } = require('./load-source');
-const { verifyArticleInventory } = require('./verify-article-inventory');
+const { verifyArticleInventory, loadReviewedArticleInventory } = require('./verify-article-inventory');
 
 const build = path.resolve(__dirname, '../build');
 const origin = 'https://paullegalassociates.com';
@@ -26,7 +26,7 @@ function walk(dir) {
 walk(build);
 const routes = new Set(pagePaths);
 const sitemap = [...fs.readFileSync(path.join(build, 'sitemap.xml'), 'utf8').matchAll(/<loc>(.*?)<\/loc>/g)].map(m => m[1]);
-assert.equal(pagePaths.length, 247, 'Unexpected change to the reviewed content inventory');
+assert.equal(pagePaths.length, 252, 'Unexpected change to the reviewed content inventory');
 assert.deepEqual(redirectPaths.sort(), Object.keys(legacyRedirects).sort(), 'Missing legacy redirect artifact');
 for (const [oldRoute, targetRoute] of Object.entries(legacyRedirects)) {
   assert(routes.has(targetRoute), `${oldRoute}: redirect target is not an existing canonical page`);
@@ -47,7 +47,7 @@ const datedSitemap = [...fs.readFileSync(path.join(build, 'sitemap.xml'), 'utf8'
 assert.equal(datedSitemap.length, Object.keys(pageUpdates).length, 'Missing or manufactured sitemap dates');
 for (const [, url, date] of datedSitemap) assert.equal(date, pageUpdates[new URL(url).pathname], `Unmaintained sitemap date: ${url}`);
 assert.equal(sitemap.length, new Set(sitemap).size, 'Duplicate sitemap URLs');
-assert.equal(sitemap.length, 239, 'Unexpected change to the reviewed sitemap inventory');
+assert.equal(sitemap.length, 244, 'Unexpected change to the reviewed sitemap inventory');
 const serviceTopics = require('../src/serviceTopics.json');
 const heldArticleRoutes = new Set(require('../src/seo-awaiting-review.json').map(slug => `/insights/${slug}/`));
 const serviceSlugs = serviceTopics.flatMap(topic => topic.members);
@@ -55,7 +55,7 @@ const decisionGuides = loadSource(path.resolve(__dirname, '../src/serviceDecisio
 const articleContentPaths = require('../src/data/articleContentPaths.json');
 const articleSummaries = require('../src/data/articleIndex.json');
 const { serviceReading, insightServiceLinks } = loadSource(path.resolve(__dirname, '../src/serviceReading.ts'));
-verifyArticleInventory(articleSummaries, require('../docs/seo/evidence/Insights_Inventory_2026-10-05.json'), require('../src/seo-awaiting-review.json'));
+verifyArticleInventory(articleSummaries, loadReviewedArticleInventory(), require('../src/seo-awaiting-review.json'));
 const { getRelatedArticles } = loadSource(path.resolve(__dirname, '../src/data/articles.ts'));
 const heldSlugs = new Set(require('../src/seo-awaiting-review.json'));
 for (const article of articleSummaries) {
@@ -65,7 +65,7 @@ for (const article of articleSummaries) {
 const employmentRelated = getRelatedArticles(articleSummaries.find(article => article.slug === 'labour-code-readiness-2026'));
 assert(employmentRelated.some(article => article.slug === 'pf-esic-factory-contract-labour-compliance'), 'Employment recommendation lost relevant workforce support');
 assert(employmentRelated.every(article => !article.slug.startsWith('property-')), 'Employment sidebar contains unrelated property recommendations');
-assert.equal(articleSummaries.length, 154, 'Unexpected article inventory');
+assert.equal(articleSummaries.length, 159, 'Unexpected article inventory');
 assert(articleSummaries.every(article => !('content' in article)), 'Article bodies leaked into shared metadata');
 assert.equal(serviceSlugs.length, 83, 'Topic map must cover all 83 practices');
 assert.equal(new Set(serviceSlugs).size, 83, 'Practice assigned to multiple topics');
@@ -162,9 +162,17 @@ for (const route of pagePaths) {
       assert.equal(article[0].publisher['@id'], firm[0]['@id'], `${route}: article publisher`);
       assert.equal(webPage[0].mainEntity['@id'], article[0]['@id'], `${route}: Article mainEntity`);
       const author = findType('Person');
-      assert.equal(author.length, 1, `${route}: article author Person count`);
-      assert.equal(article[0].author['@id'], author[0]['@id'], `${route}: article author relationship`);
-      assert(d.querySelector(`main a[href="${new URL(author[0].url).pathname}"]`), `${route}: visible author profile link`);
+      const summary = articleSummaries.find(item => `/insights/${item.slug}/` === route);
+      if (summary.author === 'Paul Legal Associates') {
+        assert.equal(author.length, 0, `${route}: organizational author must not be a Person`);
+        assert.equal(article[0].author['@id'], firm[0]['@id'], `${route}: institutional author relationship`);
+        assert(d.querySelector('main section[aria-label="Article header"]').textContent.includes(summary.author), `${route}: visible institutional attribution`);
+        assert(d.querySelector('article').textContent.includes('Published by'), `${route}: institutional publication label`);
+      } else {
+        assert.equal(author.length, 1, `${route}: article author Person count`);
+        assert.equal(article[0].author['@id'], author[0]['@id'], `${route}: article author relationship`);
+        assert(d.querySelector(`main a[href="${new URL(author[0].url).pathname}"]`), `${route}: visible author profile link`);
+      }
       assert.equal(findType('BreadcrumbList').length, 1, `${route}: Insights breadcrumb count`);
     }
   }
@@ -288,6 +296,10 @@ for (const route of pagePaths) {
     if (guide.updatedOn) assert.equal(pageUpdates[route], guideDate, `${route}: page update date differs from guide date`);
   }
   if (route === '/insights/') {
+    const newSlugs = ["company-signing-authority-board-approvals","commercial-contract-change-orders-acceptance-payment","posh-contractor-outsourced-workforce-shared-workplace","foreign-investment-indian-subsidiary-pre-funding-checklist","gst-demand-show-cause-notice-financial-year-response"];
+    const latestLinks = [...d.querySelectorAll('nav[aria-label="Recently added insights"] a')].map(a => a.getAttribute('href'));
+    assert.deepEqual(latestLinks, newSlugs.map(slug => `/insights/${slug}/`), 'New Insights links missing or reordered');
+    for (const link of latestLinks) assert(sitemap.includes(origin + link), `New Insight not indexable: ${link}`);
     assert.equal(d.querySelectorAll('nav[aria-label="Property and land guides"] a').length, 8);
     assert.equal(d.querySelectorAll('nav[aria-label="Workplace and business guides"] a').length, 4);
     assert(d.querySelector('nav[aria-label="Workplace and business guides"] a[href="/insights/posh-compliance-employers-mumbai-navi-mumbai/"]'), 'Employer POSH guide missing');
