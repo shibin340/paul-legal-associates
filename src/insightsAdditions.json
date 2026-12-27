@@ -1,6 +1,6 @@
 {
   "publicationDate": "2026-12-27",
-  "total": 10,
+  "total": 15,
   "records": [
     {
       "slug": "company-signing-authority-board-approvals",
@@ -41,6 +41,27 @@
     {
       "slug": "intercompany-services-agreements-indian-overseas-group",
       "indexable": true
+    },
+    {
+      "slug": "inherited-property-sale-maharashtra-title-document-reconciliation",
+      "indexable": true
+    },
+    {
+      "slug": "naina-tps-11-original-final-plot-document-reconciliation",
+      "indexable": true
+    },
+    {
+      "slug": "contract-labour-vendor-exit-handover-compliance",
+      "indexable": true
+    },
+    {
+      "slug": "workplace-regulatory-inspection-records-response-readiness",
+      "indexable": true
+    },
+    {
+      "slug": "company-financial-close-legal-records-audit-handover",
+      "indexable": true
     }
-  ]
+  ],
+  "latestPublicationDate": "2026-12-28"
 }
