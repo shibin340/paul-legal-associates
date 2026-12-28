@@ -1,6 +1,6 @@
 {
   "publicationDate": "2026-12-27",
-  "total": 15,
+  "total": 19,
   "records": [
     {
       "slug": "company-signing-authority-board-approvals",
@@ -60,6 +60,22 @@
     },
     {
       "slug": "company-financial-close-legal-records-audit-handover",
+      "indexable": true
+    },
+    {
+      "slug": "maharashtra-housing-society-nomination-provisional-membership",
+      "indexable": true
+    },
+    {
+      "slug": "micro-small-enterprise-buyer-payment-acceptance-records",
+      "indexable": true
+    },
+    {
+      "slug": "related-party-transactions-company-approval-interest-register",
+      "indexable": true
+    },
+    {
+      "slug": "posh-annual-report-calendar-year-board-disclosure",
       "indexable": true
     }
   ],
