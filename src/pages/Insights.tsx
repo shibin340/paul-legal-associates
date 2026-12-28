@@ -12,6 +12,10 @@ const ITEMS_TO_LOAD_MORE = 6;
 
 // The newest editorial additions are also discoverable in the initial HTML.
 const NEW_INSIGHT_SLUGS = [
+  "maharashtra-housing-society-nomination-provisional-membership",
+  "micro-small-enterprise-buyer-payment-acceptance-records",
+  "related-party-transactions-company-approval-interest-register",
+  "posh-annual-report-calendar-year-board-disclosure",
   "inherited-property-sale-maharashtra-title-document-reconciliation",
   "naina-tps-11-original-final-plot-document-reconciliation",
   "contract-labour-vendor-exit-handover-compliance",
