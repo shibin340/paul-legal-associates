@@ -303,6 +303,15 @@ for (const route of pagePaths) {
     assert.equal(d.querySelectorAll('nav[aria-label="Property and land guides"] a').length, 8);
     assert.equal(d.querySelectorAll('nav[aria-label="Workplace and business guides"] a').length, 4);
     assert(d.querySelector('nav[aria-label="Workplace and business guides"] a[href="/insights/posh-compliance-employers-mumbai-navi-mumbai/"]'), 'Employer POSH guide missing');
+    assert(d.querySelector('label[for="insights-search"]') && d.querySelector('input[type="search"]#insights-search'), 'Accessible Insights search is missing');
+    const archive = d.querySelector('nav[aria-label="Recently added insights"] details');
+    assert(archive && !archive.hasAttribute('open') && archive.querySelector('summary'), 'Recent archive should be a native collapsed disclosure');
+    assert.equal(archive.querySelectorAll('a').length, newSlugs.length - 6, 'Earlier additions not preserved');
+    for (const group of [{"title":"Property records and succession","slugs":["inherited-property-sale-maharashtra-title-document-reconciliation","maharashtra-housing-society-nomination-provisional-membership","cersai-mortgage-search-property-title-verification","naina-tps-11-original-final-plot-document-reconciliation"]},{"title":"Employment and workplace compliance","slugs":["employer-separation-termination-decision-documentation","contract-labour-vendor-exit-handover-compliance","workplace-regulatory-inspection-records-response-readiness","posh-contractor-outsourced-workforce-shared-workplace","posh-annual-report-calendar-year-board-disclosure"]},{"title":"Corporate governance and commercial contracts","slugs":["company-signing-authority-board-approvals","related-party-transactions-company-approval-interest-register","commercial-contract-change-orders-acceptance-payment","vendor-data-processing-agreements-dpdp-readiness","company-financial-close-legal-records-audit-handover"]},{"title":"Business payments, tax and cross-border records","slugs":["micro-small-enterprise-buyer-payment-acceptance-records","msme-delayed-payment-recovery-msefc","gst-demand-show-cause-notice-financial-year-response","foreign-investment-indian-subsidiary-pre-funding-checklist","intercompany-services-agreements-indian-overseas-group"]}]) {
+      const actual = [...d.querySelectorAll(`nav[aria-label="${group.title} guides"] a`)].map(a => a.getAttribute('href'));
+      assert.deepEqual(actual, group.slugs.map(slug => `/insights/${slug}/`), 'Issue-specific guide links missing or reordered');
+      for (const href of actual) assert(sitemap.includes(origin + href), 'A held or missing route was promoted in a topic group');
+    }
   }
   if (route === '/insights/posh-compliance-employers-mumbai-navi-mumbai/') {
     assert.equal(d.querySelectorAll('article nav a[href="/expertise/posh-compliance-internal-committee/"]').length, 1, 'POSH article must have one preferred service prompt');
@@ -371,6 +380,40 @@ async function verifyHydration(route) {
     w.document.querySelector('button[aria-label="Close menu"]').click();
     await new Promise(resolve => setTimeout(resolve, 40));
     assert(!w.document.querySelector('[role="dialog"]'), 'Mobile menu did not close');
+  }
+  if (route === '/insights/') {
+    const input = w.document.querySelector('#insights-search');
+    const setter = Object.getOwnPropertyDescriptor(w.HTMLInputElement.prototype, 'value').set;
+    const typeSearch = async value => {
+      setter.call(input, value);
+      input.dispatchEvent(new w.Event('input', { bubbles: true }));
+      await new Promise(resolve => setTimeout(resolve, 40));
+    };
+    const status = () => w.document.querySelector('#insights-results-status').textContent;
+    const results = () => w.document.querySelector('#insights-results');
+    await typeSearch('POSH annual report');
+    assert(results().querySelector('a[href="/insights/posh-annual-report-calendar-year-board-disclosure/"]'), 'Keyword search missed the POSH year-end guide');
+    assert(status().includes('matching'), 'Results count is not announced');
+    const property = [...w.document.querySelectorAll('[role="group"][aria-label="Filter articles by category"] button')].find(b => b.textContent.includes('Legal Compliance'));
+    assert(property, 'Search category filter missing');
+    property.click();
+    await new Promise(resolve => setTimeout(resolve, 40));
+    assert.equal(property.getAttribute('aria-pressed'), 'true', 'Search category selection not announced');
+    await typeSearch('unmatchablezzz123');
+    assert(results().textContent.includes('No articles match'), 'Search empty state missing');
+    const clear = [...w.document.querySelectorAll('button')].find(b => b.textContent.trim() === 'Clear search');
+    clear.click();
+    await new Promise(resolve => setTimeout(resolve, 40));
+    assert.equal(input.value, '', 'Clear search did not reset the input');
+    assert(!results().textContent.includes('No articles match'), 'Clear search did not restore category results');
+    const all = [...w.document.querySelectorAll('[role="group"][aria-label="Filter articles by category"] button')].find(b => b.textContent.trim().startsWith('All'));
+    all.click();
+    await new Promise(resolve => setTimeout(resolve, 40));
+    await typeSearch('Panama flag vessel ownership transfer');
+    assert(!results().querySelector('a[href="/insights/panama-flag-vessel-ownership-transfer/"]'), 'A held article appeared via the new search');
+    assert.equal(fetched.length, 0, 'Search should not fetch article bodies or transmit queries');
+    assert(!JSON.stringify(w.dataLayer).includes('unmatchablezzz123'), 'Search query leaked into analytics');
+    await typeSearch('');
   }
   if (route === '/expertise/') {
     const btn = [...w.document.querySelectorAll('button')].find(b => b.textContent.includes('Show More Practice Areas'));

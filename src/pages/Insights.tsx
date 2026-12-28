@@ -2,6 +2,7 @@ import AnimateIn from "components/ui/AnimateIn";
 import CredentialsBar from "components/ui/CredentialsBar";
 import { ARTICLE_CATEGORIES } from "data/site";
 import { ARTICLES } from "data/articles";
+import awaitingReview from "../seo-awaiting-review.json";
 import { useDocumentTitle } from "hooks/useDocumentTitle";
 import React, { useState, useMemo } from "react";
 import { Link } from "react-router-dom";
@@ -9,6 +10,9 @@ import { Link } from "react-router-dom";
 // Standard pagination boundaries
 const INITIAL_ITEMS_PER_PAGE = 6;
 const ITEMS_TO_LOAD_MORE = 6;
+const RECENT_VISIBLE_COUNT = 6;
+const HELD_ARTICLES = new Set(awaitingReview);
+const searchTokens = (value: string) => value.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim().split(/\s+/).filter(Boolean);
 
 // The newest editorial additions are also discoverable in the initial HTML.
 const NEW_INSIGHT_SLUGS = [
@@ -57,22 +61,101 @@ const GUIDE_GROUPS = [
       "pf-esic-factory-contract-labour-compliance",
       "corporate-legal-retainership-general-counsel"
     ]
+  },
+  {
+    "title": "Property records and succession",
+    "slugs": [
+      "inherited-property-sale-maharashtra-title-document-reconciliation",
+      "maharashtra-housing-society-nomination-provisional-membership",
+      "cersai-mortgage-search-property-title-verification",
+      "naina-tps-11-original-final-plot-document-reconciliation"
+    ]
+  },
+  {
+    "title": "Employment and workplace compliance",
+    "slugs": [
+      "employer-separation-termination-decision-documentation",
+      "contract-labour-vendor-exit-handover-compliance",
+      "workplace-regulatory-inspection-records-response-readiness",
+      "posh-contractor-outsourced-workforce-shared-workplace",
+      "posh-annual-report-calendar-year-board-disclosure"
+    ]
+  },
+  {
+    "title": "Corporate governance and commercial contracts",
+    "slugs": [
+      "company-signing-authority-board-approvals",
+      "related-party-transactions-company-approval-interest-register",
+      "commercial-contract-change-orders-acceptance-payment",
+      "vendor-data-processing-agreements-dpdp-readiness",
+      "company-financial-close-legal-records-audit-handover"
+    ]
+  },
+  {
+    "title": "Business payments, tax and cross-border records",
+    "slugs": [
+      "micro-small-enterprise-buyer-payment-acceptance-records",
+      "msme-delayed-payment-recovery-msefc",
+      "gst-demand-show-cause-notice-financial-year-response",
+      "foreign-investment-indian-subsidiary-pre-funding-checklist",
+      "intercompany-services-agreements-indian-overseas-group"
+    ]
   }
 ];
+
+const RecentInsightLinks: React.FC<{ slugs: string[] }> = ({ slugs }) => (
+  <ul className="list-none m-0 p-0 grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-4">
+    {slugs.map(slug => {
+      const article = ARTICLES.find(item => item.slug === slug);
+      if (!article) return null;
+      return (
+        <li key={slug}>
+          <Link to={`/insights/${slug}/`} className="text-[0.95rem] leading-[1.6] text-navy no-underline hover:text-gold hover:underline underline-offset-4">
+            {article.title} <span aria-hidden="true">→</span>
+          </Link>
+          <p className="text-xs text-muted mt-1">{article.date} · {article.category}</p>
+        </li>
+      );
+    })}
+  </ul>
+);
 
 const Insights: React.FC = () => {
   useDocumentTitle("Legal Insights & Articles | Paul Legal Associates");
   const [activeCategory, setActiveCategory] = useState<string>("All");
   const [visibleCount, setVisibleCount] = useState<number>(INITIAL_ITEMS_PER_PAGE);
+  const [searchQuery, setSearchQuery] = useState("");
+  const terms = useMemo(() => searchTokens(searchQuery), [searchQuery]);
+  const searching = terms.length > 0;
 
-  // 1. Optimize category counters out of the direct render loop
+  // Search the lightweight summary metadata locally, without sending queries or loading bodies.
+  // Do not surface the existing editorial holds through this new discovery path.
+  const matches = useMemo(() => {
+    if (!terms.length) return ARTICLES;
+    const hasTerm = (words: string[], term: string) =>
+      words.some(word => word === term || (term.length >= 3 && word.startsWith(term)));
+    return ARTICLES.filter(article => !HELD_ARTICLES.has(article.slug)).map(article => {
+      const title = searchTokens(article.title);
+      const tags = searchTokens(article.tags.join(" "));
+      const other = searchTokens(`${article.excerpt} ${article.category}`);
+      const combined = [...title, ...tags, ...other];
+      const complete = terms.every(term => hasTerm(combined, term));
+      const score = terms.reduce((sum, term) =>
+        sum + (hasTerm(title, term) ? 5 : 0) + (hasTerm(tags, term) ? 3 : 0) + (hasTerm(other, term) ? 1 : 0), 0);
+      return { article, complete, score };
+    }).filter(result => result.complete).sort((a, b) => b.score - a.score).map(result => result.article);
+  }, [terms]);
+
   const categoryCounts = useMemo(() => {
-    const counts: Record<string, number> = { All: ARTICLES.length };
-    ARTICLES.forEach((art) => {
-      counts[art.category] = (counts[art.category] || 0) + 1;
-    });
+    const counts: Record<string, number> = { All: matches.length };
+    matches.forEach(art => { counts[art.category] = (counts[art.category] || 0) + 1; });
     return counts;
-  }, []);
+  }, [matches]);
+
+  const handleSearch = (value: string) => {
+    setSearchQuery(value);
+    setVisibleCount(INITIAL_ITEMS_PER_PAGE);
+  };
 
   // 2. Clear visible limits on tab category toggles
   const handleCategoryChange = (category: string) => {
@@ -83,9 +166,9 @@ const Insights: React.FC = () => {
   // 3. Memoized Filter step
   const filtered = useMemo(() => {
     return activeCategory === "All"
-      ? ARTICLES
-      : ARTICLES.filter((a) => a.category === activeCategory);
-  }, [activeCategory]);
+      ? matches
+      : matches.filter((a) => a.category === activeCategory);
+  }, [activeCategory, matches]);
 
   // 4. Extract layout pieces safely
   const featured = filtered[0];
@@ -129,37 +212,47 @@ const Insights: React.FC = () => {
 
           <nav aria-label="Recently added insights" className="mb-12 border border-navy/10 bg-white p-6 sm:p-8">
             <h3 className="font-serif text-[1.4rem] font-semibold text-navy mb-4">New in Insights</h3>
-            <ul className="list-none m-0 p-0 grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-4">
-              {NEW_INSIGHT_SLUGS.map(slug => {
-                const article = ARTICLES.find(item => item.slug === slug);
-                if (!article) return null;
-                return (
-                  <li key={slug}>
-                    <Link to={`/insights/${slug}/`} className="text-[0.95rem] leading-[1.6] text-navy no-underline hover:text-gold hover:underline underline-offset-4">
-                      {article.title} <span aria-hidden="true">→</span>
-                    </Link>
-                    <p className="text-xs text-muted mt-1">{article.date} · {article.category}</p>
-                  </li>
-                );
-              })}
-            </ul>
+            <RecentInsightLinks slugs={NEW_INSIGHT_SLUGS.slice(0, RECENT_VISIBLE_COUNT)} />
+            {NEW_INSIGHT_SLUGS.length > RECENT_VISIBLE_COUNT && (
+              <details className="mt-6 pt-5 border-t border-navy/10">
+                <summary className="cursor-pointer text-navy font-semibold text-[0.95rem] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4">
+                  Earlier additions ({NEW_INSIGHT_SLUGS.length - RECENT_VISIBLE_COUNT})
+                </summary>
+                <div className="pt-5">
+                  <RecentInsightLinks slugs={NEW_INSIGHT_SLUGS.slice(RECENT_VISIBLE_COUNT)} />
+                </div>
+              </details>
+            )}
           </nav>
+
+          <div data-requires-js className="mb-6">
+            <label htmlFor="insights-search" className="block text-navy font-semibold mb-2">Search Insights</label>
+            <div className="flex flex-col sm:flex-row gap-3 max-w-3xl">
+              <input id="insights-search" type="search" value={searchQuery} onChange={event => handleSearch(event.target.value)}
+                placeholder="e.g. NAINA, POSH, contract approvals" autoComplete="off"
+                aria-describedby="insights-search-help" aria-controls="insights-results"
+                className="w-full min-w-0 bg-white border border-navy/20 px-4 py-3 rounded-none text-navy focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2" />
+              {searchQuery && <button type="button" onClick={() => handleSearch("")} className="px-4 py-2 border border-navy/20 text-navy hover:border-navy focus-visible:outline focus-visible:outline-2">Clear search</button>}
+            </div>
+            <p id="insights-search-help" className="text-xs text-muted mt-2">Search article titles, summaries and topics. Your search stays on this page.</p>
+          </div>
 
           {/* Category pills */}
           <AnimateIn>
-            <div className="flex flex-wrap gap-3 mb-14" role="tablist" aria-label="Filter articles by category">
+            <div className="flex flex-wrap gap-3 mb-14" role="group" aria-label="Filter articles by category">
               {ARTICLE_CATEGORIES.map((cat) => {
                 const active = activeCategory === cat;
                 const count = categoryCounts[cat] || 0;
 
-                if (cat !== "All" && count === 0) return null;
+                if (cat !== "All" && count === 0 && !active) return null;
 
                 return (
                   <button
                     key={cat}
                     data-requires-js
-                    role="tab"
-                    aria-selected={active}
+                    type="button"
+                    aria-pressed={active}
+                    aria-controls="insights-results"
                     onClick={() => handleCategoryChange(cat)}
                     className={`px-5 py-2.5 text-[0.78rem] font-medium tracking-[0.05em] border transition-all duration-300 cursor-pointer
                       ${active ? "bg-navy text-cream border-navy" : "bg-white text-muted border-navy/15 hover:border-navy/40 hover:text-navy"}`}
@@ -171,8 +264,12 @@ const Insights: React.FC = () => {
             </div>
           </AnimateIn>
 
+          <p id="insights-results-status" role="status" aria-live="polite" className="text-sm text-muted mb-5" data-requires-js>
+            {filtered.length} {searching ? "matching " : ""}{filtered.length === 1 ? "article" : "articles"}{activeCategory === "All" ? "" : ` in ${activeCategory}`}
+          </p>
+          <div id="insights-results">
           {filtered.length === 0 ? (
-            <p className="text-muted text-center py-20">No articles found in this category yet.</p>
+            <p className="text-muted text-center py-16">No articles match your selection. Try another search or select All categories.</p>
           ) : (
             <>
               {/* ── Featured article (large card) ── */}
@@ -186,7 +283,7 @@ const Insights: React.FC = () => {
                       <div className="absolute inset-0 bg-page-hero-radial opacity-60" />
                       <span className="relative z-10 text-[5rem] leading-none" aria-hidden="true">{featured.coverIcon}</span>
                       <span className="absolute top-5 left-5 text-2xs font-semibold tracking-[0.15em] uppercase text-gold border border-gold/40 px-3 py-1.5">
-                        Featured
+                        {searching ? "Search result" : "Featured"}
                       </span>
                     </div>
                     <div className="p-9 flex flex-col justify-center">
@@ -257,6 +354,7 @@ const Insights: React.FC = () => {
               )}
             </>
           )}
+          </div>
         </div>
       </section>
 
@@ -264,7 +362,7 @@ const Insights: React.FC = () => {
         <div className="max-w-8xl mx-auto">
           <h2 id="insights-guides-heading" className="section-title mb-4">Browse Articles by Topic</h2>
           <p className="text-[0.95rem] text-muted leading-[1.75] mb-10 max-w-2xl">
-            These links are a starting point for articles on property, workplace and business matters.
+            Explore selected guides by the legal issue or type of document you need to understand.
           </p>
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
             {GUIDE_GROUPS.map(group => (
