@@ -26699,6 +26699,278 @@ export const ARTICLES: Article[] = [
     "authorRole": "Editorial information",
     "date": "December 28, 2026",
     "readTime": "3 min read"
+  },
+  {
+    "id": "a171",
+    "slug": "maharashtra-housing-society-nomination-provisional-membership",
+    "title": "After a Flat Owner Dies: Housing Society Nomination and Provisional Membership in Maharashtra",
+    "category": "Property Law",
+    "excerpt": "A practical guide to the distinction between nomination, provisional membership and inherited ownership, including the 2026 housing society rules and records to reconcile.",
+    "coverIcon": "🏢",
+    "tags": [
+      "Maharashtra Housing Society",
+      "Nomination",
+      "Provisional Membership",
+      "Inheritance",
+      "Share Certificate",
+      "Panvel"
+    ],
+    "content": [
+      {
+        "heading": "A nominee and an heir are not necessarily the same person",
+        "paragraphs": [
+          "When a member of a cooperative housing society dies, the committee may be asked to update its register, issue a share certificate or approve a subsequent transaction. Those requests should not be treated as one decision. Section 154B-13 of the Maharashtra Co-operative Societies Act, 1960 distinguishes admission of a nominee as a provisional member from admission of the successor entitled under inheritance law or testamentary documents. Where there is joint ownership, first establish the deceased person's share; the death does not by itself transfer the other owner's interest.",
+          "A nomination is important evidence for the society's membership process, but is not a substitute for determining who inherits the property. A maintenance receipt or change in the name used for correspondence should not be presented to a prospective purchaser as conclusive proof of ownership."
+        ]
+      },
+      {
+        "heading": "Check the current housing society procedure",
+        "paragraphs": [
+          "The Maharashtra Government Gazette of 22 June 2026 publishes the Maharashtra Co-operative Societies (Amendment) Rules, 2026, notified on 18 June 2026. Chapter XI-B includes Rule 106C-6, dealing with provisional membership and transfers based on family arrangements, and Rules 106C-8 and 106C-9, addressing nomination and its recording. The Registrar's website lists the June 2026 notification. Obtain the authenticated current text, any later amendments and the applicable registered bye-laws before acting.",
+          "Under Rule 106C-6(1), a nominee's application uses Form Y-4 with an indemnity bond; multiple nominees apply jointly. If there is no nominee, or none comes forward, the rule provides for invitations through local newspaper notices and the society notice board. Competing heirs may need to identify a provisional member by agreement or provide the appropriate court document where they cannot agree. The rule expressly separates provisional status from property ownership and does not permit the provisional member's name to be entered on the share certificate in that capacity."
+        ]
+      },
+      {
+        "heading": "Prepare one reconciled file for the society",
+        "list": [
+          "Death certificate, registered acquisition documents and a copy of the existing share certificate, with the deceased member's and any joint owners' details.",
+          "Latest accepted nomination and nomination register extract, including changes or revocations, if available.",
+          "Will, succession or heirship documents, family arrangement or court orders, as relevant; check the legal effect of each and do not assume all are interchangeable.",
+          "Applications, indemnities, correspondence, publication and objection records, and dated committee minutes or resolutions.",
+          "Outstanding society dues, loan or charge details and any pending title or membership dispute."
+        ]
+      },
+      {
+        "heading": "Before issuing a final transfer or dealing with the flat",
+        "paragraphs": [
+          "The 2026 rules also provide a separate procedure for transfers based on a registered family arrangement. The committee should not bypass objections or decide disputed inheritance rights as if it were a title court. A person claiming an interest should preserve the documents supporting their claim and obtain advice on any conflicting succession, registered title or court records.",
+          "Before a resale, gift or mortgage, check the underlying ownership chain and the authority of each proposed signatory rather than relying solely on the society register. The appropriate succession instrument and registration requirements depend on the facts; this overview is not a determination of title in an individual case."
+        ]
+      },
+      {
+        "heading": "Statutory resources",
+        "resources": [
+          {
+            "label": "Maharashtra Law and Judiciary Department – Maharashtra Co-operative Societies Act, 1960, including section 154B-13",
+            "href": "https://old-lj.maharashtra.gov.in/Site/Upload/Acts/Mah_Act_No_24_of_1961-02-3-26.pdf"
+          },
+          {
+            "label": "Commissioner for Co-operation and Registrar, Maharashtra – Acts, rules and notification listings",
+            "href": "https://sahakarayukta.maharashtra.gov.in/1124/Home"
+          },
+          {
+            "label": "Maharashtra Government Gazette Extraordinary, 22 June 2026 – copy of notified amendment rules (third-party hosted scan)",
+            "href": "https://www.ramrashi.com/laws/official-pdfs/rule-106c-2026.pdf"
+          }
+        ]
+      }
+    ],
+    "author": "Paul Legal Associates",
+    "authorRole": "Editorial information",
+    "date": "December 28, 2026",
+    "readTime": "3 min read"
+  },
+  {
+    "id": "a172",
+    "slug": "micro-small-enterprise-buyer-payment-acceptance-records",
+    "title": "MSME Payment Compliance for Buyers: Delivery, Acceptance and Disputed Invoice Records",
+    "category": "Legal Compliance",
+    "excerpt": "A procurement and accounts-payable checklist for buyers dealing with eligible micro and small suppliers, focusing on acceptance dates, genuine objections, payment terms and escalation.",
+    "coverIcon": "🧾",
+    "tags": [
+      "MSMED Act",
+      "Procurement",
+      "Accounts Payable",
+      "Invoice Disputes",
+      "Micro and Small Enterprises"
+    ],
+    "content": [
+      {
+        "heading": "Vendor classification affects the payment file",
+        "paragraphs": [
+          "A buyer's payment obligation should be assessed at the level of the particular supplier and supply, not just the invoice number. Chapter V of the Micro, Small and Medium Enterprises Development Act, 2006 establishes special delayed-payment rules for qualifying suppliers. Medium enterprises are not covered merely because they have an MSME label. Check the counterparty's actual legal entity, qualifying status, scope of supply and relevant registration dates. Do not assume a registration obtained later automatically protects all earlier supplies.",
+          "Onboarding records should include the supplier's name, identifier, current registration evidence, contract or purchase order and the applicable payment terms. Changes in classification, entity or agreement should trigger a review of the affected orders."
+        ]
+      },
+      {
+        "heading": "Understand what starts the payment clock",
+        "paragraphs": [
+          "Section 2(b) ties the appointed day to the period following acceptance or deemed acceptance. If no written acceptance-related objection is made within fifteen days of delivery or performance, the statute treats the delivery or service date as the deemed acceptance date. A qualifying written objection within that period may shift the acceptance date to when the supplier resolves it. Assess the actual written objection and its resolution rather than treating an internal invoice hold as equivalent.",
+          "Section 15 requires payment within the period agreed in writing, subject to a maximum of forty-five days from acceptance or deemed acceptance; absent such an agreement, payment is due before the appointed day. Forty-five days is a ceiling, not a default entitlement to delay payment. Section 16 provides for statutory interest on late payments, including compounding at monthly intervals at three times the RBI-notified bank rate."
+        ]
+      },
+      {
+        "heading": "Maintain a traceable purchase-to-payment record",
+        "list": [
+          "Order number, signed terms, actual date of delivery or service, and acknowledgement or goods-received note.",
+          "Inspection, rejection or defect records showing the issue, the date communicated in writing and the supplier's response.",
+          "Evidence of correction, replacement or resolution of the objection; distinguish this from a routine administrative delay.",
+          "Agreed payment terms, due date basis, payment date, bank reference and any part-payment or credit note.",
+          "A separate flag for disputed amounts, undisputed balances, supplier classification and the person responsible for resolving the issue."
+        ]
+      },
+      {
+        "heading": "Escalate disputes before they become overdue",
+        "paragraphs": [
+          "If a buyer disputes quality, quantity or scope, record the genuine issue promptly and preserve the underlying contract, inspection results and communications. Do not manufacture retrospective objections or use the process to defer an undisputed sum. Where a dispute proceeds under section 18, the Micro and Small Enterprises Facilitation Council framework provides for conciliation and, where necessary, arbitration. The written commercial record is valuable to both sides.",
+          "Finance staff should separately reconcile reporting, accounting and applicable tax treatment with the qualified finance or tax professional. A legal review can clarify contractual obligations, statutory eligibility and dispute evidence; it is not a statutory audit or an assurance about deductibility of a particular expense."
+        ]
+      },
+      {
+        "heading": "Official statutory resources",
+        "resources": [
+          {
+            "label": "India Code – MSMED Act, 2006, sections 2, 15–18",
+            "href": "https://www.indiacode.nic.in/bitstream/123456789/19412/1/msme_act_2006.pdf"
+          },
+          {
+            "label": "Ministry of MSME – Samadhaan delayed payment information",
+            "href": "https://ramp.msme.gov.in/ramp/RAMP-initiative/msme-samadhaan/msme-samadhaan"
+          },
+          {
+            "label": "Supreme Court – judgment of 17 July 2025 discussing the MSMED Act payment framework",
+            "href": "https://api.sci.gov.in/supremecourt/2024/5361/5361_2024_7_1501_62435_Judgement_17-Jul-2025.pdf"
+          }
+        ]
+      }
+    ],
+    "author": "Paul Legal Associates",
+    "authorRole": "Editorial information",
+    "date": "December 28, 2026",
+    "readTime": "3 min read"
+  },
+  {
+    "id": "a173",
+    "slug": "related-party-transactions-company-approval-interest-register",
+    "title": "Related-Party Transactions: Prepare the Disclosure, Approval and Contract File",
+    "category": "Corporate Retainership",
+    "excerpt": "A transaction-level governance guide for Indian companies documenting related parties, directors' interests, commercial justification and approval pathways before contracts are signed.",
+    "coverIcon": "📋",
+    "tags": [
+      "Companies Act",
+      "Related Party Transactions",
+      "Director Disclosures",
+      "Corporate Governance",
+      "Board Approvals"
+    ],
+    "content": [
+      {
+        "heading": "Identify the relationship before approving the expenditure",
+        "paragraphs": [
+          "A company's transaction may involve a director's relative, a promoter-controlled entity, a fellow group company or another connected person. A counterparty may look like an ordinary supplier in the accounting system even where the relationship requires special governance analysis. Section 2(76) of the Companies Act, 2013 defines related parties for the company-law framework. Record the legal entities, their ownership or control links, relevant offices held and the transaction's purpose before making an approval decision.",
+          "Director-interest disclosures under section 184 are a separate question from whether the proposed transaction falls under section 188. Keep previously submitted disclosures and any changes available. Depending on the nature of the company and transaction, the applicable rules, exemption notifications and other governance requirements may affect participation and approval."
+        ]
+      },
+      {
+        "heading": "Separate statutory approval from commercial justification",
+        "paragraphs": [
+          "Section 188 addresses specified types of related-party transactions such as supply, property dealings, leases, services and certain appointments. For arrangements within its scope, the board approval requirement and, where prescribed, shareholder approval need to be considered. The section provides an exception for transactions conducted in the ordinary course of business on an arm's-length basis; both conditions matter. A routine-looking recurring invoice does not establish either condition by itself.",
+          "Check whether audit committee approval under section 177, prescribed limits, private-company exemptions, listed-company requirements or other legislation apply. Do not apply a single monetary threshold to every entity or transaction. Record the relevant company category, applicable rules and approval route before deciding that a transaction can proceed."
+        ]
+      },
+      {
+        "heading": "What to include in the transaction proposal",
+        "list": [
+          "Identify the parties, relationship and beneficial interests; cross-check director disclosures and group structure.",
+          "Document the type of transaction, duration, value, renewal mechanism, pricing rationale, alternative quotations or comparable terms, and the business purpose.",
+          "Record the ordinary-course and arm's-length analysis where relied upon; obtain appropriate financial or valuation input where needed.",
+          "Identify the competent approval body, interested-person participation restrictions where applicable, meeting agenda, decision, and authority to sign.",
+          "Keep the approved agreement, scope and payment documents together; flag any amendment or increase in value for fresh review."
+        ]
+      },
+      {
+        "heading": "Post-approval governance and the statutory record",
+        "paragraphs": [
+          "Section 189 addresses the register of contracts or arrangements to which section 184(2) or section 188 applies, subject to its statutory qualifications. Section 188 also includes board-report requirements for contracts within subsection (1) and provides a mechanism addressing specified missing approvals, with consequences if the required ratification is not obtained. Do not assume a retrospective signature or blanket resolution automatically remedies a past non-compliance.",
+          "The company should reconcile legal, procurement and financial records periodically, especially on renewals. Legal advisers can review the transaction and supporting approvals; statutory registers, reporting, certification, accounting treatment and audit responsibilities should be coordinated with the company and appropriately qualified professionals who are authorised to perform those roles."
+        ]
+      },
+      {
+        "heading": "Official statutory resources",
+        "resources": [
+          {
+            "label": "India Code – Companies Act, 2013, sections 2(76), 177, 184, 188 and 189",
+            "href": "https://www.indiacode.nic.in/bitstream/123456789/2114/3/a2013-18.pdf"
+          },
+          {
+            "label": "India Code – Companies (Meetings of Board and its Powers) Second Amendment Rules, 2019 (read with principal rules and subsequent amendments)",
+            "href": "https://upload.indiacode.nic.in/showfile?actid=AC_CEN_22_29_00008_201318_1517807327856&filename=companies_%28meetings_of_board_and_its_powers%29_second_amendment_rules%2C_dt_18..11.2019.pdf&type=rule"
+          }
+        ]
+      }
+    ],
+    "author": "Paul Legal Associates",
+    "authorRole": "Editorial information",
+    "date": "December 28, 2026",
+    "readTime": "3 min read"
+  },
+  {
+    "id": "a174",
+    "slug": "posh-annual-report-calendar-year-board-disclosure",
+    "title": "POSH Annual Reporting: Calendar-Year Committee Records and Company Board Disclosures",
+    "category": "Legal Compliance",
+    "excerpt": "A year-end reporting guide for Internal Committees and employers that separates statutory committee reporting from organisational and company board disclosures while protecting confidentiality.",
+    "coverIcon": "🛡️",
+    "tags": [
+      "POSH Annual Report",
+      "Internal Committee",
+      "Employer Compliance",
+      "District Officer",
+      "Board Report"
+    ],
+    "content": [
+      {
+        "heading": "Separate the committee report from the employer's reporting duties",
+        "paragraphs": [
+          "Section 21 of the Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013 requires the Internal Committee or Local Committee, as applicable, to prepare an annual report for each calendar year and submit it to the employer and District Officer. Section 22 separately requires the employer to include complaint and disposal information in its organisational annual report, or communicate the number of cases to the District Officer if the organisation is not required to prepare an annual report.",
+          "The calendar year used for the committee's report is not necessarily the financial reporting period used by a company. At year end, reconcile the records to the appropriate period, committee and location; check the current submission format, recipient and timetable with the relevant authority instead of relying on an assumed universal filing deadline."
+        ]
+      },
+      {
+        "heading": "Reconcile the required categories of information",
+        "paragraphs": [
+          "Rule 14 of the 2013 central Rules prescribes the annual committee report's particulars. Prepare totals for new sexual harassment complaints, cases disposed of, and matters outstanding beyond ninety days. Record the number of prevention or awareness programmes undertaken and the type of action taken by the employer or District Officer. Confirm all figures against the underlying case register and programme records.",
+          "A case carried forward from an earlier year should not be counted as a newly received complaint in the current year. A case disposed of in the reporting period may have been received earlier. An opening count, additions, disposals and closing count can help the committee reconcile its records without replacing the prescribed categories. Review zero-complaint reports against actual records rather than assuming the absence of complaints excuses the reporting requirement."
+        ]
+      },
+      {
+        "heading": "Company board-report information needs its own review",
+        "paragraphs": [
+          "The Companies (Accounts) Second Amendment Rules, 2025 (G.S.R. 357(E)), effective from 14 July 2025, amended Rule 8(5)(x) to add three complaint-related details to the prescribed board-report statement on POSH compliance: complaints received, disposed of and pending for longer than ninety days. Check which company reporting rules apply to the entity, including any specific regime for its company category, and the period for which the board report is prepared.",
+          "The committee's calendar-year report is not automatically the board-report extract. The company should reconcile its periods and reporting obligations with the responsible company officers and qualified professionals without disclosing confidential case documents in the report."
+        ]
+      },
+      {
+        "heading": "Keep aggregate reporting and confidential case files distinct",
+        "list": [
+          "Maintain a restricted case register with dates, process status and disposition; do not circulate names or complaint narratives in routine management dashboards.",
+          "Keep committee constitution and appointment records, training attendance or programme evidence, and submission receipts in the relevant compliance file.",
+          "Use aggregate counts and appropriately general descriptions for statutory reports; section 16 restricts publication of complaint details, identities, inquiry information and recommendations.",
+          "Review pending cases with the committee, preserving independence and procedural fairness; year-end reporting is not a reason to close a case prematurely."
+        ]
+      },
+      {
+        "heading": "Official legal and reporting resources",
+        "resources": [
+          {
+            "label": "India Code – POSH Act, 2013, sections 16, 19, 21 and 22",
+            "href": "https://www.indiacode.nic.in/bitstream/123456789/19302/1/sexual_harrassment_of_women_at_workplace_act_2013.pdf"
+          },
+          {
+            "label": "India Code – POSH Rules, 2013, Rule 14",
+            "href": "https://upload.indiacode.nic.in/showfile?actid=AC_CEN_13_14_00009_201314_1517807327213&filename=--------Rules%2C2013+09+Dec+2013.pdf&type=rule"
+          },
+          {
+            "label": "Gazette of India – Companies (Accounts) Second Amendment Rules, 2025, G.S.R. 357(E)",
+            "href": "https://egazette.gov.in/WriteReadData/2025/263619.pdf#page=125"
+          }
+        ]
+      }
+    ],
+    "author": "Paul Legal Associates",
+    "authorRole": "Editorial information",
+    "date": "December 28, 2026",
+    "readTime": "3 min read"
   }
 ];
 
