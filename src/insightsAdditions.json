@@ -1,6 +1,6 @@
 {
   "publicationDate": "2026-12-27",
-  "total": 19,
+  "total": 21,
   "records": [
     {
       "slug": "company-signing-authority-board-approvals",
@@ -77,7 +77,15 @@
     {
       "slug": "posh-annual-report-calendar-year-board-disclosure",
       "indexable": true
+    },
+    {
+      "slug": "company-borrowing-charge-registration-release-records",
+      "indexable": true
+    },
+    {
+      "slug": "commercial-contract-termination-cure-notices-handover",
+      "indexable": true
     }
   ],
-  "latestPublicationDate": "2026-12-28"
+  "latestPublicationDate": "2026-12-30"
 }

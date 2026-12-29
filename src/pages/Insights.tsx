@@ -16,6 +16,8 @@ const searchTokens = (value: string) => value.toLowerCase().replace(/[^a-z0-9]+/
 
 // The newest editorial additions are also discoverable in the initial HTML.
 const NEW_INSIGHT_SLUGS = [
+  "company-borrowing-charge-registration-release-records",
+  "commercial-contract-termination-cure-notices-handover",
   "maharashtra-housing-society-nomination-provisional-membership",
   "micro-small-enterprise-buyer-payment-acceptance-records",
   "related-party-transactions-company-approval-interest-register",
@@ -88,7 +90,8 @@ const GUIDE_GROUPS = [
       "related-party-transactions-company-approval-interest-register",
       "commercial-contract-change-orders-acceptance-payment",
       "vendor-data-processing-agreements-dpdp-readiness",
-      "company-financial-close-legal-records-audit-handover"
+      "company-financial-close-legal-records-audit-handover",
+      "commercial-contract-termination-cure-notices-handover"
     ]
   },
   {
@@ -98,7 +101,8 @@ const GUIDE_GROUPS = [
       "msme-delayed-payment-recovery-msefc",
       "gst-demand-show-cause-notice-financial-year-response",
       "foreign-investment-indian-subsidiary-pre-funding-checklist",
-      "intercompany-services-agreements-indian-overseas-group"
+      "intercompany-services-agreements-indian-overseas-group",
+      "company-borrowing-charge-registration-release-records"
     ]
   }
 ];

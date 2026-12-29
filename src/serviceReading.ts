@@ -5,7 +5,7 @@ export const serviceReading: Record<string, string[]> = {
   'cooperative-housing-society-apartment-law': ['cooperative-housing-society-management', 'maharashtra-housing-society-nomination-provisional-membership'],
   'debt-recovery-cheque-bounce-msme-disputes': ['msme-delayed-payment-recovery-msefc', 'micro-small-enterprise-buyer-payment-acceptance-records'],
   'technology-transactions-saas-ai-digital-platform-law': ['vendor-data-processing-agreements-dpdp-readiness'],
-  'banking-finance-securities-debt-restructuring': ['banking-finance-insolvency-debt-recovery', 'banking-disputes-rbi-ombudsman-complaints'],
+  'banking-finance-securities-debt-restructuring': ['banking-finance-insolvency-debt-recovery', 'banking-disputes-rbi-ombudsman-complaints', 'company-borrowing-charge-registration-release-records'],
   'property-real-estate': ['due-diligence-property-transactions', 'property-title-search-legal-due-diligence'],
   'property-title-verification-due-diligence': ['property-title-search-legal-due-diligence', 'due-diligence-property-transactions', 'cersai-mortgage-search-property-title-verification', 'inherited-property-sale-maharashtra-title-document-reconciliation'],
   'property-transactions-conveyancing': ['due-diligence-property-transactions', 'property-registration-services'],
@@ -17,7 +17,7 @@ export const serviceReading: Record<string, string[]> = {
   'corporate-commercial-advisory': ['starting-business-india-legal-compliance-checklist', 'contract-drafting-agreement-review-mou-nda'],
   'legal-compliance-audit': ['labour-code-readiness-2026', 'pf-esic-factory-contract-labour-compliance', 'legal-ehs-compliance-audit-warehouse-manufacturing'],
   'corporate-compliance-governance-legal-retainership': ['corporate-legal-retainership-general-counsel', 'starting-business-india-legal-compliance-checklist', 'contract-drafting-agreement-review-mou-nda', 'company-signing-authority-board-approvals', 'company-financial-close-legal-records-audit-handover', 'related-party-transactions-company-approval-interest-register'],
-  'contract-drafting-vetting-transaction-documentation': ['contract-drafting-agreement-review-mou-nda', 'commercial-contract-change-orders-acceptance-payment'],
+  'contract-drafting-vetting-transaction-documentation': ['contract-drafting-agreement-review-mou-nda', 'commercial-contract-change-orders-acceptance-payment', 'commercial-contract-termination-cure-notices-handover'],
   'commercial-litigation-arbitration': ['commercial-arbitration-vs-litigation', 'commercial-arbitration-contract-disputes'],
   'labour-employment-hr-workplace-compliance': ['labour-code-readiness-2026', 'pf-esic-factory-contract-labour-compliance', 'labour-employment-law-services', 'wrongful-termination-unpaid-salary-claims', 'employer-separation-termination-decision-documentation', 'contract-labour-vendor-exit-handover-compliance'],
   'posh-compliance-internal-committee': ['posh-compliance-employers-mumbai-navi-mumbai', 'posh-compliance-internal-committee-services', 'posh-contractor-outsourced-workforce-shared-workplace', 'posh-annual-report-calendar-year-board-disclosure'],
@@ -77,5 +77,7 @@ export const insightServiceLinks: Record<string, string> = {
   'maharashtra-housing-society-nomination-provisional-membership': 'cooperative-housing-society-apartment-law',
   'micro-small-enterprise-buyer-payment-acceptance-records': 'debt-recovery-cheque-bounce-msme-disputes',
   'related-party-transactions-company-approval-interest-register': 'corporate-compliance-governance-legal-retainership',
-  'posh-annual-report-calendar-year-board-disclosure': 'posh-compliance-internal-committee'
+  'posh-annual-report-calendar-year-board-disclosure': 'posh-compliance-internal-committee',
+  'company-borrowing-charge-registration-release-records': 'banking-finance-securities-debt-restructuring',
+  'commercial-contract-termination-cure-notices-handover': 'contract-drafting-vetting-transaction-documentation'
 };
