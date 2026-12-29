@@ -26971,6 +26971,133 @@ export const ARTICLES: Article[] = [
     "authorRole": "Editorial information",
     "date": "December 28, 2026",
     "readTime": "3 min read"
+  },
+  {
+    "id": "a175",
+    "slug": "company-borrowing-charge-registration-release-records",
+    "title": "Company Borrowing and Security: Reconciling Charge Registration, Modification and Release Records",
+    "category": "Banking and Finance",
+    "excerpt": "A document-based guide for Indian companies reconciling borrowing approvals, security instruments, Registrar of Companies charge records and lender releases throughout a financing arrangement.",
+    "coverIcon": "🏦",
+    "tags": [
+      "Company Borrowing",
+      "Charge Registration",
+      "Registrar of Companies",
+      "Security Documents",
+      "Corporate Finance"
+    ],
+    "content": [
+      {
+        "heading": "Start with the actual facility and security arrangements",
+        "paragraphs": [
+          "A company's borrowing file can become difficult to reconcile after a limit enhancement, lender transfer, refinance or repayment. The sanction letter, facility agreement, deed of hypothecation, mortgage documents, board resolutions and public charge records may describe the same facility differently. Create one record for each facility and each security interest, identifying the borrower, charge holder, secured obligations, assets, execution dates and subsequent amendments.",
+          "A sanctioned limit and an executed security instrument are not interchangeable. Where a lender's security covers several facilities or a group company provides security, identify precisely which liabilities and assets are covered before concluding that a particular repayment releases the security."
+        ]
+      },
+      {
+        "heading": "Identify the required company approvals and filings",
+        "paragraphs": [
+          "Section 179(3) of the Companies Act, 2013 addresses board approval of borrowing and, subject to statutory conditions, delegation of specified powers. Section 180 contains further restrictions where applicable. Review the company's constitutional documents, the actual nature of the approval, any applicable exemption and the authorised signatory's power; do not assume that a signature or a lender's acceptance alone establishes sufficient corporate authority.",
+          "Section 77 ordinarily gives a company thirty days from creation to register a registrable charge with the Registrar. Section 79 applies the registration framework to relevant acquisitions of charged property and modifications of existing charges. Review each event separately, including its date, the applicable rules and any permitted additional time. Section 77 also addresses consequences of non-registration for creditors and liquidators; that does not by itself extinguish the repayment obligation."
+        ]
+      },
+      {
+        "heading": "Make a reconciliation file before renewing or refinancing",
+        "list": [
+          "Match the company's approval record to the signed facility letter, finance agreement and security instruments; identify any limitations on amount, assets or authority.",
+          "Match the security instrument to the registration particulars and Registrar's certificate, charge identifier, holder and asset description. Retain the company's register and instruments required by section 85.",
+          "Compare limit changes, lender changes, additional assets and releases against the original facility and any required modification records. Separate submissions or acknowledgements from actually registered particulars.",
+          "Map records maintained under other applicable regimes, including property registration or security-interest registration where relevant. A single register is not a substitute for every applicable search or formality.",
+          "Document discrepancies with a responsible person, supporting evidence, due date and status rather than replacing historical documents or assuming that an amended agreement automatically updates the public record."
+        ]
+      },
+      {
+        "heading": "Closure requires more than a loan balance showing zero",
+        "paragraphs": [
+          "Section 82 concerns reporting full payment or satisfaction of a registered charge to the Registrar; partial release or changes in what remains secured need their own legal analysis. Obtain the lender's confirmation of the actual scope of release, any required original-document return or release instrument, and evidence of the relevant satisfaction or modification entry. If another obligation is still secured, a closure letter for one facility may not resolve it.",
+          "Where a delayed, inaccurate or missing entry surfaces, check the appropriate statutory correction or delay process with the responsible professionals and lender. The legal file should distinguish discharge of the debt, release of an asset and registration status. Legal advice on these documents is not a substitute for statutory company-secretarial filings or certifications, accounting treatment or audit work reserved for qualified professionals."
+        ]
+      },
+      {
+        "heading": "Official statutory resource",
+        "resources": [
+          {
+            "label": "India Code – Companies Act, 2013, sections 77–85, 179 and 180 (read with applicable rules and exemptions)",
+            "href": "https://www.indiacode.nic.in/bitstream/123456789/2114/5/A2013-18.pdf?v=20260609030843"
+          }
+        ]
+      }
+    ],
+    "author": "Paul Legal Associates",
+    "authorRole": "Editorial information",
+    "date": "December 30, 2026",
+    "readTime": "3 min read"
+  },
+  {
+    "id": "a176",
+    "slug": "commercial-contract-termination-cure-notices-handover",
+    "title": "Ending a Commercial Contract: Cure Notices, Termination Decisions and Handover Records",
+    "category": "Corporate Retainership",
+    "excerpt": "A practical documentation guide for businesses considering non-renewal or termination of a supplier, customer or service contract, including notice, waiver, handover and loss records.",
+    "coverIcon": "📄",
+    "tags": [
+      "Commercial Contract Termination",
+      "Cure Notice",
+      "Contract Renewal",
+      "Handover Records",
+      "Breach of Contract"
+    ],
+    "content": [
+      {
+        "heading": "First identify the decision being considered",
+        "paragraphs": [
+          "A business may want to let a contract expire, prevent an automatic renewal, terminate for convenience, end it for a material default or negotiate an agreed exit. These are different routes with different conditions. Start by collecting the signed contract, every amendment, purchase or work order, and relevant correspondence. Check the governing law and document hierarchy before relying on an isolated clause.",
+          "Identify the legal entity on each side, the person authorised to decide, the effective date of the contract and any renewal window. An internal decision to stop working or paying does not necessarily bring the contract to an end."
+        ]
+      },
+      {
+        "heading": "Separate the contractual right from evidence of breach",
+        "paragraphs": [
+          "Where a party relies on a contractual default, map the alleged obligation, the relevant clause, the evidence of non-performance, the significance of the default and any opportunity to remedy it. Section 39 of the Indian Contract Act, 1872 deals with a party's refusal or inability to perform its promise in full, subject to the effect of the other party's acquiescence. It is not a universal right to terminate for every disputed invoice or missed milestone.",
+          "Section 55 distinguishes delay in an obligation for which time is essential from delay where time is not essential. Acceptance of delayed performance may have consequences for a compensation claim in the circumstances specified by that section. Review prior extensions, acceptance communications, ongoing performance and any reservation of rights before concluding that a particular termination ground is available."
+        ]
+      },
+      {
+        "heading": "Prepare the notice decision and delivery record",
+        "list": [
+          "Record the exact clause or agreed route, the facts and documents supporting it, any mandatory warning or cure process, and which obligations must continue during that period.",
+          "Confirm notice recipient, address, service method, contractual timing and deemed receipt provisions. Preserve the final authorised notice and evidence of delivery; a routine email or conversation may not satisfy the agreed notice method.",
+          "Maintain a timeline of remedy proposals and actual corrective actions. If the default is remedied or the parties agree to continue, reassess any intended termination rather than proceeding on a stale notice.",
+          "Escalate ambiguous rights, cross-defaults, ongoing essential services, pending orders and potentially inconsistent previous communications before a final decision. A negotiated exit should record the agreed consequences in an appropriate instrument."
+        ]
+      },
+      {
+        "heading": "Plan the handover and financial reconciliation together",
+        "paragraphs": [
+          "Prepare an inventory of unfinished work, accepted deliveries, invoices, deposits, materials, equipment, confidential information, access accounts and any agreed transition assistance. Identify who must return each item and which contractual obligations survive termination. Make a separate record of undisputed sums and disputed demands, and do not assume all retention, forfeiture or set-off provisions are automatically enforceable.",
+          "Sections 73 and 74 address consequences of breach, including compensable loss and reasonable compensation within the applicable stipulated ceiling. Preserve evidence of the loss, causal connection, steps taken to reduce it, and any contractual limits; do not treat the full value of a named penalty as an automatic entitlement. Check claim-specific deadlines, forum, arbitration and any special statutory regime promptly."
+        ]
+      },
+      {
+        "heading": "A useful exit file",
+        "paragraphs": [
+          "The final decision file should show the operative agreement, approval, breach or renewal analysis, notice and delivery evidence where required, the transition plan, reconciliation of financial and property records, disputed items and outstanding obligations. It can be shared internally with responsible legal and operational staff without unnecessary disclosure of confidential material. The appropriate route depends on the specific agreement and facts; this is general preparation guidance rather than a conclusion that a contract may lawfully be terminated."
+        ]
+      },
+      {
+        "heading": "Official statutory resource",
+        "resources": [
+          {
+            "label": "India Code – Indian Contract Act, 1872, sections 37, 39, 55, 62, 63, 73 and 74",
+            "href": "https://www.indiacode.nic.in/bitstream/123456789/2187/2/A187209.pdf"
+          }
+        ]
+      }
+    ],
+    "author": "Paul Legal Associates",
+    "authorRole": "Editorial information",
+    "date": "December 30, 2026",
+    "readTime": "3 min read"
   }
 ];
 
