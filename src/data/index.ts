@@ -27098,6 +27098,156 @@ export const ARTICLES: Article[] = [
     "authorRole": "Editorial information",
     "date": "December 30, 2026",
     "readTime": "3 min read"
+  },
+  {
+    "id": "a177",
+    "slug": "missing-original-sale-deed-certified-copy-maharashtra",
+    "title": "Missing Original Sale Deed in Maharashtra: Certified Copies and Checks Before a Resale",
+    "category": "Property Law",
+    "excerpt": "What a buyer or seller can do when an original registered property deed cannot be located, including certified copies, lender custody, title checks and unresolved risk before payment.",
+    "coverIcon": "📄",
+    "tags": [
+      "Missing Sale Deed",
+      "Certified Copy",
+      "Property Title",
+      "Resale Flat",
+      "Maharashtra"
+    ],
+    "content": [
+      {
+        "heading": "Identify precisely what is missing",
+        "paragraphs": [
+          "An original registered agreement for sale, sale deed, conveyance or earlier link document may be unavailable when a flat or land is being sold. Before assuming it is lost, make an inventory of the documents that should exist, the instrument and registration year, the parties and the property identifiers. A society share certificate, allotment letter, registered agreement and Index II are different records; one does not automatically replace another.",
+          "Ask who last held the original and why. It may be with a lender, an earlier owner, a joint owner, a developer or a person responsible for keeping common title documents. Trace actual custody and preserve any receipt, deposit acknowledgement, correspondence or existing scanned copy. If theft or unauthorised use is suspected, obtain matter-specific advice on appropriate reporting and protective steps."
+        ]
+      },
+      {
+        "heading": "Obtain the relevant registered record",
+        "paragraphs": [
+          "Section 57 of the Registration Act, 1908 provides for inspection and certified copies of specified registration records, subject to the applicable conditions and fees. For a registered property transaction, identify the correct registration office, instrument number and year; where these are unknown, use the property identifiers and available index details to trace the entry. The Maharashtra Department of Registration and Stamps provides electronic search services, but availability varies by office, period and record.",
+          "Check the complete certified instrument, including its schedules and registration endorsements, against the available copies and subsequent transfers. Index II is an index of registration particulars, not the complete instrument. An ordinary scan or search download should not be represented as a certified copy. Confirm the current certified-copy process with the registration authority if the electronic record is incomplete or inaccessible."
+        ]
+      },
+      {
+        "heading": "Understand the evidentiary difference",
+        "paragraphs": [
+          "Section 57(5) permits a certified copy issued under that section to be used to prove the recorded document's contents. This is not a determination that the seller owns the property today, that the instrument was validly executed, or that no security interest or adverse claim exists. Sections 58–60 of the Bharatiya Sakshya Adhiniyam, 2023 address secondary evidence, including circumstances in which an original cannot be produced; admissibility and proof remain fact-specific, including the applicable evidence law in any pending proceeding.",
+          "Under section 55 of the Transfer of Property Act, 1882, subject to the contract and applicable circumstances, a seller must disclose material defects known to the seller which the buyer could not discover by ordinary care, produce title documents within the seller's possession or power for examination, and answer relevant title questions. A missing original should therefore be recorded and investigated rather than concealed."
+        ]
+      },
+      {
+        "heading": "Reconcile custody, ownership and encumbrances",
+        "list": [
+          "Compare every available registered link document, the current property or revenue record, and the society or lessor's records where applicable. Confirm current owners and their capacity to transfer.",
+          "Check whether the original was deposited as security. Obtain written information from the relevant lender if a loan or document deposit is identified; reconcile any return of originals, discharge or release and applicable registry entries. A no-match search is not proof that the original was never pledged.",
+          "Where the title is inherited, held jointly or derives from CIDCO allotment or leasehold, review the additional succession, authority and transfer records appropriate to the interest being sold.",
+          "Consider whether a documented loss report, notice inviting claims, declaration or negotiated indemnity is suitable on the facts. These are risk-management steps rather than substitutes for establishing title, extinguishing an existing mortgage or complying with a lender's requirements."
+        ]
+      },
+      {
+        "heading": "Decide what must be resolved before completion",
+        "paragraphs": [
+          "A useful transaction file separates the original documents actually held, certified copies obtained, missing links and unresolved risks. Record the evidence that supports each ownership or discharge conclusion and identify any condition that should be satisfied before a deposit, registration or release of the balance price. A buyer using finance should confirm the lender's document requirements separately; neither a public notice nor a certified copy guarantees lender acceptance.",
+          "For a Panvel, Navi Mumbai or Raigad property, the relevant land, society, leasehold and registration records depend on the asset. This guide explains preparation steps, not a conclusion that an individual property is transferable without its originals."
+        ]
+      },
+      {
+        "heading": "Official statutory and registration resources",
+        "resources": [
+          {
+            "label": "India Code – Registration Act, 1908, section 57",
+            "href": "https://www.indiacode.nic.in/bitstream/123456789/13236/1/the_registration_act%2C_1908.pdf"
+          },
+          {
+            "label": "India Code – Transfer of Property Act, 1882, section 55",
+            "href": "https://www.indiacode.nic.in/bitstream/123456789/14648/1/tpa.pdf"
+          },
+          {
+            "label": "India Code – Bharatiya Sakshya Adhiniyam, 2023, sections 58–60",
+            "href": "https://www.indiacode.nic.in/indiacode/bitstream/123456789/20063/1/aa202347.pdf"
+          },
+          {
+            "label": "Maharashtra Registration and Stamps Department – SARATHI information handbook (confirm current procedures)",
+            "href": "https://grievanceigr.maharashtra.gov.in/pdf/SARATHI_Eng.pdf"
+          }
+        ]
+      }
+    ],
+    "author": "Paul Legal Associates",
+    "authorRole": "Editorial information",
+    "date": "December 31, 2026",
+    "readTime": "4 min read"
+  },
+  {
+    "id": "a178",
+    "slug": "posh-internal-committee-vacancy-reconstitution-pending-inquiry",
+    "title": "POSH Internal Committee Changes: Vacancies, Reconstitution and Pending Inquiries",
+    "category": "Legal Compliance",
+    "excerpt": "A practical guide for employers managing a departing or ineligible Internal Committee member, multiple offices, appointment records and continuity of a pending workplace inquiry.",
+    "coverIcon": "🛡️",
+    "tags": [
+      "POSH Internal Committee",
+      "Committee Vacancy",
+      "Reconstitution",
+      "Employer Compliance",
+      "Workplace Inquiry"
+    ],
+    "content": [
+      {
+        "heading": "Treat a change in membership as a compliance event",
+        "paragraphs": [
+          "A resignation, transfer, expiry of tenure or change in eligibility may affect the Internal Committee constituted under the Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013. Employers should not wait until the next annual report to discover that a member's appointment has ended. Maintain an appointment register tied to each written committee constitution order, noting the member's role, date of nomination, specified tenure, workplace and any subsequent changes.",
+          "Section 4(3) limits the tenure specified by the employer to three years from nomination. A policy template alone is not evidence that an individual member is currently appointed. Check the underlying order and dates rather than relying on an outdated circulated list."
+        ]
+      },
+      {
+        "heading": "Check the reason and applicable replacement process",
+        "paragraphs": [
+          "Section 4(5) requires removal in specified circumstances, including a contravention of the statutory confidentiality provision, certain criminal or disciplinary proceedings or abuse of position prejudicial to the public interest. That provision also requires a replacement nomination for the resulting or other casual vacancy in accordance with section 4. Where an appointment expires or a person leaves, establish when the role ceased and arrange the appropriate valid appointment without using retrospective records to mask a gap.",
+          "Distinguish a statutory ground for removal from a potential conflict of interest, absence or ordinary change in employment status. Conflicts may need separate procedural assessment. Do not circulate allegations about a committee member in a general HR announcement."
+        ]
+      },
+      {
+        "heading": "Recheck the whole committee, not just the vacant position",
+        "list": [
+          "Identify whether the affected role is the Presiding Officer, employee member or external member. Check the applicable eligibility and nomination requirements under section 4(2), including the statutory alternatives if the workplace lacks a senior woman employee.",
+          "Confirm that the committee remains properly composed, including the required employee nominations, external participation and at least half women members. Do not confuse the presence of a quorum at a particular hearing with a valid underlying constitution.",
+          "For an employer with separate offices or administrative units at different locations, review the section 4(1) proviso and the written arrangements for each applicable unit, rather than assuming that one central policy or contact address covers every office.",
+          "Keep the revised written constitution or nomination order, effective date, eligibility support, acceptance and updated workplace display and complaint contacts. Preserve prior orders as historical records."
+        ]
+      },
+      {
+        "heading": "If a complaint or inquiry is already pending",
+        "paragraphs": [
+          "Identify the status and actual procedural deadlines immediately. Section 11(4) specifies the inquiry completion period, and rule 7(7) of the central 2013 Rules requires at least three committee members, including the appropriate presiding officer or chairperson, during the inquiry. Check the applicable inquiry rules and service rules, the lawful composition and attendance, and the facts of the change before deciding whether an inquiry can proceed.",
+          "Do not assume a new nomination automatically validates every earlier step, or that a change of member always requires starting again. A matter-specific assessment should address previous attendance, access to evidence, procedural fairness, any necessary opportunity for the parties to respond, confidentiality and statutory timelines. Maintain the committee's independence and avoid treating an employer's administrative decision as a finding on the complaint."
+        ]
+      },
+      {
+        "heading": "Keep complaint access and records secure",
+        "paragraphs": [
+          "Review whether the relevant Local Committee route under section 6 applies, particularly for an establishment where an Internal Committee has not been constituted because it has fewer than ten workers, or a complaint against the employer. A vacancy should not be treated as a reason to deny a person access to the applicable complaint process.",
+          "Section 16 restricts disclosure of complaint contents, identities, proceedings and recommendations. Arrange a controlled handover to authorised committee members, preserve hearing and appointment records, and update the practical workplace complaint route without disclosing case particulars. Record the lawful steps taken and unresolved procedural questions. These principles support employers across single and multi-site operations; they do not determine the validity of any particular pending inquiry."
+        ]
+      },
+      {
+        "heading": "Official statutory resources",
+        "resources": [
+          {
+            "label": "India Code – Sexual Harassment of Women at Workplace Act, 2013, sections 4, 6, 11, 16 and 19",
+            "href": "https://www.indiacode.nic.in/bitstream/123456789/15239/1/sexual_harassment_act_2013.pdf"
+          },
+          {
+            "label": "Ministry of Women and Child Development – Gazette notification of the 2013 Rules, rule 7",
+            "href": "https://www.wcd.gov.in/public/documents/uploaded/1719914401_2NUqe91gql.pdf"
+          }
+        ]
+      }
+    ],
+    "author": "Paul Legal Associates",
+    "authorRole": "Editorial information",
+    "date": "December 31, 2026",
+    "readTime": "4 min read"
   }
 ];
 
