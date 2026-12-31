@@ -1,6 +1,6 @@
 {
   "publicationDate": "2026-12-27",
-  "total": 21,
+  "total": 23,
   "records": [
     {
       "slug": "company-signing-authority-board-approvals",
@@ -85,7 +85,15 @@
     {
       "slug": "commercial-contract-termination-cure-notices-handover",
       "indexable": true
+    },
+    {
+      "slug": "missing-original-sale-deed-certified-copy-maharashtra",
+      "indexable": true
+    },
+    {
+      "slug": "posh-internal-committee-vacancy-reconstitution-pending-inquiry",
+      "indexable": true
     }
   ],
-  "latestPublicationDate": "2026-12-30"
+  "latestPublicationDate": "2026-12-31"
 }
