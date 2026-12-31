@@ -7,7 +7,7 @@ export const serviceReading: Record<string, string[]> = {
   'technology-transactions-saas-ai-digital-platform-law': ['vendor-data-processing-agreements-dpdp-readiness'],
   'banking-finance-securities-debt-restructuring': ['banking-finance-insolvency-debt-recovery', 'banking-disputes-rbi-ombudsman-complaints', 'company-borrowing-charge-registration-release-records'],
   'property-real-estate': ['due-diligence-property-transactions', 'property-title-search-legal-due-diligence'],
-  'property-title-verification-due-diligence': ['property-title-search-legal-due-diligence', 'due-diligence-property-transactions', 'cersai-mortgage-search-property-title-verification', 'inherited-property-sale-maharashtra-title-document-reconciliation'],
+  'property-title-verification-due-diligence': ['property-title-search-legal-due-diligence', 'due-diligence-property-transactions', 'cersai-mortgage-search-property-title-verification', 'inherited-property-sale-maharashtra-title-document-reconciliation', 'missing-original-sale-deed-certified-copy-maharashtra'],
   'property-transactions-conveyancing': ['due-diligence-property-transactions', 'property-registration-services'],
   'property-registration-services-mumbai-navi-mumbai': ['property-registration-services', 'due-diligence-property-transactions'],
   'rera-maharera-legal-services': ['rera-compliance-checklist-developers', 'maharera-order-non-compliance-execution-recovery'],
@@ -20,7 +20,7 @@ export const serviceReading: Record<string, string[]> = {
   'contract-drafting-vetting-transaction-documentation': ['contract-drafting-agreement-review-mou-nda', 'commercial-contract-change-orders-acceptance-payment', 'commercial-contract-termination-cure-notices-handover'],
   'commercial-litigation-arbitration': ['commercial-arbitration-vs-litigation', 'commercial-arbitration-contract-disputes'],
   'labour-employment-hr-workplace-compliance': ['labour-code-readiness-2026', 'pf-esic-factory-contract-labour-compliance', 'labour-employment-law-services', 'wrongful-termination-unpaid-salary-claims', 'employer-separation-termination-decision-documentation', 'contract-labour-vendor-exit-handover-compliance'],
-  'posh-compliance-internal-committee': ['posh-compliance-employers-mumbai-navi-mumbai', 'posh-compliance-internal-committee-services', 'posh-contractor-outsourced-workforce-shared-workplace', 'posh-annual-report-calendar-year-board-disclosure'],
+  'posh-compliance-internal-committee': ['posh-compliance-employers-mumbai-navi-mumbai', 'posh-compliance-internal-committee-services', 'posh-contractor-outsourced-workforce-shared-workplace', 'posh-annual-report-calendar-year-board-disclosure', 'posh-internal-committee-vacancy-reconstitution-pending-inquiry'],
   'corporate-commercial-ma-startup-law': ['mergers-acquisitions-legal-essentials', 'starting-business-india-legal-compliance-checklist'],
   'arbitration-mediation-adr': ['commercial-arbitration-vs-litigation', 'commercial-arbitration-contract-disputes'],
   'taxation-gst-fiscal-litigation': ['gst-tax-litigation-advisory', 'gst-demand-show-cause-notice-financial-year-response'],
@@ -79,5 +79,7 @@ export const insightServiceLinks: Record<string, string> = {
   'related-party-transactions-company-approval-interest-register': 'corporate-compliance-governance-legal-retainership',
   'posh-annual-report-calendar-year-board-disclosure': 'posh-compliance-internal-committee',
   'company-borrowing-charge-registration-release-records': 'banking-finance-securities-debt-restructuring',
-  'commercial-contract-termination-cure-notices-handover': 'contract-drafting-vetting-transaction-documentation'
+  'commercial-contract-termination-cure-notices-handover': 'contract-drafting-vetting-transaction-documentation',
+  'missing-original-sale-deed-certified-copy-maharashtra': 'property-title-verification-due-diligence',
+  'posh-internal-committee-vacancy-reconstitution-pending-inquiry': 'posh-compliance-internal-committee'
 };
