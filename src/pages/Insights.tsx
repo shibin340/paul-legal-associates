@@ -16,6 +16,8 @@ const searchTokens = (value: string) => value.toLowerCase().replace(/[^a-z0-9]+/
 
 // The newest editorial additions are also discoverable in the initial HTML.
 const NEW_INSIGHT_SLUGS = [
+  "missing-original-sale-deed-certified-copy-maharashtra",
+  "posh-internal-committee-vacancy-reconstitution-pending-inquiry",
   "company-borrowing-charge-registration-release-records",
   "commercial-contract-termination-cure-notices-handover",
   "maharashtra-housing-society-nomination-provisional-membership",
@@ -70,7 +72,8 @@ const GUIDE_GROUPS = [
       "inherited-property-sale-maharashtra-title-document-reconciliation",
       "maharashtra-housing-society-nomination-provisional-membership",
       "cersai-mortgage-search-property-title-verification",
-      "naina-tps-11-original-final-plot-document-reconciliation"
+      "naina-tps-11-original-final-plot-document-reconciliation",
+      "missing-original-sale-deed-certified-copy-maharashtra"
     ]
   },
   {
@@ -80,7 +83,8 @@ const GUIDE_GROUPS = [
       "contract-labour-vendor-exit-handover-compliance",
       "workplace-regulatory-inspection-records-response-readiness",
       "posh-contractor-outsourced-workforce-shared-workplace",
-      "posh-annual-report-calendar-year-board-disclosure"
+      "posh-annual-report-calendar-year-board-disclosure",
+      "posh-internal-committee-vacancy-reconstitution-pending-inquiry"
     ]
   },
   {
